@@ -1,13 +1,62 @@
 {
   "date": "2026-11-25",
-  "generated_at": "2026-11-29T04:15:51.668502+00:00",
+  "generated_at": "2026-11-30T04:48:16.893071+00:00",
   "timezone": "Asia/Shanghai",
   "source": "arXiv",
   "source_url": "https://arxiv.org/",
   "query": "(cat:cs.RO OR cat:cs.AI OR cat:cs.CV OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.HC OR cat:stat.ML OR cat:eess.SY OR cat:eess.IV) AND submittedDate:[202611250000 TO 202611252359]",
-  "total_fetched": 612,
-  "total_matched": 105,
+  "total_fetched": 734,
+  "total_matched": 116,
   "papers": [
+    {
+      "title": "A Simulated LiDAR-Inertial Odometry Benchmark with Exact Trajectory and Map Ground Truth",
+      "authors": [
+        "Ana Gómez-Espinosa",
+        "José Luis Torres-Moreno",
+        "José Luis Blanco-Claraco"
+      ],
+      "summary": "Real-world benchmarks for LiDAR-inertial odometry (LIO) measure estimators against a reference that is itself an estimate (GNSS/INS, motion capture or a laser scan). At centimeter level, discrepancies cannot be confidently attributed to the method, the reference or the sensor model. We present MVSim-LIO, a simulated LIO benchmark whose ground truth is exact by construction: the trajectory is the simulator's input, and the map is the geometry the sensors observe. Fifteen worlds, from streets and a tunnel to a forest and multi-level buildings, are traversed by 30 six-degrees-of-freedom trajectories (20.1 km) of five carriers (car, ground robot, legged robot, quadruped and hand-held rig). A ray-traced spinning LiDAR with per-point timestamps and semantic labels, and a motion-consistent 200 Hz IMU, are rendered in paired variants sharing the motion and random draws: global or rolling shutter, three LiDAR models, and three noise levels, up to a realistic error model (range noise, beam footprint, mixed returns, dropouts and per-ring calibration errors) with most parameter ranges from real LiDARs. We evaluate eight LiDAR-only and LIO configurations with trajectory and map metrics. Over Gaussian range noise, the realistic error model raises the APE of three methods by about a third and of the others by at most 16%, and changes the ranking little; de-skewing absorbs most of the rolling shutter; and most failures occur in two degenerate scenes, an open field and a tunnel. The data may also serve learning-based methods needing exact ground truth with realistic sensor errors. Data and tools are released at https://github.com/MOLAorg/mvsim_lio_benchmark",
+      "published": "2026-11-25T23:53:25Z",
+      "updated": "2026-11-25T23:53:25Z",
+      "arxiv_id": "2611.35334v1",
+      "abs_url": "http://arxiv.org/abs/2611.35334v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35334v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "17 pages, 7 figures",
+      "code_url": "https://github.com/MOLAorg/mvsim_lio_benchmark",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "世界模型与仿真",
+        "人形与灵巧",
+        "数据集/评测",
+        "四足机器人"
+      ],
+      "topic": "世界模型与仿真",
+      "score": 8,
+      "anchor_terms": [
+        "quadruped",
+        "robot"
+      ],
+      "matched_terms": [
+        "legged",
+        "legged robot",
+        "quadruped",
+        "robot",
+        "simulator"
+      ],
+      "title_zh": "A Simulated LiDAR-Inertial Odometry Benchmark with Exact Trajectory and Map Ground Truth",
+      "summary_zh": "Real-world benchmarks for LiDAR-inertial odometry (LIO) measure estimators against a reference that is itself an estimate (GNSS/INS, motion capture or a laser scan). At centimeter level, discrepancies cannot be confidently attributed to the method, the reference or the sensor model. We present MVSim-LIO, a simulated LIO benchmark whose ground truth is exact by construction: the trajectory is the simulator's input, and the map is the geometry the sensors observe. Fifteen worlds, from streets and a tunnel to a forest and multi-level buildings, are traversed by 30 six-degrees-of-freedom trajectories (20.1 km) of five carriers (car, ground robot, legged robot, quadruped and hand-held rig). A ray-traced spinning LiDAR with per-point timestamps and semantic labels, and a motion-consistent 200 Hz IMU, are rendered in paired variants sharing the motion and random draws: global or rolling shutter, three LiDAR models, and three noise levels, up to a realistic error model (range noise, beam footprint, mixed returns, dropouts and per-ring calibration errors) with most parameter ranges from real LiDARs. We evaluate eight LiDAR-only and LIO configurations with trajectory and map metrics. Over Gaussian range noise, the realistic error model raises the APE of three methods by about a third and of the others by at most 16%, and changes the ranking little; de-skewing absorbs most of the rolling shutter; and most failures occur in two degenerate scenes, an open field and a tunnel. The data may also serve learning-based methods needing exact ground truth with realistic sensor errors. Data and tools are released at https://github.com/MOLAorg/mvsim_lio_benchmark",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-11-30T04:49:19.766622+00:00"
+      }
+    },
     {
       "title": "HOG-WAM: Improving Visual Robustness through Future Gradient Prediction",
       "authors": [
@@ -187,10 +236,10 @@
       ],
       "summary": "Vision-and-Language Navigation (VLN) with general-purpose multimodal large language models (MLLMs) offers a flexible alternative to task-specific navigation policies, while reliable long-horizon execution remains challenging. Agents must track navigation progress, detect discrepancies between commanded and actual motion, and recognize when movement has passed relevant landmarks or entrances. We present Navigent, an agentic VLN framework built around a frozen MLLM and a Geometry-Grounded Execution Critic (GEC). GEC performs two complementary checks: action-to-motion consistency, which evaluates measured displacement against commanded movement, and motion-to-landmark consistency, which tracks agent-selected visual anchors and entrance candidates in world coordinates. Detected discrepancies interrupt the remaining action sequence and trigger reobservation, local adjustment, or node-based recovery. Historical visual memory supports progress tracking across extended routes. An offline self-improvement procedure further analyzes successful and failed training trajectories to refine navigation prompts and GEC logic while keeping model weights fixed. On the R2R-CE validation-unseen split (1,839 episodes) and RxR-CE validation-unseen split(3,669 episodes), Navigent achieves 84.0%/86.0% SR and 72.9%/69.1% SPL, respectively, demonstrating the value of geometry-grounded execution verification for reliable agentic navigation. Project Page: https://marslab-navigent.github.io/navigent.github.io/ Code: https://github.com/MarsLab-Navigent/Navigent",
       "published": "2026-11-25T12:12:31Z",
-      "updated": "2026-11-25T12:12:31Z",
-      "arxiv_id": "2611.34249v1",
-      "abs_url": "http://arxiv.org/abs/2611.34249v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.34249v1",
+      "updated": "2026-11-26T13:48:52Z",
+      "arxiv_id": "2611.34249v2",
+      "abs_url": "http://arxiv.org/abs/2611.34249v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.34249v2",
       "primary_category": "cs.AI",
       "categories": [
         "cs.AI"
@@ -217,7 +266,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-11-26T05:47:33.360515+00:00"
+        "generated_at": "2026-11-30T04:49:19.766622+00:00"
       }
     },
     {
@@ -324,6 +373,63 @@
         "provider": "google",
         "model": "deep-translator/google",
         "generated_at": "2026-11-26T05:47:33.360515+00:00"
+      }
+    },
+    {
+      "title": "WAtcher: Watching Ahead for Safe Robotic Manipulation with Efficient World-Action Models",
+      "authors": [
+        "Ziyu Shan",
+        "Xiao Ma",
+        "Kangrui Yu",
+        "Changjie Wang",
+        "Gaoyuan Wu",
+        "Zaijia Yang",
+        "Chuanrui Zhang",
+        "Qirui Li",
+        "Yanbo Zhang",
+        "Duomin Wang",
+        "Ziwei Wang"
+      ],
+      "summary": "World-action models (WAMs) couple future imagination with action generation, but they execute every action chunk while ignoring the potential risk. To fill this gap, we present WAtcher, a safety-aware world-action framework in which the policy imagines the outcome of the candidate chunk before execution. For fast future preview, WAtcher builds on a compact WAM whose video expert imagines the visual outcome in only two denoising steps. In addition, we propose Safe-Guard, a lightweight module kept outside the WAM that scores each candidate chunk from its imagined outcome and triggers a bounded retreat when the risk is high. Safe-Guard is detachable and can be applied to other WAMs. To train Safe-Guard, we build an autonomous pipeline to collect hazard data from RoboTwin, LIBERO, and a real robot. Specifically, the pipeline perturbs expert demonstrations and labels each candidate chunk from the physical events recorded when it is executed, such as contacts and losses of support. Using the ~25,000 labeled windows from this pipeline, Safe-Guard reaches 92.1% balanced accuracy on a blind set, and cuts hazardous closed-loop trials on training tasks from 27.0% to 10.8% without lowering task success. On a held-out 300-question benchmark, it scores 94.2%, against 72.5% and 63.3% for zero-shot GPT-6-Astra and Claude Opus 5.5. WAtcher also reaches 90.4% and 82.4% average success on RoboTwin 2.0 and ManiSkill3, on par with or above leading WAMs, and 74.0% on five real-world tasks with Safe-Guard on, against 59.5% for $π_{0.5}$. Project page: https://zyshan0929.github.io/WAtcher.",
+      "published": "2026-11-25T10:25:08Z",
+      "updated": "2026-11-26T16:08:40Z",
+      "arxiv_id": "2611.34124v2",
+      "abs_url": "http://arxiv.org/abs/2611.34124v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.34124v2",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "45 pages (10-page main text, plus references and appendix), 12 figures, 25 tables. Code: https://github.com/maxiaovivi/WAtcher",
+      "code_url": "https://github.com/maxiaovivi/WAtcher",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "机器人操作",
+        "数据集/评测",
+        "其他机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 15,
+      "anchor_terms": [
+        "manipulation",
+        "robot",
+        "robotic"
+      ],
+      "matched_terms": [
+        "libero",
+        "manipulation",
+        "maniskill",
+        "robot",
+        "robotic"
+      ],
+      "title_zh": "WAtcher: Watching Ahead for Safe Robotic Manipulation with Efficient World-Action Models",
+      "summary_zh": "World-action models (WAMs) couple future imagination with action generation, but they execute every action chunk while ignoring the potential risk. To fill this gap, we present WAtcher, a safety-aware world-action framework in which the policy imagines the outcome of the candidate chunk before execution. For fast future preview, WAtcher builds on a compact WAM whose video expert imagines the visual outcome in only two denoising steps. In addition, we propose Safe-Guard, a lightweight module kept outside the WAM that scores each candidate chunk from its imagined outcome and triggers a bounded retreat when the risk is high. Safe-Guard is detachable and can be applied to other WAMs. To train Safe-Guard, we build an autonomous pipeline to collect hazard data from RoboTwin, LIBERO, and a real robot. Specifically, the pipeline perturbs expert demonstrations and labels each candidate chunk from the physical events recorded when it is executed, such as contacts and losses of support. Using the ~25,000 labeled windows from this pipeline, Safe-Guard reaches 92.1% balanced accuracy on a blind set, and cuts hazardous closed-loop trials on training tasks from 27.0% to 10.8% without lowering task success. On a held-out 300-question benchmark, it scores 94.2%, against 72.5% and 63.3% for zero-shot GPT-6-Astra and Claude Opus 5.5. WAtcher also reaches 90.4% and 82.4% average success on RoboTwin 2.0 and ManiSkill3, on par with or above leading WAMs, and 74.0% on five real-world tasks with Safe-Guard on, against 59.5% for $π_{0.5}$. Project page: https://zyshan0929.github.io/WAtcher.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-11-30T04:49:19.766622+00:00"
       }
     },
     {
@@ -530,6 +636,460 @@
         "provider": "google",
         "model": "deep-translator/google",
         "generated_at": "2026-11-26T05:47:33.360515+00:00"
+      }
+    },
+    {
+      "title": "VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction",
+      "authors": [
+        "Jinxian Zhou",
+        "Lin Wu",
+        "Xiangyu Huang",
+        "Yifan Sun",
+        "Siyuan Li",
+        "Peiqi Yu",
+        "Ziyu Xu",
+        "Changliu Liu"
+      ],
+      "summary": "A key open challenge in humanoid robotics is learning a single policy that autonomously performs diverse whole-body interactions using onboard perception. Existing motion trackers often lack visual feedback, whereas perceptive policies typically specialize in individual task families. Contact-rich robot data remains costly to collect. We introduce VIRGO, a visual sim-to-real framework that learns diverse interactions from human demonstrations without teleoperated robot training data. Our approach trains state-based Reinforcement Learning (RL) experts on retargeted motion-capture (MoCap) trajectories and distills them into one reference-conditioned visuomotor diffusion policy through mixed Behavior Cloning (BC) and online DAgger. The resulting policy follows MoCap or video-derived references, using egocentric visual feedback to maintain the intended interaction in a closed loop. Experiments span moving-object interaction, climbing, and sitting, with a mean trajectory completion ratio of 0.828 on held-out object-interaction references, outperforming the evaluated deployable baselines. The same frozen policy transfers zero-shot to a Unitree G1 across human references and scene variations, without task-specific fine-tuning. Project website: https://virgo-humanoid.github.io/.",
+      "published": "2026-11-25T23:45:30Z",
+      "updated": "2026-11-25T23:45:30Z",
+      "arxiv_id": "2611.35328v1",
+      "abs_url": "http://arxiv.org/abs/2611.35328v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35328v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "VLA/多模态策略",
+        "世界模型与仿真",
+        "强化/模仿学习",
+        "人形与灵巧",
+        "感知与3D理解",
+        "双足机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 19,
+      "anchor_terms": [
+        "humanoid",
+        "reinforcement learning",
+        "robot",
+        "robotic",
+        "robotics",
+        "sim-to-real"
+      ],
+      "matched_terms": [
+        "behavior cloning",
+        "diffusion policy",
+        "egocentric",
+        "humanoid",
+        "reinforcement learning",
+        "robot",
+        "robotic",
+        "robotics",
+        "sim-to-real",
+        "visuomotor"
+      ],
+      "title_zh": "VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction",
+      "summary_zh": "A key open challenge in humanoid robotics is learning a single policy that autonomously performs diverse whole-body interactions using onboard perception. Existing motion trackers often lack visual feedback, whereas perceptive policies typically specialize in individual task families. Contact-rich robot data remains costly to collect. We introduce VIRGO, a visual sim-to-real framework that learns diverse interactions from human demonstrations without teleoperated robot training data. Our approach trains state-based Reinforcement Learning (RL) experts on retargeted motion-capture (MoCap) trajectories and distills them into one reference-conditioned visuomotor diffusion policy through mixed Behavior Cloning (BC) and online DAgger. The resulting policy follows MoCap or video-derived references, using egocentric visual feedback to maintain the intended interaction in a closed loop. Experiments span moving-object interaction, climbing, and sitting, with a mean trajectory completion ratio of 0.828 on held-out object-interaction references, outperforming the evaluated deployable baselines. The same frozen policy transfers zero-shot to a Unitree G1 across human references and scene variations, without task-specific fine-tuning. Project website: https://virgo-humanoid.github.io/.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-11-30T04:49:19.766622+00:00"
+      }
+    },
+    {
+      "title": "RoboTrack: Point Tracking for Real-World Robotic Manipulation",
+      "authors": [
+        "Vincent Shao",
+        "Max Argus",
+        "Winson Han",
+        "Eli VanderBilt",
+        "Carissa Schoenick",
+        "Ali Farhadi",
+        "Ranjay Krishna",
+        "Zhongzheng Ren",
+        "Jae Sung Park"
+      ],
+      "summary": "Point trackers turn video into motion trajectories that robotic systems can rely on to learn from demonstrations and guide their manipulation. However, we find that off-the-shelf trackers with strong performance on established benchmarks struggle with the varied interactions and viewpoints of real-world manipulation. To address this gap, we introduce \\textbf{\\benchmark{}}, a benchmark and training suite for point tracking in robotic manipulation. Our benchmark, \\textbf{\\benchmarkreal{}}, contains 307 real-world clips with 2,522 human-annotated tracks covering four robot embodiments and human manipulation from exocentric and egocentric views. Evaluation shows that many existing trackers achieve lower scores on \\benchmarkreal{} than on prior robotics benchmarks, with even the strongest baseline achieving only 63.9 Average Jaccard (AJ), compared with 85.5 on RGB-Stacking and \\proto{73.5}{70.5} on RoboTAP. To improve tracking in robotic manipulation, we extend the MolmoSpaces simulator to generate \\textbf{\\benchmarkdata{}}, a synthetic training set of manipulation-aligned point tracks. We find that fine-tuning on this data improves \\benchmarkreal{} by up to 2.1 AJ without hurting general-video tracking and yields state-of-the-art results on all robotics benchmarks, reaching 66.0 AJ on \\benchmarkreal{}. Lastly, we demonstrate how point tracking can be applied to a realistic robotics task in a wet lab setting. Using point tracks from our fine-tuned tracker, a robot can transfer liquid between two vials in 17 of 20 trials despite occlusions, compared with at most 8 for flow- and mask-based alternatives.",
+      "published": "2026-11-25T23:11:50Z",
+      "updated": "2026-11-25T23:11:50Z",
+      "arxiv_id": "2611.35306v1",
+      "abs_url": "http://arxiv.org/abs/2611.35306v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35306v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "comment": "Project page: https://robotrack.allen.ai",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "世界模型与仿真",
+        "数据集/评测",
+        "感知与3D理解",
+        "其他机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 17,
+      "anchor_terms": [
+        "manipulation",
+        "real-world robot",
+        "robot",
+        "robotic",
+        "robotics"
+      ],
+      "matched_terms": [
+        "egocentric",
+        "manipulation",
+        "real-world robot",
+        "robot",
+        "robotic",
+        "robotics",
+        "simulator"
+      ],
+      "title_zh": "RoboTrack: Point Tracking for Real-World Robotic Manipulation",
+      "summary_zh": "Point trackers turn video into motion trajectories that robotic systems can rely on to learn from demonstrations and guide their manipulation. However, we find that off-the-shelf trackers with strong performance on established benchmarks struggle with the varied interactions and viewpoints of real-world manipulation. To address this gap, we introduce \\textbf{\\benchmark{}}, a benchmark and training suite for point tracking in robotic manipulation. Our benchmark, \\textbf{\\benchmarkreal{}}, contains 307 real-world clips with 2,522 human-annotated tracks covering four robot embodiments and human manipulation from exocentric and egocentric views. Evaluation shows that many existing trackers achieve lower scores on \\benchmarkreal{} than on prior robotics benchmarks, with even the strongest baseline achieving only 63.9 Average Jaccard (AJ), compared with 85.5 on RGB-Stacking and \\proto{73.5}{70.5} on RoboTAP. To improve tracking in robotic manipulation, we extend the MolmoSpaces simulator to generate \\textbf{\\benchmarkdata{}}, a synthetic training set of manipulation-aligned point tracks. We find that fine-tuning on this data improves \\benchmarkreal{} by up to 2.1 AJ without hurting general-video tracking and yields state-of-the-art results on all robotics benchmarks, reaching 66.0 AJ on \\benchmarkreal{}. Lastly, we demonstrate how point tracking can be applied to a realistic robotics task in a wet lab setting. Using point tracks from our fine-tuned tracker, a robot can transfer liquid between two vials in 17 of 20 trials despite occlusions, compared with at most 8 for flow- and mask-based alternatives.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-11-30T04:49:19.766622+00:00"
+      }
+    },
+    {
+      "title": "A World Model for Assembly Sequence Planning",
+      "authors": [
+        "Xilun Chen",
+        "Roozbeh Mottaghi"
+      ],
+      "summary": "This paper proposes a world model for planning assembly sequences for LEGO structures. The model predicts placement feasibility by looking ahead in a learned latent space, without invoking a physical simulator inside the look-ahead search. The primary technical challenge lies in judging whether committing to a placement leaves the remaining structure buildable, which requires reasoning over future steps. To address this, we represent the assembly with a multi-granularity heterogeneous graph, in which a master node aggregates the overall geometry of the assembled structure as a set of anchor tokens, while a brick-level sub-graph carries the interlocking topology and the static attributes of each brick. A latent dynamics model advances the anchor tokens locally after each placement, which lets the world model roll the geometry forward over several steps and anticipate whether a candidate placement obstructs the assembly of the remaining bricks. We validate the framework on held-out test structures from the StableText2Lego (Pun et al., 2025) benchmark, comparing it against ablations and recent assembly-sequence methods. Our planner achieves near-oracle solutions while issuing the fewest exact-oracle calls per brick and avoiding the later-infeasible placements incurred by the baselines. Project page: https://assembly-world-model.github.io/",
+      "published": "2026-11-25T21:44:41Z",
+      "updated": "2026-11-25T21:44:41Z",
+      "arxiv_id": "2611.35251v1",
+      "abs_url": "http://arxiv.org/abs/2611.35251v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35251v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "世界模型与仿真",
+        "数据集/评测"
+      ],
+      "topic": "世界模型与仿真",
+      "score": 5,
+      "anchor_terms": [
+        "world model"
+      ],
+      "matched_terms": [
+        "simulator",
+        "world model"
+      ],
+      "title_zh": "A World Model for Assembly Sequence Planning",
+      "summary_zh": "This paper proposes a world model for planning assembly sequences for LEGO structures. The model predicts placement feasibility by looking ahead in a learned latent space, without invoking a physical simulator inside the look-ahead search. The primary technical challenge lies in judging whether committing to a placement leaves the remaining structure buildable, which requires reasoning over future steps. To address this, we represent the assembly with a multi-granularity heterogeneous graph, in which a master node aggregates the overall geometry of the assembled structure as a set of anchor tokens, while a brick-level sub-graph carries the interlocking topology and the static attributes of each brick. A latent dynamics model advances the anchor tokens locally after each placement, which lets the world model roll the geometry forward over several steps and anticipate whether a candidate placement obstructs the assembly of the remaining bricks. We validate the framework on held-out test structures from the StableText2Lego (Pun et al., 2025) benchmark, comparing it against ablations and recent assembly-sequence methods. Our planner achieves near-oracle solutions while issuing the fewest exact-oracle calls per brick and avoiding the later-infeasible placements incurred by the baselines. Project page: https://assembly-world-model.github.io/",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-11-30T04:49:19.766622+00:00"
+      }
+    },
+    {
+      "title": "Time-Optimal Cooperative Manipulation of Heavy Objects with Dual-Arm Robots",
+      "authors": [
+        "Maximilian Dio",
+        "Knut Graichen",
+        "Andreas Voelz"
+      ],
+      "summary": "Cooperative dual-arm manipulation enables robots to handle heavy objects beyond individual arm capacities, but time-optimal motion under kinematic, dynamic, and jerk constraints is challenging due to actuation redundancy and the risk of excessive internal wrenches damaging the workpiece. This paper presents an integrated trajectory planning and control framework that addresses these challenges. The third-order time-optimal path parameterization via reachability analysis (TOPP3-RA) method is extended to redundantly actuated systems by incorporating internal wrenches as optimization variables. It reduces the problem dimensionality compared to existing formulations, improves efficiency, and allows linear complexity in the number of discretization points. A hierarchical quadratic programming (HQP) controller resolves the remaining wrench redundancy online, enforcing joint torque limits and bounding internal wrenches during trajectory tracking. The framework is validated experimentally on two KUKA LBR iiwa 7 R800 manipulators cooperatively manipulating a 16 kg payload, exceeding each arm's 7 kg nominal capacity by more than twofold. The system achieves position tracking errors below 6 mm and orientation errors below 1.01 degree while satisfying all velocity, acceleration, jerk, and torque constraints in real time.",
+      "published": "2026-11-25T21:29:30Z",
+      "updated": "2026-11-25T21:29:30Z",
+      "arxiv_id": "2611.35243v1",
+      "abs_url": "http://arxiv.org/abs/2611.35243v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35243v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "机械臂"
+      ],
+      "topic": "机器人操作",
+      "score": 8,
+      "anchor_terms": [
+        "manipulation",
+        "manipulator",
+        "robot"
+      ],
+      "matched_terms": [
+        "manipulation",
+        "manipulator",
+        "robot"
+      ],
+      "title_zh": "Time-Optimal Cooperative Manipulation of Heavy Objects with Dual-Arm Robots",
+      "summary_zh": "Cooperative dual-arm manipulation enables robots to handle heavy objects beyond individual arm capacities, but time-optimal motion under kinematic, dynamic, and jerk constraints is challenging due to actuation redundancy and the risk of excessive internal wrenches damaging the workpiece. This paper presents an integrated trajectory planning and control framework that addresses these challenges. The third-order time-optimal path parameterization via reachability analysis (TOPP3-RA) method is extended to redundantly actuated systems by incorporating internal wrenches as optimization variables. It reduces the problem dimensionality compared to existing formulations, improves efficiency, and allows linear complexity in the number of discretization points. A hierarchical quadratic programming (HQP) controller resolves the remaining wrench redundancy online, enforcing joint torque limits and bounding internal wrenches during trajectory tracking. The framework is validated experimentally on two KUKA LBR iiwa 7 R800 manipulators cooperatively manipulating a 16 kg payload, exceeding each arm's 7 kg nominal capacity by more than twofold. The system achieves position tracking errors below 6 mm and orientation errors below 1.01 degree while satisfying all velocity, acceleration, jerk, and torque constraints in real time.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-11-30T04:49:19.766622+00:00"
+      }
+    },
+    {
+      "title": "Combining Admissible Velocity Propagation with Atlas-RRT for Kinodynamic Motion Planning on Constraint Manifolds",
+      "authors": [
+        "Maximilian Dio",
+        "Knut Graichen",
+        "Andreas Völz"
+      ],
+      "summary": "We present a kinodynamic motion planner for kinematically and dynamically constrained systems that combines admissible velocity propagation (AVP) with an atlas-based RRT framework for implicitly defined constraint manifolds. Our approach enforces geometric manifold consistency and dynamic feasibility at every planning step, enabling solutions to problems that are infeasible in quasi-static settings. By leveraging reachability concepts from time-optimal path parameterization (TOPP), we compute the AVP efficiently during tree extension, eliminating costly post-hoc verification after a geometric solution path is found. We generate C1-continuous paths using fillet-curve interpolation in the atlas chart's tangent space with closed-form solutions. An augmented tree extension step integrates this approach into the atlas-based RRT framework. We implement our method using the Open Motion Planning Library (OMPL) and validate it on representative problems, including cooperative dual-arm manipulation of a heavy object, demonstrating in simulation and hardware experiments that our method finds kinodynamically feasible trajectories with time-optimal speed profiles along the planned paths",
+      "published": "2026-11-25T21:16:34Z",
+      "updated": "2026-11-25T21:16:34Z",
+      "arxiv_id": "2611.35232v1",
+      "abs_url": "http://arxiv.org/abs/2611.35232v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35232v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "导航与移动",
+        "世界模型与仿真"
+      ],
+      "topic": "机器人操作",
+      "score": 5,
+      "anchor_terms": [
+        "manipulation"
+      ],
+      "matched_terms": [
+        "manipulation",
+        "motion planning"
+      ],
+      "title_zh": "Combining Admissible Velocity Propagation with Atlas-RRT for Kinodynamic Motion Planning on Constraint Manifolds",
+      "summary_zh": "We present a kinodynamic motion planner for kinematically and dynamically constrained systems that combines admissible velocity propagation (AVP) with an atlas-based RRT framework for implicitly defined constraint manifolds. Our approach enforces geometric manifold consistency and dynamic feasibility at every planning step, enabling solutions to problems that are infeasible in quasi-static settings. By leveraging reachability concepts from time-optimal path parameterization (TOPP), we compute the AVP efficiently during tree extension, eliminating costly post-hoc verification after a geometric solution path is found. We generate C1-continuous paths using fillet-curve interpolation in the atlas chart's tangent space with closed-form solutions. An augmented tree extension step integrates this approach into the atlas-based RRT framework. We implement our method using the Open Motion Planning Library (OMPL) and validate it on representative problems, including cooperative dual-arm manipulation of a heavy object, demonstrating in simulation and hardware experiments that our method finds kinodynamically feasible trajectories with time-optimal speed profiles along the planned paths",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-11-30T04:49:19.766622+00:00"
+      }
+    },
+    {
+      "title": "Counterfactual Debugging the World Model Transfer Gap",
+      "authors": [
+        "Mingxuan Li",
+        "Kai-Zhan Lee",
+        "Michael Dennis",
+        "Elias Bareinboim"
+      ],
+      "summary": "Policies achieving strong performance in simulators or learned world models can fail when deployed into the real environment. While there must be environmental differences that account for these failures, not all differences are equally responsible. A benign error of irrelevant visual details may co-exist with a failure to predict a single critical transition causing an inevitable catastrophic failure. In this paper, we introduce counterfactual debugging as an approach for world model transfer gap attribution to identify the time steps whose transition or reward errors are causally responsible for a performance degradation exhibited in a real trajectory, rather than only visually or statistically different. We develop a scalable algorithm for computing these attributions that exploits the sparsity of causal errors by recursively divide-and-conquer, significantly reducing computational costs, achieving an exponential speedup while maintaining a high attribution quality. Experiments across distinct environments with various common world model failures (observation corruption, reward misprediction, and physics violations) demonstrate that counterfactual debugging correctly identifies the errors that cause the transfer gap, providing principled, actionable insights for continual learning in world models. Project Page: mingxuan.me/debugwm.html",
+      "published": "2026-11-25T21:03:11Z",
+      "updated": "2026-11-25T21:03:11Z",
+      "arxiv_id": "2611.35226v1",
+      "abs_url": "http://arxiv.org/abs/2611.35226v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35226v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "世界模型与仿真"
+      ],
+      "topic": "世界模型与仿真",
+      "score": 3,
+      "anchor_terms": [
+        "world model"
+      ],
+      "matched_terms": [
+        "simulator",
+        "world model"
+      ],
+      "title_zh": "Counterfactual Debugging the World Model Transfer Gap",
+      "summary_zh": "Policies achieving strong performance in simulators or learned world models can fail when deployed into the real environment. While there must be environmental differences that account for these failures, not all differences are equally responsible. A benign error of irrelevant visual details may co-exist with a failure to predict a single critical transition causing an inevitable catastrophic failure. In this paper, we introduce counterfactual debugging as an approach for world model transfer gap attribution to identify the time steps whose transition or reward errors are causally responsible for a performance degradation exhibited in a real trajectory, rather than only visually or statistically different. We develop a scalable algorithm for computing these attributions that exploits the sparsity of causal errors by recursively divide-and-conquer, significantly reducing computational costs, achieving an exponential speedup while maintaining a high attribution quality. Experiments across distinct environments with various common world model failures (observation corruption, reward misprediction, and physics violations) demonstrate that counterfactual debugging correctly identifies the errors that cause the transfer gap, providing principled, actionable insights for continual learning in world models. Project Page: mingxuan.me/debugwm.html",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-11-30T04:49:19.766622+00:00"
+      }
+    },
+    {
+      "title": "What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models",
+      "authors": [
+        "Jayaraman J. Thiagarajan",
+        "Rushil Anirudh",
+        "Bharathan Balaji"
+      ],
+      "summary": "Vision-language-action (VLA) policies inherit their visual and spatial understanding from a pre-trained vision-language backbone, yet further pre-training with descriptive robot objectives such as embodied visual question answering yields little downstream benefit. We ask whether an evaluative objective, judging which of several nearby candidate actions is physically viable, transfers better. We introduce Action Assessment Pre-Training (AAPT), which trains a VLM to assess a scene and a candidate grasp, given as a 6-DoF pose and a gripper width, generate a physical reasoning trace about the contact geometry, and output a graded viability score. Candidates are synthesized around annotated successes, so many comparisons involve near-misses that differ by millimeters or degrees. After pre-training, the assessment interface is discarded and only the backbone initializes the policy. Controls on identical candidates and matched seeds probe what transfers. Graded targets beat a predictive control supervised by simulated collision and stability outcomes on every seed, a ranking reward adds a gain that compute-matched continued training does not reproduce, and breaking the correspondence between a candidate and either its trace or its score removes the gain in seed-1 alignment diagnostics. Across two VLA pipelines, AAPT reaches $88.8\\%$ on zero-shot LIBERO-Plus and $4.54$ on CALVIN ABC$\\rightarrow$D, gains most under camera and sensor perturbations, and with half of the demonstrations already exceeds a base policy trained on all of them.",
+      "published": "2026-11-25T19:43:40Z",
+      "updated": "2026-11-25T19:43:40Z",
+      "arxiv_id": "2611.35161v1",
+      "abs_url": "http://arxiv.org/abs/2611.35161v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35161v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "VLA/多模态策略",
+        "数据集/评测",
+        "其他机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 18,
+      "anchor_terms": [
+        "embodied",
+        "grasp",
+        "robot",
+        "vision-language-action",
+        "vla"
+      ],
+      "matched_terms": [
+        "calvin",
+        "embodied",
+        "grasp",
+        "libero",
+        "robot",
+        "vision-language-action",
+        "vla"
+      ],
+      "title_zh": "What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models",
+      "summary_zh": "Vision-language-action (VLA) policies inherit their visual and spatial understanding from a pre-trained vision-language backbone, yet further pre-training with descriptive robot objectives such as embodied visual question answering yields little downstream benefit. We ask whether an evaluative objective, judging which of several nearby candidate actions is physically viable, transfers better. We introduce Action Assessment Pre-Training (AAPT), which trains a VLM to assess a scene and a candidate grasp, given as a 6-DoF pose and a gripper width, generate a physical reasoning trace about the contact geometry, and output a graded viability score. Candidates are synthesized around annotated successes, so many comparisons involve near-misses that differ by millimeters or degrees. After pre-training, the assessment interface is discarded and only the backbone initializes the policy. Controls on identical candidates and matched seeds probe what transfers. Graded targets beat a predictive control supervised by simulated collision and stability outcomes on every seed, a ranking reward adds a gain that compute-matched continued training does not reproduce, and breaking the correspondence between a candidate and either its trace or its score removes the gain in seed-1 alignment diagnostics. Across two VLA pipelines, AAPT reaches $88.8\\%$ on zero-shot LIBERO-Plus and $4.54$ on CALVIN ABC$\\rightarrow$D, gains most under camera and sensor perturbations, and with half of the demonstrations already exceeds a base policy trained on all of them.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-11-30T04:49:19.766622+00:00"
+      }
+    },
+    {
+      "title": "Argus: Toward Low-Drift Human Motion Tracking with Visual-Inertial Odometry Modules",
+      "authors": [
+        "Max Burns",
+        "Maisha Khanum",
+        "Ethan T. Le",
+        "Lilian A. Olukutukei",
+        "Yuhao Huai",
+        "Steven H. Collins",
+        "Monroe Kennedy"
+      ],
+      "summary": "Out-of-lab joint estimation systems primarily rely on IMUs, posing a significant challenge for long-term motion tracking due to drift. To explore this challenge, we present Argus, an open-source wearable for prototyping visual-inertial human motion tracking algorithms. Each Argus module is composed of a Raspberry Pi, battery, camera, and IMU, and can run local visual-inertial odometry (VIO) to estimate pose in real-time. An OpenSim inverse kinematics model is used to convert estimated bone poses to biological joint angles at 50 Hz. We demonstrate the performance of our pipeline with an augmented, off-the-shelf VIO algorithm and camera-based intermittent drift correction through feature matching. In a validation study using optical motion capture, we demonstrate an average angular RMSE of 0.88 degrees with drift rate of 0.19 degrees per minute in single-module tracking using a robot arm. In our initial biomechanical validation, we observed significant error reduction across four of eleven tested upper-limb range of motion exercises due to the ability to recover from poor orientation estimates using visual information. In a lower-limb drift study, we observed an insignificant drift of 0.20 degrees per minute, compared to 1.49 and 3.06 degrees per minute in IMU-only systems. These findings support the use of body-mounted cameras to significantly reduce pose tracking error in human motion estimation in the real world, and offer a platform for continued development of visual-inertial human motion tracking. Website: https://argus-wearable.github.io",
+      "published": "2026-11-25T19:08:01Z",
+      "updated": "2026-11-25T19:08:01Z",
+      "arxiv_id": "2611.35124v1",
+      "abs_url": "http://arxiv.org/abs/2611.35124v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35124v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "Maisha Khanum and Max Burns contributed equally to this work and are listed in random order. 7 pages, 11 figures. This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机械臂"
+      ],
+      "topic": "机械臂",
+      "score": 6,
+      "anchor_terms": [
+        "robot"
+      ],
+      "matched_terms": [
+        "open-source",
+        "robot",
+        "robot arm"
+      ],
+      "title_zh": "Argus: Toward Low-Drift Human Motion Tracking with Visual-Inertial Odometry Modules",
+      "summary_zh": "Out-of-lab joint estimation systems primarily rely on IMUs, posing a significant challenge for long-term motion tracking due to drift. To explore this challenge, we present Argus, an open-source wearable for prototyping visual-inertial human motion tracking algorithms. Each Argus module is composed of a Raspberry Pi, battery, camera, and IMU, and can run local visual-inertial odometry (VIO) to estimate pose in real-time. An OpenSim inverse kinematics model is used to convert estimated bone poses to biological joint angles at 50 Hz. We demonstrate the performance of our pipeline with an augmented, off-the-shelf VIO algorithm and camera-based intermittent drift correction through feature matching. In a validation study using optical motion capture, we demonstrate an average angular RMSE of 0.88 degrees with drift rate of 0.19 degrees per minute in single-module tracking using a robot arm. In our initial biomechanical validation, we observed significant error reduction across four of eleven tested upper-limb range of motion exercises due to the ability to recover from poor orientation estimates using visual information. In a lower-limb drift study, we observed an insignificant drift of 0.20 degrees per minute, compared to 1.49 and 3.06 degrees per minute in IMU-only systems. These findings support the use of body-mounted cameras to significantly reduce pose tracking error in human motion estimation in the real world, and offer a platform for continued development of visual-inertial human motion tracking. Website: https://argus-wearable.github.io",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-11-30T04:49:19.766622+00:00"
+      }
+    },
+    {
+      "title": "Metric 4D Modeling for Embodied Perception",
+      "authors": [
+        "Di Liu",
+        "Xuweiyi Chen",
+        "Cheng Zhang",
+        "Adam Harley",
+        "Zhao Dong",
+        "Tanner Schmidt",
+        "David Caruso",
+        "Pierre Moulon",
+        "Shugao Ma",
+        "Zezhou Cheng",
+        "Richard Newcombe",
+        "Jakob Julian Engel"
+      ],
+      "summary": "Metric 3D geometry and motion are essential for embodied reasoning. Yet existing feedforward 4D models underuse synchronized views and calibrated cameras available to embodied systems. We introduce SCALE4D, a unified feedforward model that predicts metric 3D geometry and trajectories from single- or multiview videos, with optional camera conditioning. A shared point-query representation integrates spatiotemporal attention and cross-view fusion, while metric camera positional encoding incorporates calibrated geometry without compromising physical scale. Geometry-preserving scale augmentation encourages the model to use camera baselines for metric prediction. Beyond supervised learning, SCALE4D's flexible camera conditioning enables asymmetric self-training, where stronger camera-conditioned predictions supervise RGB-only inference on unlabeled videos. Across egocentric and robotic benchmarks, SCALE4D achieves strong metric tracking and depth without ground-truth scale alignment. We further demonstrate zero-shot generalization to larger numbers of views, with performance continuing to improve beyond the maximum of three views seen during training.",
+      "published": "2026-11-25T19:00:47Z",
+      "updated": "2026-11-25T19:00:47Z",
+      "arxiv_id": "2611.35119v1",
+      "abs_url": "http://arxiv.org/abs/2611.35119v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35119v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project page: https://facebookresearch.github.io/rlr_scale4d",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "数据集/评测",
+        "感知与3D理解",
+        "其他机器人"
+      ],
+      "topic": "数据集/评测",
+      "score": 6,
+      "anchor_terms": [
+        "embodied",
+        "robot",
+        "robotic"
+      ],
+      "matched_terms": [
+        "egocentric",
+        "embodied",
+        "robot",
+        "robotic"
+      ],
+      "title_zh": "Metric 4D Modeling for Embodied Perception",
+      "summary_zh": "Metric 3D geometry and motion are essential for embodied reasoning. Yet existing feedforward 4D models underuse synchronized views and calibrated cameras available to embodied systems. We introduce SCALE4D, a unified feedforward model that predicts metric 3D geometry and trajectories from single- or multiview videos, with optional camera conditioning. A shared point-query representation integrates spatiotemporal attention and cross-view fusion, while metric camera positional encoding incorporates calibrated geometry without compromising physical scale. Geometry-preserving scale augmentation encourages the model to use camera baselines for metric prediction. Beyond supervised learning, SCALE4D's flexible camera conditioning enables asymmetric self-training, where stronger camera-conditioned predictions supervise RGB-only inference on unlabeled videos. Across egocentric and robotic benchmarks, SCALE4D achieves strong metric tracking and depth without ground-truth scale alignment. We further demonstrate zero-shot generalization to larger numbers of views, with performance continuing to improve beyond the maximum of three views seen during training.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-11-30T04:49:19.766622+00:00"
       }
     },
     {
@@ -1202,6 +1762,50 @@
       }
     },
     {
+      "title": "FDL: Foot-Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb Exoskeleton",
+      "authors": [
+        "Daeho Lee",
+        "Jeongsu Park",
+        "Hyunjin Choi",
+        "Kyoungchul Kong"
+      ],
+      "summary": "In lower-limb exoskeletons, human movement variability can cause a wearer-robot timing mismatch that increases ground impact at initial contact. Existing controllers modulate assistance via estimated terrain, locomotion mode, or gait phase, rarely using foot-ground distance directly in the control law. This paper integrates direct foot-ground distance feedback into a spring-loaded inverted pendulum (SLIP)-based controller through a foot-ground distance layer (FDL). FDL uses a compact foot-mounted module with four time-of-flight sensors and applies a bounded shortening to the reference leg length. A single-participant pilot study was conducted on a tandem force-plate treadmill across successive FDL off, weak-gain, and strong-gain trials. Relative to the off trial, knee flexion at heel contact was 5.1 and 9.6 degrees greater in the weak and strong trials. Peak anterior-plate force over the first 50 ms was 9.0% and 15.9% lower, and impulse over the first 100 ms was 24.7% and 28.9% lower. FDL used foot-ground distance to adjust the reference leg length before contact, and both active trials showed lower early vertical ground reaction force of the leading limb than the off trial.",
+      "published": "2026-11-25T17:19:38Z",
+      "updated": "2026-11-25T17:19:38Z",
+      "arxiv_id": "2611.35073v1",
+      "abs_url": "http://arxiv.org/abs/2611.35073v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35073v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "7 pages, 5 figures, 4 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "导航与移动",
+        "其他机器人"
+      ],
+      "topic": "导航与移动",
+      "score": 5,
+      "anchor_terms": [
+        "locomotion",
+        "robot"
+      ],
+      "matched_terms": [
+        "locomotion",
+        "robot"
+      ],
+      "title_zh": "FDL: Foot-Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb Exoskeleton",
+      "summary_zh": "In lower-limb exoskeletons, human movement variability can cause a wearer-robot timing mismatch that increases ground impact at initial contact. Existing controllers modulate assistance via estimated terrain, locomotion mode, or gait phase, rarely using foot-ground distance directly in the control law. This paper integrates direct foot-ground distance feedback into a spring-loaded inverted pendulum (SLIP)-based controller through a foot-ground distance layer (FDL). FDL uses a compact foot-mounted module with four time-of-flight sensors and applies a bounded shortening to the reference leg length. A single-participant pilot study was conducted on a tandem force-plate treadmill across successive FDL off, weak-gain, and strong-gain trials. Relative to the off trial, knee flexion at heel contact was 5.1 and 9.6 degrees greater in the weak and strong trials. Peak anterior-plate force over the first 50 ms was 9.0% and 15.9% lower, and impulse over the first 100 ms was 24.7% and 28.9% lower. FDL used foot-ground distance to adjust the reference leg length before contact, and both active trials showed lower early vertical ground reaction force of the leading limb than the off trial.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-11-30T04:49:19.766622+00:00"
+      }
+    },
+    {
       "title": "ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking",
       "authors": [
         "Jasper Gerigk",
@@ -1637,17 +2241,17 @@
       ],
       "summary": "Many embodied world models predict future states in latent spaces optimized for RGB reconstruction, which do not explicitly prioritize object-level semantics and geometry relevant to motion generation. We present MotionRep, a visual representation world model that jointly generates future DINO representations and 3D object flow, coupling semantic and geometric information with object-centric dynamics. To make high-dimensional DINO features amenable to generative modeling, we introduce DINO-VAE, which combines temporal and channel compression with latent regularization to produce compact latents while preserving semantic and geometric information. Conditioned on an initial observation, object query points, and a language instruction, a unified diffusion transformer predicts future visual representations and 3D object flow through joint attention. MotionRep employs asymmetric modality-specific noise schedules to keep the visual stream ahead of 3D object flow during joint denoising, allowing progressively refined future visual representations to guide flow generation. Experiments on simulated and real-world manipulation benchmarks demonstrate that MotionRep outperforms pixel-based baselines in 3D object flow accuracy and generalization to unseen scenes, while requiring only three denoising steps for inference. These results support predictive visual representations as an effective future-state space for object-centric dynamics modeling.",
       "published": "2026-11-25T16:24:11Z",
-      "updated": "2026-11-25T16:24:11Z",
-      "arxiv_id": "2611.34644v1",
-      "abs_url": "http://arxiv.org/abs/2611.34644v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.34644v1",
+      "updated": "2026-11-26T09:16:00Z",
+      "arxiv_id": "2611.34644v2",
+      "abs_url": "http://arxiv.org/abs/2611.34644v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.34644v2",
       "primary_category": "cs.CV",
       "categories": [
         "cs.CV",
         "cs.AI",
         "cs.RO"
       ],
-      "comment": "Project page: https://xyz1206.github.io/MotionRep/",
+      "comment": "Project page: https://motionrep.github.io/",
       "code_url": "",
       "has_code": false,
       "labels": [
@@ -1675,7 +2279,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-11-26T05:47:33.360515+00:00"
+        "generated_at": "2026-11-30T04:49:19.766622+00:00"
       }
     },
     {
@@ -3214,62 +3818,6 @@
       }
     },
     {
-      "title": "WAtcher: Watching Ahead for Safe Robotic Manipulation with Efficient World-Action Models",
-      "authors": [
-        "Ziyu Shan",
-        "Xiao Ma",
-        "Kangrui Yu",
-        "Changjie Wang",
-        "Gaoyuan Wu",
-        "Zaijia Yang",
-        "Chuanrui Zhang",
-        "Qirui Li",
-        "Yanbo Zhang",
-        "Duomin Wang",
-        "Ziwei Wang"
-      ],
-      "summary": "World-action models (WAMs) couple future imagination with action generation, but they execute every action chunk while ignoring the potential risk. To fill this gap, we present WAtcher, a safety-aware world-action framework in which the policy imagines the outcome of the candidate chunk before execution. For fast future preview, WAtcher builds on a compact WAM whose video expert imagines the visual outcome in only two denoising steps. In addition, we propose Safe-Guard, a lightweight module kept outside the WAM that scores each candidate chunk from its imagined outcome and triggers a bounded retreat when the risk is high. Safe-Guard is detachable and can be applied to other WAMs. To train Safe-Guard, we build an autonomous pipeline to collect hazard data from RoboTwin, LIBERO, and a real robot. Specifically, the pipeline perturbs expert demonstrations and labels each candidate chunk from the physical events recorded when it is executed, such as contacts and losses of support. Using the ~25,000 labeled windows from this pipeline, Safe-Guard reaches 92.1% balanced accuracy on a blind set, and cuts hazardous closed-loop trials on training tasks from 27.0% to 10.8% without lowering task success. On a held-out 300-question benchmark, it scores 94.2%, against 72.5% and 63.3% for zero-shot GPT-6-Astra and Claude Opus 5.5. WAtcher also reaches 90.4% and 82.4% average success on RoboTwin 2.0 and ManiSkill3, on par with or above leading WAMs, and 74.0% on five real-world tasks with Safe-Guard on, against 59.5% for $π_{0.5}$. Project page: https://zyshan0929.github.io/WAtcher",
-      "published": "2026-11-25T10:25:08Z",
-      "updated": "2026-11-25T10:25:08Z",
-      "arxiv_id": "2611.34124v1",
-      "abs_url": "http://arxiv.org/abs/2611.34124v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.34124v1",
-      "primary_category": "cs.RO",
-      "categories": [
-        "cs.RO"
-      ],
-      "comment": "12 pages, 4 figures, 6 tables. Project page: https://zyshan0929.github.io/WAtcher",
-      "code_url": "",
-      "has_code": false,
-      "labels": [
-        "机器人操作",
-        "数据集/评测",
-        "其他机器人"
-      ],
-      "topic": "机器人操作",
-      "score": 15,
-      "anchor_terms": [
-        "manipulation",
-        "robot",
-        "robotic"
-      ],
-      "matched_terms": [
-        "libero",
-        "manipulation",
-        "maniskill",
-        "robot",
-        "robotic"
-      ],
-      "title_zh": "WAtcher: Watching Ahead for Safe Robotic Manipulation with Efficient World-Action Models",
-      "summary_zh": "World-action models (WAMs) couple future imagination with action generation, but they execute every action chunk while ignoring the potential risk. To fill this gap, we present WAtcher, a safety-aware world-action framework in which the policy imagines the outcome of the candidate chunk before execution. For fast future preview, WAtcher builds on a compact WAM whose video expert imagines the visual outcome in only two denoising steps. In addition, we propose Safe-Guard, a lightweight module kept outside the WAM that scores each candidate chunk from its imagined outcome and triggers a bounded retreat when the risk is high. Safe-Guard is detachable and can be applied to other WAMs. To train Safe-Guard, we build an autonomous pipeline to collect hazard data from RoboTwin, LIBERO, and a real robot. Specifically, the pipeline perturbs expert demonstrations and labels each candidate chunk from the physical events recorded when it is executed, such as contacts and losses of support. Using the ~25,000 labeled windows from this pipeline, Safe-Guard reaches 92.1% balanced accuracy on a blind set, and cuts hazardous closed-loop trials on training tasks from 27.0% to 10.8% without lowering task success. On a held-out 300-question benchmark, it scores 94.2%, against 72.5% and 63.3% for zero-shot GPT-6-Astra and Claude Opus 5.5. WAtcher also reaches 90.4% and 82.4% average success on RoboTwin 2.0 and ManiSkill3, on par with or above leading WAMs, and 74.0% on five real-world tasks with Safe-Guard on, against 59.5% for $π_{0.5}$. Project page: https://zyshan0929.github.io/WAtcher",
-      "translation": {
-        "language": "zh-CN",
-        "provider": "google",
-        "model": "deep-translator/google",
-        "generated_at": "2026-11-26T05:47:33.360515+00:00"
-      }
-    },
-    {
       "title": "CoTacWAM: Joint Modeling of Vision and Touch for Robotic Manipulation",
       "authors": [
         "Lei Jin",
@@ -4437,18 +4985,18 @@
         "Chang Xu",
         "Daochang Liu"
       ],
-      "summary": "World-action models (WAMs) unify future video prediction and action generation for robotic control, but their reliance on iterative denoising incurs substantial inference costs. Distilling these models into few-step generators offers a promising route to efficient deployment, yet maintaining task performance under aggressive step reduction remains challenging. Existing methods rely on point-wise trajectory consistency distillation, which pursues high visual fidelity while leaving downstream action information unexploited in optimizing video generation, and also lacks explicit distribution-level alignment. To address this, we propose DriftWAM, a few-step WAM distillation framework that incorporates the actions induced by predicted videos into video learning. Specifically, DriftWAM integrates action-aware video drifting, which performs video distribution matching through a joint visual--action similarity kernel to steer sample evolution under the guidance of these induced actions, with action-guided video regularization, which leverages the compatible teacher--student matches identified by the joint kernel to backpropagate action-level gradients directly into the video generator. Evaluations on the RoboTwin 2.0 and LIBERO benchmarks, as well as in real-world robotic manipulation tasks, show that DriftWAM consistently outperforms prior consistency distillation methods across few-step settings at the same inference speed.",
+      "summary": "World-action models (WAMs) unify future video prediction and action generation for robotic control, but their reliance on iterative denoising incurs substantial inference costs. Distilling these models into few-step generators offers a promising route to efficient deployment, yet maintaining task performance under aggressive step reduction remains challenging. Existing methods rely on point-wise trajectory consistency distillation, which pursues high visual fidelity while leaving downstream action information unexploited in optimizing video generation, and also lacks explicit distribution-level alignment. To address this, we propose DriftWAM, a few-step WAM distillation framework that incorporates the actions induced by predicted videos into video learning. Specifically, DriftWAM integrates action-aware video drifting, which performs video distribution matching through a joint visual--action similarity kernel to steer sample evolution under the guidance of these induced actions, with action-guided video regularization, which leverages the compatible teacher--student matches identified by the joint kernel to backpropagate action-level gradients directly into the video generator. Evaluations on the RoboTwin 2.0 and LIBERO benchmarks, as well as in real-world robotic manipulation tasks, show that DriftWAM consistently outperforms prior consistency distillation methods across few-step settings at the same inference speed. Project page: https://minyangli.github.io/driftwam-project-page/",
       "published": "2026-11-25T05:23:59Z",
-      "updated": "2026-11-25T05:23:59Z",
-      "arxiv_id": "2611.33797v1",
-      "abs_url": "http://arxiv.org/abs/2611.33797v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.33797v1",
+      "updated": "2026-11-26T10:34:13Z",
+      "arxiv_id": "2611.33797v2",
+      "abs_url": "http://arxiv.org/abs/2611.33797v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.33797v2",
       "primary_category": "cs.CV",
       "categories": [
         "cs.CV",
         "cs.RO"
       ],
-      "comment": "16 pages, 5 figures",
+      "comment": "16 pages, 5 figures; added project page link and improved layout; results unchanged",
       "code_url": "",
       "has_code": false,
       "labels": [
@@ -4472,12 +5020,12 @@
         "robotic"
       ],
       "title_zh": "DriftWAM: Faster World-Action Models via Action-Aware Video Drifting",
-      "summary_zh": "World-action models (WAMs) unify future video prediction and action generation for robotic control, but their reliance on iterative denoising incurs substantial inference costs. Distilling these models into few-step generators offers a promising route to efficient deployment, yet maintaining task performance under aggressive step reduction remains challenging. Existing methods rely on point-wise trajectory consistency distillation, which pursues high visual fidelity while leaving downstream action information unexploited in optimizing video generation, and also lacks explicit distribution-level alignment. To address this, we propose DriftWAM, a few-step WAM distillation framework that incorporates the actions induced by predicted videos into video learning. Specifically, DriftWAM integrates action-aware video drifting, which performs video distribution matching through a joint visual--action similarity kernel to steer sample evolution under the guidance of these induced actions, with action-guided video regularization, which leverages the compatible teacher--student matches identified by the joint kernel to backpropagate action-level gradients directly into the video generator. Evaluations on the RoboTwin 2.0 and LIBERO benchmarks, as well as in real-world robotic manipulation tasks, show that DriftWAM consistently outperforms prior consistency distillation methods across few-step settings at the same inference speed.",
+      "summary_zh": "World-action models (WAMs) unify future video prediction and action generation for robotic control, but their reliance on iterative denoising incurs substantial inference costs. Distilling these models into few-step generators offers a promising route to efficient deployment, yet maintaining task performance under aggressive step reduction remains challenging. Existing methods rely on point-wise trajectory consistency distillation, which pursues high visual fidelity while leaving downstream action information unexploited in optimizing video generation, and also lacks explicit distribution-level alignment. To address this, we propose DriftWAM, a few-step WAM distillation framework that incorporates the actions induced by predicted videos into video learning. Specifically, DriftWAM integrates action-aware video drifting, which performs video distribution matching through a joint visual--action similarity kernel to steer sample evolution under the guidance of these induced actions, with action-guided video regularization, which leverages the compatible teacher--student matches identified by the joint kernel to backpropagate action-level gradients directly into the video generator. Evaluations on the RoboTwin 2.0 and LIBERO benchmarks, as well as in real-world robotic manipulation tasks, show that DriftWAM consistently outperforms prior consistency distillation methods across few-step settings at the same inference speed. Project page: https://minyangli.github.io/driftwam-project-page/",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-11-26T05:47:33.360515+00:00"
+        "generated_at": "2026-11-30T04:49:19.766622+00:00"
       }
     },
     {
