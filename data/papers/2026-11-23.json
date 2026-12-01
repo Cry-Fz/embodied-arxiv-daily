@@ -1,12 +1,12 @@
 {
   "date": "2026-11-23",
-  "generated_at": "2026-11-30T04:48:05.840053+00:00",
+  "generated_at": "2026-12-01T12:38:46.436529+00:00",
   "timezone": "Asia/Shanghai",
   "source": "arXiv",
   "source_url": "https://arxiv.org/",
   "query": "(cat:cs.RO OR cat:cs.AI OR cat:cs.CV OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.HC OR cat:stat.ML OR cat:eess.SY OR cat:eess.IV) AND submittedDate:[202611230000 TO 202611232359]",
-  "total_fetched": 736,
-  "total_matched": 110,
+  "total_fetched": 746,
+  "total_matched": 111,
   "papers": [
     {
       "title": "ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation",
@@ -1737,16 +1737,16 @@
       }
     },
     {
-      "title": "NoveltyGate: Novelty, Not Error, Decides Which VLA Prefix Tokens to Compute Exactly",
+      "title": "NoveltyGate: Robots Should Compute What They Haven't Seen",
       "authors": [
         "Lemeng Qi"
       ],
-      "summary": "Flow-matching vision-language-action (VLA) models such as $π_{0.5}$ re-encode the camera images and the instruction with a 2B-parameter backbone at every control step, and the feed-forward layers of this prefix account for most of its compute. A natural way to save this compute is to send most tokens through a low-rank MLP and compute exactly only the tokens whose approximation error is large. We find that this intuition is wrong. Even a verifier that knows every token's exact error picks the wrong tokens, producing 1.3--1.7$\\times$ larger action deviation than a simple test of whether a token's input is novel, that is, whether it falls outside the subspace seen during calibration. Large errors concentrate in tokens the policy relies on little, such as the third-person camera, while the novelty test favors the wrist camera, a view the action depends on heavily. We call this the error--reliance gap. Building on it, we propose NoveltyGate, a training-free method that routes each prefix token, once per layer and before any multiplication, to either a low-rank or the original MLP. Deciding once per layer instead of once per matrix product avoids moving wide intermediate tensors and keeps every shape static, so the whole prefix runs as a single CUDA graph. On LIBERO, NoveltyGate accelerates the $π_{0.5}$ prefix by up to 1.61$\\times$, stays 2.7--2.9$\\times$ closer to the original policy than channel pruning and low-rank compression at equal compute, and preserves closed-loop task success.",
+      "summary": "When a robot policy runs its MLPs through low-rank drafts and can afford exact computation for only a fraction of its tokens, which tokens should it choose? The answer is input novelty: how much of a token's MLP input lies outside the subspace seen during calibration. In the $π_{0.5}$ vision-language-action (VLA) prefix, novelty outperforms a verifier that knows every token's exact MLP error. At a 30% exact-token budget the verifier removes 58% of squared MLP error versus 47% for novelty, yet its action deviation is 2.62 seed units versus 2.00; normalizing either score by token magnitude does not change the outcome. Novelty wins because it points where the action reads: its ranking follows the action expert's later attention (rank correlation 0.59) far more closely than exact error does (0.34). Novelty stays essential in world-action models (WAMs), where the action's attention is visible during denoising. In Cosmos Policy, multiplying the previous step's downstream action attention by novelty lowers deviation by 21% on every test observation, reaching 0.33$\\times$ the deviation of novelty alone. Because novelty is read off the MLP input, NoveltyGate decides once at each MLP entrance with a fixed quota, so the whole $π_{0.5}$ prefix runs as one CUDA graph. Those MLPs are compute-bound, and a 30% budget cuts a whole control decision from 194 to 160 ms on a laptop GPU. Like the original policy, NoveltyGate completes all ten paired LIBERO episodes, while an unchecked low-rank prefix completes none.",
       "published": "2026-11-23T17:40:45Z",
-      "updated": "2026-11-23T17:40:45Z",
-      "arxiv_id": "2611.31099v1",
-      "abs_url": "http://arxiv.org/abs/2611.31099v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.31099v1",
+      "updated": "2026-11-28T22:06:03Z",
+      "arxiv_id": "2611.31099v2",
+      "abs_url": "http://arxiv.org/abs/2611.31099v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.31099v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO",
@@ -1757,26 +1757,31 @@
       "has_code": false,
       "labels": [
         "VLA/多模态策略",
-        "数据集/评测"
+        "数据集/评测",
+        "其他机器人"
       ],
       "topic": "VLA/多模态策略",
-      "score": 8,
+      "score": 14,
       "anchor_terms": [
+        "robot",
+        "robot policy",
         "vision-language-action",
         "vla"
       ],
       "matched_terms": [
         "libero",
+        "robot",
+        "robot policy",
         "vision-language-action",
         "vla"
       ],
-      "title_zh": "NoveltyGate: Novelty, Not Error, Decides Which VLA Prefix Tokens to Compute Exactly",
-      "summary_zh": "Flow-matching vision-language-action (VLA) models such as $π_{0.5}$ re-encode the camera images and the instruction with a 2B-parameter backbone at every control step, and the feed-forward layers of this prefix account for most of its compute. A natural way to save this compute is to send most tokens through a low-rank MLP and compute exactly only the tokens whose approximation error is large. We find that this intuition is wrong. Even a verifier that knows every token's exact error picks the wrong tokens, producing 1.3--1.7$\\times$ larger action deviation than a simple test of whether a token's input is novel, that is, whether it falls outside the subspace seen during calibration. Large errors concentrate in tokens the policy relies on little, such as the third-person camera, while the novelty test favors the wrist camera, a view the action depends on heavily. We call this the error--reliance gap. Building on it, we propose NoveltyGate, a training-free method that routes each prefix token, once per layer and before any multiplication, to either a low-rank or the original MLP. Deciding once per layer instead of once per matrix product avoids moving wide intermediate tensors and keeps every shape static, so the whole prefix runs as a single CUDA graph. On LIBERO, NoveltyGate accelerates the $π_{0.5}$ prefix by up to 1.61$\\times$, stays 2.7--2.9$\\times$ closer to the original policy than channel pruning and low-rank compression at equal compute, and preserves closed-loop task success.",
+      "title_zh": "NoveltyGate: Robots Should Compute What They Haven't Seen",
+      "summary_zh": "When a robot policy runs its MLPs through low-rank drafts and can afford exact computation for only a fraction of its tokens, which tokens should it choose? The answer is input novelty: how much of a token's MLP input lies outside the subspace seen during calibration. In the $π_{0.5}$ vision-language-action (VLA) prefix, novelty outperforms a verifier that knows every token's exact MLP error. At a 30% exact-token budget the verifier removes 58% of squared MLP error versus 47% for novelty, yet its action deviation is 2.62 seed units versus 2.00; normalizing either score by token magnitude does not change the outcome. Novelty wins because it points where the action reads: its ranking follows the action expert's later attention (rank correlation 0.59) far more closely than exact error does (0.34). Novelty stays essential in world-action models (WAMs), where the action's attention is visible during denoising. In Cosmos Policy, multiplying the previous step's downstream action attention by novelty lowers deviation by 21% on every test observation, reaching 0.33$\\times$ the deviation of novelty alone. Because novelty is read off the MLP input, NoveltyGate decides once at each MLP entrance with a fixed quota, so the whole $π_{0.5}$ prefix runs as one CUDA graph. Those MLPs are compute-bound, and a 30% budget cuts a whole control decision from 194 to 160 ms on a laptop GPU. Like the original policy, NoveltyGate completes all ten paired LIBERO episodes, while an unchecked low-rank prefix completes none.",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-11-24T07:26:31.897544+00:00"
+        "generated_at": "2026-12-01T12:39:35.490553+00:00"
       }
     },
     {
@@ -1852,17 +1857,17 @@
         "Srirangaraj Setlur",
         "Venu Govindaraju"
       ],
-      "summary": "Social robots face diverse and changing tasks in companionship and education. LLM-based methods can generate task programs, but they still rely on manually developed control interfaces and predefined capabilities. They also lack a general mechanism to optimize completed tasks based on user-specified metrics and reuse performance improvements across tasks.We present EvoMisty, a plugin-based framework that enables coding agents to build and continually improve robot capabilities. EvoMisty builds a control program from official documentation and verifies candidate capabilities on a physical robot. Verified capabilities are stored in an atomic capability library and combined with existing skills to solve tasks. After task completion, EvoMisty can collect execution data, measure user-specified metrics, and iteratively improve task programs. It then distills reusable skills from final solutions into a skill library for future tasks.We evaluate EvoMisty on a physical Misty II robot using Claude Code and Codex. The two agents construct 109 and 107 verified atomic capabilities, respectively. Both complete all 28 AutoMisty benchmark tasks and seven additional tasks beyond AutoMisty's capabilities. Optimization improves all seven evaluated metrics across five tasks. For example, dialogue response latency decreases by 52% and 71%, respectively. Reusing skills from one optimized dialogue task reduces latency by 33% to 72% in three other dialogue tasks without further optimization. All code and experimental videos will be publicly released through the webpage: https://wangxiaoshawn.github.io/projects/evomisty/index.html",
+      "summary": "Social robots face diverse and changing tasks in companionship and education. LLM-based methods can generate task programs, but they still rely on manually developed control interfaces and predefined capabilities. They also lack a general mechanism to optimize completed tasks based on user-specified metrics and reuse performance improvements across tasks.We present EvoMisty, a plugin-based framework that enables coding agents to build and continually improve robot capabilities. EvoMisty builds a control program from official documentation and verifies candidate capabilities on a physical robot. Verified capabilities are stored in an atomic capability library and combined with existing skills to solve tasks. After task completion, EvoMisty can collect execution data, measure user-specified metrics, and iteratively improve task programs. It then distills reusable skills from final solutions into a skill library for future tasks.We evaluate EvoMisty on a physical Misty II robot using Claude Code and Codex. The two agents construct 109 and 107 verified atomic capabilities, respectively. Both complete all 28 AutoMisty benchmark tasks and seven additional tasks beyond AutoMisty's capabilities. Optimization improves all seven evaluated metrics across five tasks. For example, dialogue response latency decreases by 52% and 71%, respectively. Reusing skills from one optimized dialogue task reduces latency by 33% to 72% in three other dialogue tasks without further optimization.",
       "published": "2026-11-23T17:31:51Z",
-      "updated": "2026-11-23T17:31:51Z",
-      "arxiv_id": "2611.31341v1",
-      "abs_url": "http://arxiv.org/abs/2611.31341v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.31341v1",
+      "updated": "2026-11-27T01:38:58Z",
+      "arxiv_id": "2611.31341v2",
+      "abs_url": "http://arxiv.org/abs/2611.31341v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.31341v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
       ],
-      "comment": "",
+      "comment": "Project: https://wangxiaoshawn.github.io/projects/evomisty/index.html",
       "code_url": "",
       "has_code": false,
       "labels": [
@@ -1878,12 +1883,12 @@
         "robot"
       ],
       "title_zh": "EvoMisty: Building, Optimizing, and Evolving Capabilities on a Social Robot",
-      "summary_zh": "Social robots face diverse and changing tasks in companionship and education. LLM-based methods can generate task programs, but they still rely on manually developed control interfaces and predefined capabilities. They also lack a general mechanism to optimize completed tasks based on user-specified metrics and reuse performance improvements across tasks.We present EvoMisty, a plugin-based framework that enables coding agents to build and continually improve robot capabilities. EvoMisty builds a control program from official documentation and verifies candidate capabilities on a physical robot. Verified capabilities are stored in an atomic capability library and combined with existing skills to solve tasks. After task completion, EvoMisty can collect execution data, measure user-specified metrics, and iteratively improve task programs. It then distills reusable skills from final solutions into a skill library for future tasks.We evaluate EvoMisty on a physical Misty II robot using Claude Code and Codex. The two agents construct 109 and 107 verified atomic capabilities, respectively. Both complete all 28 AutoMisty benchmark tasks and seven additional tasks beyond AutoMisty's capabilities. Optimization improves all seven evaluated metrics across five tasks. For example, dialogue response latency decreases by 52% and 71%, respectively. Reusing skills from one optimized dialogue task reduces latency by 33% to 72% in three other dialogue tasks without further optimization. All code and experimental videos will be publicly released through the webpage: https://wangxiaoshawn.github.io/projects/evomisty/index.html",
+      "summary_zh": "Social robots face diverse and changing tasks in companionship and education. LLM-based methods can generate task programs, but they still rely on manually developed control interfaces and predefined capabilities. They also lack a general mechanism to optimize completed tasks based on user-specified metrics and reuse performance improvements across tasks.We present EvoMisty, a plugin-based framework that enables coding agents to build and continually improve robot capabilities. EvoMisty builds a control program from official documentation and verifies candidate capabilities on a physical robot. Verified capabilities are stored in an atomic capability library and combined with existing skills to solve tasks. After task completion, EvoMisty can collect execution data, measure user-specified metrics, and iteratively improve task programs. It then distills reusable skills from final solutions into a skill library for future tasks.We evaluate EvoMisty on a physical Misty II robot using Claude Code and Codex. The two agents construct 109 and 107 verified atomic capabilities, respectively. Both complete all 28 AutoMisty benchmark tasks and seven additional tasks beyond AutoMisty's capabilities. Optimization improves all seven evaluated metrics across five tasks. For example, dialogue response latency decreases by 52% and 71%, respectively. Reusing skills from one optimized dialogue task reduces latency by 33% to 72% in three other dialogue tasks without further optimization.",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-11-25T05:53:20.492769+00:00"
+        "generated_at": "2026-12-01T12:39:35.490553+00:00"
       }
     },
     {
@@ -3111,7 +3116,7 @@
     {
       "title": "Part-wise Certified State Estimation of Articulated Objects from Passive Stereo",
       "authors": [
-        "Orion Desbonnet",
+        "Orion Debonnet",
         "Kei Higuchi",
         "Alex Sykes",
         "Ayush Deshmukh",
@@ -3121,10 +3126,10 @@
       ],
       "summary": "Robots in manufacturing often handle thin, hinged objects known from CAD models that change shape during the task, like folding cartons. Monitoring such tasks requires estimating the object's articulation state, its pose and the shape of any semi-deformable part. Learning-based estimators generalise across objects but lose precision while handling thin parts. Model-based fitting is precise but often needs accurate depth, a close initial estimate and a clean object mask. We present part-wise certification of an articulated object's state, estimated from passive stereo. Our estimator rivals the precision of the best model-based fitting method without using depth, a close initial estimate or a mask. We detect the corners that the CAD model defines in both stereo images and fit the articulated model to them. Geometric certificates, which we extend from rigid to articulated objects, then tell whether to trust each part, because the fit returns a state even for hidden parts. Certified estimates on unlabelled video become labels that improve sim-to-real transfer. On five of seven simulated objects, we locate the parts we certify three to five times more precisely than the strongest learned baseline on the same readings, given depth and true masks. On a real folding carton, our median corner error on the end panels is 2.1% of the carton's size, at least 40% lower than every learned baseline and also lower than a depth-based fit initialised near the true state.",
       "published": "2026-11-23T13:10:10Z",
-      "updated": "2026-11-23T13:10:10Z",
-      "arxiv_id": "2611.30646v1",
-      "abs_url": "http://arxiv.org/abs/2611.30646v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.30646v1",
+      "updated": "2026-11-30T14:45:02Z",
+      "arxiv_id": "2611.30646v2",
+      "abs_url": "http://arxiv.org/abs/2611.30646v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.30646v2",
       "primary_category": "cs.CV",
       "categories": [
         "cs.CV"
@@ -3152,7 +3157,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-11-24T07:26:31.897544+00:00"
+        "generated_at": "2026-12-01T12:39:35.490553+00:00"
       }
     },
     {
@@ -3663,10 +3668,10 @@
       ],
       "summary": "Demonstrations show how a task can be completed, but differences in embodiment, appearance, and execution speed make it difficult to identify the guidance relevant to the robot's current progress. We introduce JEPA-ICL, a vision-language-action framework that couples predictive planning with demonstration learning. The policy learns to plan by predicting ordered future states in JEPA feature space up to subtask completion, capturing what remains to be accomplished. These plans guide action generation and locate relevant stages in demonstrations, whose JEPA-supervised content features provide progress-aligned context. Learning from this context, in turn, updates the shared policy that produces the plans and actions. This coupling connects anticipating the robot's own execution with reusing demonstrated experience. On the Imitator Game, JEPA-ICL achieves 80.0% seen-task success under C15 pretraining, outperforming Zero-WAM by 12.0 percentage points. Without contextual demonstrations, JEPA-ICL outperforms the VLA-JEPA variant without human-video pretraining, improving success rates from 96.1% to 97.6% on LIBERO and from 62.9% to 73.2% on LIBERO-Plus. With demonstration-based training and contextual guidance at inference, LIBERO-Plus success further increases from 73.2% to 75.2%.",
       "published": "2026-11-23T11:32:22Z",
-      "updated": "2026-11-26T17:50:52Z",
-      "arxiv_id": "2611.30516v2",
-      "abs_url": "http://arxiv.org/abs/2611.30516v2",
-      "pdf_url": "https://arxiv.org/pdf/2611.30516v2",
+      "updated": "2026-11-30T08:03:00Z",
+      "arxiv_id": "2611.30516v3",
+      "abs_url": "http://arxiv.org/abs/2611.30516v3",
+      "pdf_url": "https://arxiv.org/pdf/2611.30516v3",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO",
@@ -3704,7 +3709,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-11-30T04:48:42.898543+00:00"
+        "generated_at": "2026-12-01T12:39:35.490553+00:00"
       }
     },
     {
@@ -4589,15 +4594,15 @@
       ],
       "summary": "World action models guide robots by predicting the effects of actions or generating commands from observations. A model may compare hundreds of candidate futures before acting, repeatedly reading weights that must fit in device memory. Post-training quantization reduces the number of bits used to store pretrained weights, but a smaller model is not necessarily a deployable one: temporary tensors can exceed graphics processing unit (GPU) memory limits, while even small prediction errors can change the selected action. This creates two coupled challenges: identifying bit assignments that preserve task performance and determining which of them meet real execution constraints, without exhausting costly task trials. We present PTQ4WAM, a framework for choosing layer-wise bit assignments and execution routes under memory, latency and task-evaluation budgets. Calibration measurements guide candidate proposals, optionally with a language model agent. We profile full-model routes on the GPU before spending task trials on feasible assignments. Fusing group rescaling and reading visual history in place can make an otherwise infeasible assignment deployable. Across 15 workloads from four model families, the median task score is 99.2% of the corresponding 32-bit floating-point (FP32) score. On fixed GPU replays, the median speedup over FP32 is 2.36 times and the median reduction in peak allocated memory is 71.5%. The code will be released soon.",
       "published": "2026-11-23T07:38:32Z",
-      "updated": "2026-11-25T11:14:37Z",
-      "arxiv_id": "2611.30195v2",
-      "abs_url": "http://arxiv.org/abs/2611.30195v2",
-      "pdf_url": "https://arxiv.org/pdf/2611.30195v2",
+      "updated": "2026-11-30T04:43:11Z",
+      "arxiv_id": "2611.30195v3",
+      "abs_url": "http://arxiv.org/abs/2611.30195v3",
+      "pdf_url": "https://arxiv.org/pdf/2611.30195v3",
       "primary_category": "cs.CV",
       "categories": [
         "cs.CV"
       ],
-      "comment": "",
+      "comment": "This paper is withdrawn because it was submitted without the approval of all co-authors",
       "code_url": "",
       "has_code": false,
       "labels": [
@@ -4618,7 +4623,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-11-26T05:43:33.625180+00:00"
+        "generated_at": "2026-12-01T12:39:35.490553+00:00"
       }
     },
     {
@@ -4766,6 +4771,50 @@
         "provider": "google",
         "model": "deep-translator/google",
         "generated_at": "2026-11-24T07:26:31.897544+00:00"
+      }
+    },
+    {
+      "title": "Hidden Hazards: Placement-Controlled Camera Degradation and Training-Free Temporal Repair for Driving VLA Models",
+      "authors": [
+        "Zikun Guo",
+        "Chongchong Song"
+      ],
+      "summary": "Camera degradation in driving often affects only part of the view: low sun, oncoming headlights, and lens dirt degrade one region of one camera while the rest stays clear. Existing robustness benchmarks corrupt the whole frame, conflating image degradation with occlusion of a road user. This paper introduces bench, a hazard-indexed degradation benchmark for end-to-end driving. Bench projects each annotated hazard on the driven path into the camera image, placing glare or lens occlusion either over the hazard or at a matched position away from it. Tunnel-exit overexposure, fog, and rain complete the benchmark, each with persistent and sudden onset. Experiments with three driving vision-language-action models on nuScenes show that concealing the hazard alters the plan, whereas the same degradation at a matched position leaves it unchanged. AutoVLA and Impromptu-VLA maintain or increase speed when the hazard is concealed, and AutoVLA shows a higher collision rate. Qwen-Drive slows under local degradation but shows a higher collision rate under fog. Degradation preserving clean frames in the input history has little effect on safety, and the main effects persist in real night recordings. Based on these results, this paper proposes method, a training-free temporal reference fill that detects degraded regions relative to the last clean frame, refills small regions from this reference, and substitutes the reference for frames that are largely lost. Method reduces collision rate under the conditions that degrade each planner, with no significant increase on clean input in daylight, rain, and night. On held-out scenes, a method variant with a dehazing branch achieves a lower collision rate under hazard occlusion than recent learned restoration, flare removal, and video inpainting models. A clean temporal reference is therefore an effective training-free repair for camera-based driving planners.",
+      "published": "2026-11-23T07:02:58Z",
+      "updated": "2026-11-23T07:02:58Z",
+      "arxiv_id": "2611.38009v1",
+      "abs_url": "http://arxiv.org/abs/2611.38009v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38009v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "11pages 5 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "VLA/多模态策略",
+        "数据集/评测"
+      ],
+      "topic": "VLA/多模态策略",
+      "score": 8,
+      "anchor_terms": [
+        "vision-language-action",
+        "vla"
+      ],
+      "matched_terms": [
+        "vision-language-action",
+        "vla",
+        "vla model"
+      ],
+      "title_zh": "Hidden Hazards: Placement-Controlled Camera Degradation and Training-Free Temporal Repair for Driving VLA Models",
+      "summary_zh": "Camera degradation in driving often affects only part of the view: low sun, oncoming headlights, and lens dirt degrade one region of one camera while the rest stays clear. Existing robustness benchmarks corrupt the whole frame, conflating image degradation with occlusion of a road user. This paper introduces bench, a hazard-indexed degradation benchmark for end-to-end driving. Bench projects each annotated hazard on the driven path into the camera image, placing glare or lens occlusion either over the hazard or at a matched position away from it. Tunnel-exit overexposure, fog, and rain complete the benchmark, each with persistent and sudden onset. Experiments with three driving vision-language-action models on nuScenes show that concealing the hazard alters the plan, whereas the same degradation at a matched position leaves it unchanged. AutoVLA and Impromptu-VLA maintain or increase speed when the hazard is concealed, and AutoVLA shows a higher collision rate. Qwen-Drive slows under local degradation but shows a higher collision rate under fog. Degradation preserving clean frames in the input history has little effect on safety, and the main effects persist in real night recordings. Based on these results, this paper proposes method, a training-free temporal reference fill that detects degraded regions relative to the last clean frame, refills small regions from this reference, and substitutes the reference for frames that are largely lost. Method reduces collision rate under the conditions that degrade each planner, with no significant increase on clean input in daylight, rain, and night. On held-out scenes, a method variant with a dehazing branch achieves a lower collision rate under hazard occlusion than recent learned restoration, flare removal, and video inpainting models. A clean temporal reference is therefore an effective training-free repair for camera-based driving planners.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-01T12:39:35.490553+00:00"
       }
     },
     {
