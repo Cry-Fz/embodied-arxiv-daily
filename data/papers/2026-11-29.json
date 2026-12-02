@@ -1,11 +1,11 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-12-01T12:39:15.794271+00:00",
+  "generated_at": "2026-12-02T18:50:25.515935+00:00",
   "timezone": "Asia/Shanghai",
   "source": "arXiv",
   "source_url": "https://arxiv.org/",
   "query": "(cat:cs.RO OR cat:cs.AI OR cat:cs.CV OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.HC OR cat:stat.ML OR cat:eess.SY OR cat:eess.IV) AND submittedDate:[202611290000 TO 202611292359]",
-  "total_fetched": 439,
+  "total_fetched": 442,
   "total_matched": 79,
   "papers": [
     {
@@ -653,19 +653,21 @@
       "title": "HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours",
       "authors": [
         "Yucheng Wang",
+        "Min Du",
+        "Liu Liu",
         "Zhizhong Su"
       ],
-      "summary": "HoloMotion-1 demonstrated zero-shot humanoid tracking with a 0.4B-parameter sparse MoE Transformer trained in about 9,200 GPU-hours. HoloMotion-1.5 retains this architecture for real-time control, running one shared generalist expert and just two of 1,024 residual experts per control step. Imagined updates help train MLP trackers, but a large Transformer bank makes dense expert evaluation costly at every imagined step. HoloMotion-1.5 trains the generalist once and freezes it while learning residual specialists in small parallel groups without expert-specific curation or clustering. It then distills and trains a reference-only global router before fitting a residual gate. Compact streaming gives the learner access to more than 10,000 hours of motion under a fixed memory budget. The complete training recipe uses 83 active GPU-hours. Across three public datasets, HoloMotion-1.5 achieves 90.36% success on held-out HumanTracker, highest among compared policies without global pose inputs. Full-motion XY-aligned errors on MotionChallenge are 25.88 mm on LAFAN1 and 17.66 mm on BONES-SEED, 53% and 36% below prior published bests.",
+      "summary": "HoloMotion-1 demonstrated zero-shot humanoid tracking with a 0.4B-parameter sparse MoE Transformer trained on over 2,000 hours of motion. Training required about 9,200 GPU-hours, limiting adaptation to new applications. To make large-scale tracker training more accessible, HoloMotion-1.5 introduces a three-stage framework that separates shared control, residual specialization, and global routing. Groups learn residual specialists in parallel on the same frozen generalist and evaluate only their own experts during imagined rollouts. We fix expert weights and fit a global router and gate that read only the reference. Compact streaming supports roughly five times as much motion data, over 10,000 hours. Training from prepared references is budgeted at 83 active GPU-hours, less than 1% of the previous GPU time. The tracker sets new bests on all three benchmark tracks. It achieves 90.36% success on held-out HumanTracker, highest among compared policies without global pose inputs. Full-motion XY-aligned errors on MotionChallenge are 25.88 mm on LAFAN1 and 17.66 mm on BONES-SEED, 53% and 36% below prior published bests.",
       "published": "2026-11-29T18:57:58Z",
-      "updated": "2026-11-29T18:57:58Z",
-      "arxiv_id": "2611.39976v1",
-      "abs_url": "http://arxiv.org/abs/2611.39976v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.39976v1",
+      "updated": "2026-12-01T04:35:57Z",
+      "arxiv_id": "2611.39976v2",
+      "abs_url": "http://arxiv.org/abs/2611.39976v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.39976v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
       ],
-      "comment": "18 pages, 5 figures, 6 tables. Technical report",
+      "comment": "18 pages, 6 figures, 6 tables. Revised the abstract and conclusion, clarified the three-stage training framework, and added HoloDeploy runtime measurements",
       "code_url": "",
       "has_code": false,
       "labels": [
@@ -682,12 +684,12 @@
         "humanoid"
       ],
       "title_zh": "HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours",
-      "summary_zh": "HoloMotion-1 demonstrated zero-shot humanoid tracking with a 0.4B-parameter sparse MoE Transformer trained in about 9,200 GPU-hours. HoloMotion-1.5 retains this architecture for real-time control, running one shared generalist expert and just two of 1,024 residual experts per control step. Imagined updates help train MLP trackers, but a large Transformer bank makes dense expert evaluation costly at every imagined step. HoloMotion-1.5 trains the generalist once and freezes it while learning residual specialists in small parallel groups without expert-specific curation or clustering. It then distills and trains a reference-only global router before fitting a residual gate. Compact streaming gives the learner access to more than 10,000 hours of motion under a fixed memory budget. The complete training recipe uses 83 active GPU-hours. Across three public datasets, HoloMotion-1.5 achieves 90.36% success on held-out HumanTracker, highest among compared policies without global pose inputs. Full-motion XY-aligned errors on MotionChallenge are 25.88 mm on LAFAN1 and 17.66 mm on BONES-SEED, 53% and 36% below prior published bests.",
+      "summary_zh": "HoloMotion-1 demonstrated zero-shot humanoid tracking with a 0.4B-parameter sparse MoE Transformer trained on over 2,000 hours of motion. Training required about 9,200 GPU-hours, limiting adaptation to new applications. To make large-scale tracker training more accessible, HoloMotion-1.5 introduces a three-stage framework that separates shared control, residual specialization, and global routing. Groups learn residual specialists in parallel on the same frozen generalist and evaluate only their own experts during imagined rollouts. We fix expert weights and fit a global router and gate that read only the reference. Compact streaming supports roughly five times as much motion data, over 10,000 hours. Training from prepared references is budgeted at 83 active GPU-hours, less than 1% of the previous GPU time. The tracker sets new bests on all three benchmark tracks. It achieves 90.36% success on held-out HumanTracker, highest among compared policies without global pose inputs. Full-motion XY-aligned errors on MotionChallenge are 25.88 mm on LAFAN1 and 17.66 mm on BONES-SEED, 53% and 36% below prior published bests.",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-01T12:48:50.148444+00:00"
+        "generated_at": "2026-12-02T18:51:25.030969+00:00"
       }
     },
     {
@@ -1799,15 +1801,16 @@
         "Jinhua Zhao",
         "Wenhan Luo",
         "Mengyu Wang",
+        "Mac Schwager",
         "Paul Liang",
         "Fangneng Zhan"
       ],
       "summary": "Agentic robotics studies how robots autonomously select and coordinate available capabilities to achieve goals, using interaction feedback to revise their behavior. Recent foundation models offer new ways to interpret goals, plan actions, and assess outcomes, but translating these abilities into effective physical behavior requires decisions grounded in the robot's observations, execution capabilities, and operating constraints. This survey investigates how recent robotic systems address this challenge through four functional aspects: perception and state representation; action interfaces and execution requirements; decision-making, planning, and coordination; and closed-loop feedback and capability improvement. Across these aspects, we analyze how foundation models, classical robotic methods, and learned policies contribute to acquiring relevant information, choosing feasible actions, and adjusting execution in agentic robotic pipelines. Within these pipelines, we further investigate how closed-loop feedback connects task execution with capability improvement, including changes to skills, programs, and models. We review benchmarks and reported results to assess how existing evaluations measure agentic execution and capability improvement, accounting for task demands, operating conditions, and externally provided information and execution support. We conclude by outlining research directions for reliable agentic execution and capability improvement, emphasizing how to perform evaluation reliably across tasks in real-world operation.",
       "published": "2026-11-29T11:42:09Z",
-      "updated": "2026-11-29T11:42:09Z",
-      "arxiv_id": "2611.39572v1",
-      "abs_url": "http://arxiv.org/abs/2611.39572v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.39572v1",
+      "updated": "2026-12-01T03:49:07Z",
+      "arxiv_id": "2611.39572v2",
+      "abs_url": "http://arxiv.org/abs/2611.39572v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.39572v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -1839,7 +1842,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-01T12:48:50.148444+00:00"
+        "generated_at": "2026-12-02T18:51:25.030969+00:00"
       }
     },
     {
@@ -2172,10 +2175,10 @@
       ],
       "summary": "In this paper, we present KitchenVLM, a multimodal framework for generating and optimizing executable robot actions from human instructional videos. While recent advances in video understanding and step generation have shown promising results, translating these steps into robot-executable actions remains challenging, particularly for complex, long-horizon tasks such as those in kitchen environments. These challenges arise from domain discrepancies between human videos and robotic settings, as well as mismatches between human actions and robot capabilities. KitchenVLM addresses these issues with an agentic feedback loop, where vision-language models (VLMs) serve as evaluators and planners to detect object or state mismatches, assess action feasibility, and generate corrective steps that refine execution. By incorporating keyframe selection, language-guided segmentation, and robot verification, KitchenVLM refines robotic plans to ensure contextual accuracy and executability. Through perspective evaluation and correction, our framework enhances the adaptability and robustness of robotic task execution in kitchen environments, advancing the integration of VLMs into robot learning and executable plan correction. Project page: https://kl-research.github.io/kitchenvlm",
       "published": "2026-11-29T10:02:56Z",
-      "updated": "2026-11-29T10:02:56Z",
-      "arxiv_id": "2611.39507v1",
-      "abs_url": "http://arxiv.org/abs/2611.39507v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.39507v1",
+      "updated": "2026-12-01T05:01:47Z",
+      "arxiv_id": "2611.39507v2",
+      "abs_url": "http://arxiv.org/abs/2611.39507v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.39507v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO",
@@ -2206,7 +2209,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-01T12:48:50.148444+00:00"
+        "generated_at": "2026-12-02T18:51:25.030969+00:00"
       }
     },
     {
@@ -2883,10 +2886,10 @@
       ],
       "summary": "Pretrained Vision-Language-Action (VLA) models provide a powerful foundation for robot manipulation, yet adapting them to heterogeneous control demands remains challenging. Such heterogeneity arises not only across tasks but also within individual executions, where manipulation transitions through approach, grasping, transport, and placement, each requiring distinct control behaviors. Conventional low-rank adaptation (LoRA) relies on static parameter updates, while temporally adaptive variants remain constrained by predefined conditioning structures. We introduce GenVLA, an execution-conditioned parameter generation framework that dynamically synthesizes low-rank updates for a VLA's vision-language backbone and action expert from current visual-language features and short-term execution history. By generating distinct updates throughout closed-loop execution, GenVLA constructs an expressive parameter family from individually low-rank adaptations. Importantly, these generated updates exhibit structured variations associated with evolving manipulation stages, without requiring explicit phase supervision or online optimization. Experiments on LIBERO, RoboTwin 2.0, and real-world manipulation demonstrate strong performance, achieving 93.0% average success rate on LIBERO with rank-4 updates. Further ablations and parameter-space analyses validate the benefits of dynamic generation and reveal execution-dependent adaptation patterns. Code will be available soon.",
       "published": "2026-11-29T06:30:29Z",
-      "updated": "2026-11-29T06:30:29Z",
-      "arxiv_id": "2611.39395v1",
-      "abs_url": "http://arxiv.org/abs/2611.39395v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.39395v1",
+      "updated": "2026-12-01T04:05:42Z",
+      "arxiv_id": "2611.39395v2",
+      "abs_url": "http://arxiv.org/abs/2611.39395v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.39395v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO",
@@ -2928,7 +2931,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-01T12:48:50.148444+00:00"
+        "generated_at": "2026-12-02T18:51:25.030969+00:00"
       }
     },
     {
