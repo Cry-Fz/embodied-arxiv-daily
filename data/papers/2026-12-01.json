@@ -1,12 +1,12 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-03T22:47:46.847509+00:00",
+  "generated_at": "2026-12-04T11:51:22.009733+00:00",
   "timezone": "Asia/Shanghai",
   "source": "arXiv",
   "source_url": "https://arxiv.org/",
   "query": "(cat:cs.RO OR cat:cs.AI OR cat:cs.CV OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.HC OR cat:stat.ML OR cat:eess.SY OR cat:eess.IV) AND submittedDate:[202612010000 TO 202612012359]",
-  "total_fetched": 941,
-  "total_matched": 148,
+  "total_fetched": 949,
+  "total_matched": 150,
   "papers": [
     {
       "title": "Beyond the Average Velocity: Temporal Moments and a Legendre View of MeanFlow",
@@ -1436,6 +1436,51 @@
       }
     },
     {
+      "title": "Objev: A Unified Object-Centric Decision Model",
+      "authors": [
+        "Kaining Ying",
+        "Henghui Ding"
+      ],
+      "summary": "We study whether a single candidate-selection model can make object-level decisions across image referring, reasoning segmentation, video track selection, and object association. We present Objev, which takes an image or video, a question, and candidate masks, boxes, or tracks from an external generator, and outputs a probability for every candidate in one forward pass to select one, several, or no instances. Each candidate enters a vision-language model as a hybrid instance, a token pooled from the model's own visual features followed by its box as text, and a Yes/No readout scores all candidates without generating an answer. One checkpoint per scale (0.8B, 4B, and 9B) is trained on all tasks. We also introduce Objev-Bench, groups of related image and video questions whose answers must stay fixed when options are reordered or added, and must change when the question, the referenced instance, or the target changes. Objev-4B achieves 64.6% exact-set accuracy on Objev-Bench test, against at most 18.2% for released decision models, and 77.8 gIoU on gRefCOCO val versus 68.9 for RAS-13B using the same candidates. Because a RAS-style selector trained with the same backbone and data matches Objev-4B there, this lead stems mostly from backbone and data. Under the same training recipe, hybrid instances outperform text boxes and object tokens by 3.0 and 1.8 points on Objev-Bench test, while generating the answer is more accurate but slower. Accuracy is bounded by candidate recall and by the question types seen in training.",
+      "published": "2026-12-01T18:59:08Z",
+      "updated": "2026-12-01T18:59:08Z",
+      "arxiv_id": "2612.04416v1",
+      "abs_url": "http://arxiv.org/abs/2612.04416v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04416v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project Page: https://fudancvl.github.io/robotics/objev/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "感知与3D理解",
+        "其他机器人"
+      ],
+      "topic": "感知与3D理解",
+      "score": 6,
+      "anchor_terms": [
+        "robot",
+        "robotic",
+        "robotics"
+      ],
+      "matched_terms": [
+        "object-centric",
+        "robot",
+        "robotic",
+        "robotics"
+      ],
+      "title_zh": "Objev: A Unified Object-Centric Decision Model",
+      "summary_zh": "We study whether a single candidate-selection model can make object-level decisions across image referring, reasoning segmentation, video track selection, and object association. We present Objev, which takes an image or video, a question, and candidate masks, boxes, or tracks from an external generator, and outputs a probability for every candidate in one forward pass to select one, several, or no instances. Each candidate enters a vision-language model as a hybrid instance, a token pooled from the model's own visual features followed by its box as text, and a Yes/No readout scores all candidates without generating an answer. One checkpoint per scale (0.8B, 4B, and 9B) is trained on all tasks. We also introduce Objev-Bench, groups of related image and video questions whose answers must stay fixed when options are reordered or added, and must change when the question, the referenced instance, or the target changes. Objev-4B achieves 64.6% exact-set accuracy on Objev-Bench test, against at most 18.2% for released decision models, and 77.8 gIoU on gRefCOCO val versus 68.9 for RAS-13B using the same candidates. Because a RAS-style selector trained with the same backbone and data matches Objev-4B there, this lead stems mostly from backbone and data. Under the same training recipe, hybrid instances outperform text boxes and object tokens by 3.0 and 1.8 points on Objev-Bench test, while generating the answer is more accurate but slower. Accuracy is bounded by candidate recall and by the question types seen in training.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-04T11:51:58.684447+00:00"
+      }
+    },
+    {
       "title": "Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation",
       "authors": [
         "Daniel Ekpo",
@@ -1487,6 +1532,64 @@
         "provider": "google",
         "model": "deep-translator/google",
         "generated_at": "2026-12-02T18:56:36.295489+00:00"
+      }
+    },
+    {
+      "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+      "authors": [
+        "Junwei Yu",
+        "Tsung-Han Wu",
+        "Zirui Wang",
+        "Fangzhou Zhao",
+        "Guanyou Li",
+        "Joseph E. Gonzalez",
+        "Adam Yala",
+        "David M. Chan",
+        "XuDong Wang",
+        "Trevor Darrell"
+      ],
+      "summary": "Combining System 2 VLM planners with System 1 low-level policies is a powerful approach to agentic robotics. However, existing VLM planners often fail to track the outcomes of System 1 action execution, leading to commands that conflict with the current world state. To address this issue, we introduce InSync, the first reinforcement learning (RL) framework for agentic robotics to explicitly align System 2 planning with System 1 execution through turn-level feedback. InSync extends GRPO with a world-state verifier that provides rewards at two stages. Before execution, the verifier checks whether proposed commands account for expected state changes; after execution, it checks whether subsequent plans adapt to actual execution outcomes. The verifier is used only during training, so the planner requires no privileged world-state information at inference. Our framework supports a wide range of low-level policies, including symbolic skill executors, VLAs, and WAMs. Across EB-ALFRED and RoboLab-120, InSync consistently outperforms existing RL baselines with up to 4.5x better training efficiency than GRPO. Furthermore, InSync generalizes to unseen environments and tasks, achieving at least 1.3x higher task success and 3x fewer planning inconsistencies than prior agentic RL methods on EB-Habitat. It also transfers across low-level policies from $π_{0.5}$ to Cosmos3-Nano-Policy without further training.",
+      "published": "2026-12-01T18:57:16Z",
+      "updated": "2026-12-01T18:57:16Z",
+      "arxiv_id": "2612.04415v1",
+      "abs_url": "http://arxiv.org/abs/2612.04415v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04415v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comment": "23 pages, 9 figures, 14 tables. Project page: https://InSync-robotics.github.io",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "世界模型与仿真",
+        "强化/模仿学习",
+        "其他机器人"
+      ],
+      "topic": "世界模型与仿真",
+      "score": 14,
+      "anchor_terms": [
+        "reinforcement learning",
+        "robot",
+        "robotic",
+        "robotics"
+      ],
+      "matched_terms": [
+        "habitat",
+        "reinforcement learning",
+        "robot",
+        "robotic",
+        "robotics"
+      ],
+      "title_zh": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+      "summary_zh": "Combining System 2 VLM planners with System 1 low-level policies is a powerful approach to agentic robotics. However, existing VLM planners often fail to track the outcomes of System 1 action execution, leading to commands that conflict with the current world state. To address this issue, we introduce InSync, the first reinforcement learning (RL) framework for agentic robotics to explicitly align System 2 planning with System 1 execution through turn-level feedback. InSync extends GRPO with a world-state verifier that provides rewards at two stages. Before execution, the verifier checks whether proposed commands account for expected state changes; after execution, it checks whether subsequent plans adapt to actual execution outcomes. The verifier is used only during training, so the planner requires no privileged world-state information at inference. Our framework supports a wide range of low-level policies, including symbolic skill executors, VLAs, and WAMs. Across EB-ALFRED and RoboLab-120, InSync consistently outperforms existing RL baselines with up to 4.5x better training efficiency than GRPO. Furthermore, InSync generalizes to unseen environments and tasks, achieving at least 1.3x higher task success and 3x fewer planning inconsistencies than prior agentic RL methods on EB-Habitat. It also transfers across low-level policies from $π_{0.5}$ to Cosmos3-Nano-Policy without further training.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-04T11:51:58.684447+00:00"
       }
     },
     {
@@ -1661,7 +1764,7 @@
       }
     },
     {
-      "title": "PhysGenHOI: Physics-Conditioned Hand--Object Interaction Video Generation",
+      "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
       "authors": [
         "Binzhu Xie",
         "Sicheng Zhang",
@@ -1671,12 +1774,12 @@
         "Pheng-Ann Heng",
         "Shi Qiu"
       ],
-      "summary": "Video generation models synthesize visually plausible hand--object interactions, yet visual plausibility does not imply physical validity. How an object is manipulated by a hand depends on both the object's physical properties and the way the hand interacts with it. The same hand action can produce different object responses under different physical conditions. % The challenge is therefore to generate hand actions and object responses that are consistent with each other and with the specified physical conditions. We propose PhysGenHOI, a framework that generates hand--object interaction videos aligned with the physical condition. Specifically, we introduce explicit physical reasoning to generate a physics program and verify it in simulation. In addition, we retrieve a hand motion according to the interaction type and fit it to the object, ensuring the coordination between the hand action and the simulated response. The simulated object response and fitted hand motion together form PhysState, which conditions a pretrained video model. Moreover, we apply a dedicated physics-reward optimization to encourage the generated hand and object motions to follow PhysState while maintaining background consistency. Experiments on 300 configurations spanning physical quantities of mass, mass distribution, friction, restitution, torque, and fragility show improved physical consistency and visual realism over state-of-the-art baselines. PhysGenHOI also generates frame-aligned human--robot video pairs in a pick-and-place case, demonstrating potential use in scalable robot learning. Project page: https://binzhuxie.github.io/PhysGenHOI/",
+      "summary": "Video generation models synthesize visually plausible hand--object interactions, yet visual plausibility does not imply physical validity. How an object is manipulated by a hand depends on both the object's physical properties and the way the hand interacts with it. The same hand action can produce different object responses under different physical conditions. The challenge is therefore to generate hand actions and object responses that are consistent with each other and with the specified physical conditions. We propose PhysGenHOI, a framework that generates hand--object interaction videos aligned with the physical condition. Specifically, we introduce explicit physical reasoning to generate a physics program and verify it in simulation. In addition, we retrieve a hand motion according to the interaction type and fit it to the object, ensuring the coordination between the hand action and the simulated response. The simulated object response and fitted hand motion together form PhysState, which conditions a pretrained video model. Moreover, we apply a dedicated physics-reward optimization to encourage the generated hand and object motions to follow PhysState while maintaining background consistency. Experiments on 300 configurations spanning physical quantities of mass, mass distribution, friction, restitution, torque, and fragility show improved physical consistency and visual realism over state-of-the-art baselines. PhysGenHOI also generates frame-aligned human--robot video pairs in a pick-and-place case, demonstrating potential use in scalable robot learning. Project page: https://binzhuxie.github.io/PhysGenHOI/.",
       "published": "2026-12-01T17:59:19Z",
-      "updated": "2026-12-01T17:59:19Z",
-      "arxiv_id": "2612.02329v1",
-      "abs_url": "http://arxiv.org/abs/2612.02329v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.02329v1",
+      "updated": "2026-12-03T01:57:17Z",
+      "arxiv_id": "2612.02329v2",
+      "abs_url": "http://arxiv.org/abs/2612.02329v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.02329v2",
       "primary_category": "cs.CV",
       "categories": [
         "cs.CV"
@@ -1700,13 +1803,13 @@
         "robot",
         "robot learning"
       ],
-      "title_zh": "PhysGenHOI: Physics-Conditioned Hand--Object Interaction Video Generation",
-      "summary_zh": "Video generation models synthesize visually plausible hand--object interactions, yet visual plausibility does not imply physical validity. How an object is manipulated by a hand depends on both the object's physical properties and the way the hand interacts with it. The same hand action can produce different object responses under different physical conditions. % The challenge is therefore to generate hand actions and object responses that are consistent with each other and with the specified physical conditions. We propose PhysGenHOI, a framework that generates hand--object interaction videos aligned with the physical condition. Specifically, we introduce explicit physical reasoning to generate a physics program and verify it in simulation. In addition, we retrieve a hand motion according to the interaction type and fit it to the object, ensuring the coordination between the hand action and the simulated response. The simulated object response and fitted hand motion together form PhysState, which conditions a pretrained video model. Moreover, we apply a dedicated physics-reward optimization to encourage the generated hand and object motions to follow PhysState while maintaining background consistency. Experiments on 300 configurations spanning physical quantities of mass, mass distribution, friction, restitution, torque, and fragility show improved physical consistency and visual realism over state-of-the-art baselines. PhysGenHOI also generates frame-aligned human--robot video pairs in a pick-and-place case, demonstrating potential use in scalable robot learning. Project page: https://binzhuxie.github.io/PhysGenHOI/",
+      "title_zh": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
+      "summary_zh": "Video generation models synthesize visually plausible hand--object interactions, yet visual plausibility does not imply physical validity. How an object is manipulated by a hand depends on both the object's physical properties and the way the hand interacts with it. The same hand action can produce different object responses under different physical conditions. The challenge is therefore to generate hand actions and object responses that are consistent with each other and with the specified physical conditions. We propose PhysGenHOI, a framework that generates hand--object interaction videos aligned with the physical condition. Specifically, we introduce explicit physical reasoning to generate a physics program and verify it in simulation. In addition, we retrieve a hand motion according to the interaction type and fit it to the object, ensuring the coordination between the hand action and the simulated response. The simulated object response and fitted hand motion together form PhysState, which conditions a pretrained video model. Moreover, we apply a dedicated physics-reward optimization to encourage the generated hand and object motions to follow PhysState while maintaining background consistency. Experiments on 300 configurations spanning physical quantities of mass, mass distribution, friction, restitution, torque, and fragility show improved physical consistency and visual realism over state-of-the-art baselines. PhysGenHOI also generates frame-aligned human--robot video pairs in a pick-and-place case, demonstrating potential use in scalable robot learning. Project page: https://binzhuxie.github.io/PhysGenHOI/.",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-02T18:56:36.295489+00:00"
+        "generated_at": "2026-12-04T11:51:58.684447+00:00"
       }
     },
     {
@@ -3904,10 +4007,10 @@
       ],
       "summary": "Useful demonstrations for humanoid learning span diverse scenes and tasks, satisfy physical constraints, and carry dense per-frame annotations. Human videos are a scalable source, typically used by reconstructing and retargeting human and object motion. However, monocular reconstruction errors often leave the robot penetrating surfaces or losing contact, and the problem becomes ill-posed in egocentric views where most of the body is out of sight. We argue that human video is most valuable for what happens (scene, objects, and actions) rather than how pixels move. We present ReEnact, a data engine that re-enacts human videos at the task level instead of reconstructing them. From a first- or third-person video, a coding agent writes a task specification that a physics-aligned compiler synthesizes and repairs into verified whole-body dexterous motion before rendering. Rendering synchronized multi-view images and multimodal annotations from this single motion ensures exact image-label alignment in simulation. Each demonstration is diversified at two label-preserving levels: re-verified specification edits vary objects, layouts, and timing, while depth-conditioned sim-to-real transfer varies visual appearance. Using RGB alone without 3D scene or object priors, ReEnact produces physically feasible demonstrations across household tasks where 4D reconstruction fails, and supports closed-loop humanoid VLA post-training across unseen scenes without teleoperation.",
       "published": "2026-12-01T12:01:52Z",
-      "updated": "2026-12-01T12:01:52Z",
-      "arxiv_id": "2612.01632v1",
-      "abs_url": "http://arxiv.org/abs/2612.01632v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.01632v1",
+      "updated": "2026-12-03T08:48:06Z",
+      "arxiv_id": "2612.01632v2",
+      "abs_url": "http://arxiv.org/abs/2612.01632v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.01632v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -3947,7 +4050,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-02T18:56:36.295489+00:00"
+        "generated_at": "2026-12-04T11:51:58.684447+00:00"
       }
     },
     {
@@ -4278,10 +4381,10 @@
       ],
       "summary": "In the same scene and under the same command, serving different users often requires different physical behaviors in both final outcomes and execution processes, yet embodied benchmarks largely assume user invariance and only score generic completion of a single canonical goal. We introduce PersonaRobotBench, a benchmark for personalized robot execution that pairs 1,000 shared user profiles (20 MatrAIx background-and-habit attributes and multi-session HRI histories) with 100 daily tasks and 217 fixed-scene counterfactual personas on a Unitree G1 humanoid in NVIDIA Isaac Sim across five outcome-and-process criteria. To separate misunderstanding the user from understanding the preference but failing to execute it, PersonaRobotBench couples Stage 1 preference inference, Stage 2 oracle-persona execution with joint outcome-and-process verification, and cross-persona trajectory scoring. Future work can use this design to test how richer histories or clarification affect inference and to define verifiable outcomes and processes for new tasks. Benchmarking five frontier model families reveals three conclusions. (1) Generic task completion can overstate true-user fulfillment. Grounding preferences via HRI raises the correctly matched contribution to true-user fulfillment from 7.4-15.4% to 14.4-31.2%. (2) Across all five models, preference inference is reliable when user evidence is identifiable (98.3-100%), but collapses to uneven habit defaults under missing or conflicting cues. (3) Even with the ground-truth preference supplied, every planner exhibits severe within-task execution asymmetry across personas (14.9-32.9% strict success and 11.4-20.9 pp within-task persona gaps). Together, these diagnostics establish PersonaRobotBench as a standardized testbed for building robot policies that both understand whom they serve and reliably execute how each user requires a task to be done.",
       "published": "2026-12-01T10:20:15Z",
-      "updated": "2026-12-01T10:20:15Z",
-      "arxiv_id": "2612.01475v1",
-      "abs_url": "http://arxiv.org/abs/2612.01475v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.01475v1",
+      "updated": "2026-12-03T00:26:09Z",
+      "arxiv_id": "2612.01475v2",
+      "abs_url": "http://arxiv.org/abs/2612.01475v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.01475v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -4314,7 +4417,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-02T18:56:36.295489+00:00"
+        "generated_at": "2026-12-04T11:51:58.684447+00:00"
       }
     },
     {
@@ -4475,10 +4578,10 @@
       ],
       "summary": "Event sensing encodes local brightness changes with fine temporal structure, complementing the appearance and semantic context of RGB images. Yet exploiting this complementary signal for robot manipulation without requiring an event camera at deployment remains challenging. We introduce DreamPulse, a slow--fast event-residual world action model that learns multi-rate dynamics from RGB keyframes and event supervision while retaining RGB-only visual input at inference. A 1.77M-parameter event encoder--decoder compresses polarity-separated temporal windows into intermediate dynamics targets, replacing dense intermediate RGB prediction while preserving the action sampling rate. In the Event Residual Dynamics module, a shared causal diffusion transformer jointly models event residuals, actions, and a terminal RGB state. During training, EventBridge aligns a summary of each chunk's predicted residuals with the difference between its final and initial RGB features. At deployment, PulseRollout jointly denoises event and action latents without rendering future images. Compared with DreamZero on H20 GPUs, DreamPulse reduces the time per early training update by 81% and latency per 24-action chunk by 64%. On LIBERO-Plus, DreamPulse achieves 84.6% success under lighting changes and 79.6% overall. Under normal lighting, DreamPulse completes the physical pick-and-place task in all 20 trials.",
       "published": "2026-12-01T09:58:07Z",
-      "updated": "2026-12-01T09:58:07Z",
-      "arxiv_id": "2612.01440v1",
-      "abs_url": "http://arxiv.org/abs/2612.01440v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.01440v1",
+      "updated": "2026-12-03T12:33:51Z",
+      "arxiv_id": "2612.01440v2",
+      "abs_url": "http://arxiv.org/abs/2612.01440v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.01440v2",
       "primary_category": "cs.AI",
       "categories": [
         "cs.AI"
@@ -4511,7 +4614,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-02T18:56:36.295489+00:00"
+        "generated_at": "2026-12-04T11:51:58.684447+00:00"
       }
     },
     {
@@ -6682,16 +6785,16 @@
       ],
       "summary": "Scaling robot learning requires large amounts of visual experience paired with robot actions, yet collecting such data in the real world is costly and difficult to scale. Physics simulators offer controllable interactions and accurate dynamics, while foundation video models provide powerful priors for photorealistic generation. However, translating simulated interactions into realistic videos remains challenging, as generated appearance can drift from physical states, particularly under object motion, occlusion, and novel viewpoints. We introduce WorldLifter, a physics-grounded video generation framework that transforms a single real-world image into diverse, action-controllable robot interaction videos. An agent-driven pipeline reconstructs task-relevant objects for physical simulation, while a foundation video model renders their interactions without requiring a complete 3D scene. By grounding visual appearance in simulated geometry through 3D anchors, entity-centric scene memory, and cross-view attention, WorldLifter achieves accurate physical control and consistent visual generation across motion and unseen viewpoints. Experiments show that WorldLifter achieves superior physical accuracy and visual consistency over existing video generation methods. More importantly, policies trained from scratch and pretrained agents both benefit from WorldLifter-generated experience, achieving improved real-world performance and substantially outperforming conventional simulation and video generation baselines.",
       "published": "2026-12-01T04:58:35Z",
-      "updated": "2026-12-01T04:58:35Z",
-      "arxiv_id": "2612.00969v1",
-      "abs_url": "http://arxiv.org/abs/2612.00969v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.00969v1",
+      "updated": "2026-12-03T03:35:33Z",
+      "arxiv_id": "2612.00969v2",
+      "abs_url": "http://arxiv.org/abs/2612.00969v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.00969v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO",
         "cs.CV"
       ],
-      "comment": "26 pages, 26 figures, including supplementary material. CVPR 2027 submission. Lifu Wei and Songhe Wang contributed equally",
+      "comment": "26 pages, 26 figures, including supplementary material. Lifu Wei and Songhe Wang contributed equally",
       "code_url": "",
       "has_code": false,
       "labels": [
@@ -6716,7 +6819,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-02T18:56:36.295489+00:00"
+        "generated_at": "2026-12-04T11:51:58.684447+00:00"
       }
     },
     {

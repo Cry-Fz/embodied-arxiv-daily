@@ -1,13 +1,65 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-03T22:47:53.198543+00:00",
+  "generated_at": "2026-12-04T11:51:27.557577+00:00",
   "timezone": "Asia/Shanghai",
   "source": "arXiv",
   "source_url": "https://arxiv.org/",
   "query": "(cat:cs.RO OR cat:cs.AI OR cat:cs.CV OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.HC OR cat:stat.ML OR cat:eess.SY OR cat:eess.IV) AND submittedDate:[202612020000 TO 202612022359]",
-  "total_fetched": 591,
-  "total_matched": 108,
+  "total_fetched": 696,
+  "total_matched": 118,
   "papers": [
+    {
+      "title": "LangSteer: Inference-Time Steering of Generative Policies with Language-Derived Value Maps",
+      "authors": [
+        "Michal Lewkowicz",
+        "Aryan Naveen",
+        "Nick Walker",
+        "Nicholas Roy",
+        "Andreea Bobu"
+      ],
+      "summary": "A robot helping a person in unstructured environments must adapt the same skill to many situations to align with the person's directed preference. Natural language is an intuitive interface for this kind of guidance, yet the dominant approach to language-conditioned manipulation fuses semantic interpretation with motion generation into a single learned model. Such a model must cover a combinatorial space of scene constraints and phrasings, and adapting to new situations or wordings typically requires retraining or fine-tuning the policy. Our key insight is that semantic task specification and low-level motion generation should be decoupled, so that resolving an instruction against the scene happens outside the policy and does not compromise action generation. We introduce LangSteer, an inference-time steering framework that uses a vision-language model to convert each instruction into a set of value maps over the 3D scene, and injects gradients of those maps into the policy's denoising loop. On CALVIN, across both $π_{0.5}$ and 3DDA, LangSteer stays within at most 3.1 percentage points of its unperturbed success rate under four systematic instruction perturbations, while the language-conditioned baseline loses up to 50.4 points and falls as low as 16.3% on the hardest axis. Additional experiments demonstrate LangSteer's ability to satisfy scene-grounded spatial and rotational preferences in simulation and on real hardware. Code is available at https://github.com/MIT-CLEAR-Lab/LangSteer.",
+      "published": "2026-12-02T21:27:14Z",
+      "updated": "2026-12-02T21:27:14Z",
+      "arxiv_id": "2612.04646v1",
+      "abs_url": "http://arxiv.org/abs/2612.04646v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04646v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "comment": "9 pages, 4 figures, 2 tables. Code: https://github.com/MIT-CLEAR-Lab/LangSteer",
+      "code_url": "https://github.com/MIT-CLEAR-Lab/LangSteer",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "机器人操作",
+        "VLA/多模态策略",
+        "世界模型与仿真",
+        "数据集/评测",
+        "感知与3D理解",
+        "其他机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 8,
+      "anchor_terms": [
+        "manipulation",
+        "robot"
+      ],
+      "matched_terms": [
+        "calvin",
+        "manipulation",
+        "robot"
+      ],
+      "title_zh": "LangSteer: Inference-Time Steering of Generative Policies with Language-Derived Value Maps",
+      "summary_zh": "A robot helping a person in unstructured environments must adapt the same skill to many situations to align with the person's directed preference. Natural language is an intuitive interface for this kind of guidance, yet the dominant approach to language-conditioned manipulation fuses semantic interpretation with motion generation into a single learned model. Such a model must cover a combinatorial space of scene constraints and phrasings, and adapting to new situations or wordings typically requires retraining or fine-tuning the policy. Our key insight is that semantic task specification and low-level motion generation should be decoupled, so that resolving an instruction against the scene happens outside the policy and does not compromise action generation. We introduce LangSteer, an inference-time steering framework that uses a vision-language model to convert each instruction into a set of value maps over the 3D scene, and injects gradients of those maps into the policy's denoising loop. On CALVIN, across both $π_{0.5}$ and 3DDA, LangSteer stays within at most 3.1 percentage points of its unperturbed success rate under four systematic instruction perturbations, while the language-conditioned baseline loses up to 50.4 points and falls as low as 16.3% on the hardest axis. Additional experiments demonstrate LangSteer's ability to satisfy scene-grounded spatial and rotational preferences in simulation and on real hardware. Code is available at https://github.com/MIT-CLEAR-Lab/LangSteer.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-04T11:52:25.038242+00:00"
+      }
+    },
     {
       "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
       "authors": [
@@ -105,6 +157,51 @@
         "provider": "google",
         "model": "deep-translator/google",
         "generated_at": "2026-12-03T22:52:50.479543+00:00"
+      }
+    },
+    {
+      "title": "OrthoSLAM: Aerial Localization and Mapping without a Surface Model",
+      "authors": [
+        "Oussema Dhaouadi",
+        "Dominik Muhle",
+        "Nick Alexander Hübner",
+        "Markus Gross",
+        "Daniel Cremers"
+      ],
+      "summary": "Accurate six-degree-of-freedom localization is essential for unmanned aerial vehicle navigation when satellite positioning is unreliable. Prior work has addressed this problem by matching live images against geographically referenced orthophotos. Co-registered digital surface models (DSMs) provide height-aligned 3D anchor positions that enable perspective-n-point camera localization. Misaligned, coarse, inaccurate, or out-of-date DSM data can corrupt this camera localization. We propose OrthoBA, a sliding-window bundle adjustment estimator that jointly estimates georeferenced camera poses and landmark heights without a DSM. We examine weak tilt constraints on flat ground and show how inertial and relative altitude measurements can constrain both orientation and vertical drift. We then build OrthoSLAM on top of this back end and sensor constraints to enable online localization and sparse mapping, using the orthophoto as the sole reference map. With an approximate initial pose, the system achieves near-meter horizontal accuracy and higher joint pose recall than all baselines without a DSM input across 10 synthetic and 26 real flights. With OrthoSLAM, we extend aerial localization and sparse mapping to areas without a high-resolution surface model. Code: https://github.com/tum-vision/OrthoSLAM",
+      "published": "2026-12-02T18:02:56Z",
+      "updated": "2026-12-03T18:25:49Z",
+      "arxiv_id": "2612.04261v2",
+      "abs_url": "http://arxiv.org/abs/2612.04261v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.04261v2",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project page: https://tum-vision.github.io/OrthoSLAM/ Code: https://github.com/tum-vision/OrthoSLAM/",
+      "code_url": "https://github.com/tum-vision/OrthoSLAM",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "导航与移动",
+        "感知与3D理解"
+      ],
+      "topic": "导航与移动",
+      "score": 3,
+      "anchor_terms": [
+        "navigation"
+      ],
+      "matched_terms": [
+        "navigation",
+        "slam"
+      ],
+      "title_zh": "OrthoSLAM: Aerial Localization and Mapping without a Surface Model",
+      "summary_zh": "Accurate six-degree-of-freedom localization is essential for unmanned aerial vehicle navigation when satellite positioning is unreliable. Prior work has addressed this problem by matching live images against geographically referenced orthophotos. Co-registered digital surface models (DSMs) provide height-aligned 3D anchor positions that enable perspective-n-point camera localization. Misaligned, coarse, inaccurate, or out-of-date DSM data can corrupt this camera localization. We propose OrthoBA, a sliding-window bundle adjustment estimator that jointly estimates georeferenced camera poses and landmark heights without a DSM. We examine weak tilt constraints on flat ground and show how inertial and relative altitude measurements can constrain both orientation and vertical drift. We then build OrthoSLAM on top of this back end and sensor constraints to enable online localization and sparse mapping, using the orthophoto as the sole reference map. With an approximate initial pose, the system achieves near-meter horizontal accuracy and higher joint pose recall than all baselines without a DSM input across 10 synthetic and 26 real flights. With OrthoSLAM, we extend aerial localization and sparse mapping to areas without a high-resolution surface model. Code: https://github.com/tum-vision/OrthoSLAM",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-04T11:52:25.038242+00:00"
       }
     },
     {
@@ -573,6 +670,381 @@
         "provider": "google",
         "model": "deep-translator/google",
         "generated_at": "2026-12-03T22:52:50.479543+00:00"
+      }
+    },
+    {
+      "title": "EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos",
+      "authors": [
+        "Andrew Sangwoo Ye",
+        "Jiaqi Chen",
+        "Marc Pollefeys",
+        "Taein Kwon"
+      ],
+      "summary": "Manipulating articulated objects requires identifying the relevant part and predicting how it can move. We present EgoArt, an instruction-conditioned model that grounds the task-relevant part from a single RGB image and predicts its 3D articulation affordance, including the mask, interaction point, motion type, axis, hinge, and motion extent. These predictions directly define a 3D interaction trajectory. To reduce reliance on limited 3D annotations, we bridge 2D human hand trajectories and 3D articulation through an analytic trajectory generator, allowing egocentric videos without 3D labels to supervise explicit articulation parameters. The same formulation also supports joint training with 3D-labelled data, for which we derive a closed-form trajectory loss that requires neither explicit trajectory sampling nor annotated motion extent. Trained jointly on SceneFun3D, HOI4D, EPIC-KITCHENS, and ARCTIC, EgoArt improves axis and hinge estimation over prior image-based articulation methods while generalizing to object categories seen only in 2D human video.",
+      "published": "2026-12-02T23:04:57Z",
+      "updated": "2026-12-02T23:04:57Z",
+      "arxiv_id": "2612.04728v1",
+      "abs_url": "http://arxiv.org/abs/2612.04728v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04728v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "comment": "9 pages, 6 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "感知与3D理解"
+      ],
+      "topic": "感知与3D理解",
+      "score": 6,
+      "anchor_terms": [
+        "affordance"
+      ],
+      "matched_terms": [
+        "affordance",
+        "egocentric"
+      ],
+      "title_zh": "EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos",
+      "summary_zh": "Manipulating articulated objects requires identifying the relevant part and predicting how it can move. We present EgoArt, an instruction-conditioned model that grounds the task-relevant part from a single RGB image and predicts its 3D articulation affordance, including the mask, interaction point, motion type, axis, hinge, and motion extent. These predictions directly define a 3D interaction trajectory. To reduce reliance on limited 3D annotations, we bridge 2D human hand trajectories and 3D articulation through an analytic trajectory generator, allowing egocentric videos without 3D labels to supervise explicit articulation parameters. The same formulation also supports joint training with 3D-labelled data, for which we derive a closed-form trajectory loss that requires neither explicit trajectory sampling nor annotated motion extent. Trained jointly on SceneFun3D, HOI4D, EPIC-KITCHENS, and ARCTIC, EgoArt improves axis and hinge estimation over prior image-based articulation methods while generalizing to object categories seen only in 2D human video.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-04T11:52:25.038242+00:00"
+      }
+    },
+    {
+      "title": "AEGIS: Almost Surely Safe Offline Reinforcement Learning",
+      "authors": [
+        "Junseo Lee",
+        "Hyeokjin Kwon",
+        "Songhwai Oh"
+      ],
+      "summary": "Ensuring safety guarantees in offline reinforcement learning remains challenging, especially when safety constraints must hold almost surely. Moreover, as pre-specifying a single safety budget (constraint threshold) is often challenging, it is desirable to learn a foundation policy that can be deployed across a broad range of budgets. We introduce AEGIS (Almost-sure Epigraph-Guided Implicit Safety), a safe offline RL framework that can guide diffusion policy training via critics that account for almost-sure constraints across various feasible budgets. AEGIS characterizes the feasible set of initial state-budget pairs as the epigraph of a feasibility critic updated via the worst-case backup. Building on the proposed characterization, we extend implicit Q-learning (IQL) to train both feasibility and reward critics. We use these critics to bias a diffusion policy toward high-value feasible actions. Consequently, AEGIS turns diffusion from a generative prior into a safety-aware controller, enabling a single general policy to respect various budgets without further tuning. Empirical results on the DSRL benchmark and humanoid locomotion tasks show that AEGIS achieves high feasibility with competitive returns, generalizing across feasible constraint thresholds.",
+      "published": "2026-12-02T22:53:15Z",
+      "updated": "2026-12-02T22:53:15Z",
+      "arxiv_id": "2612.04716v1",
+      "abs_url": "http://arxiv.org/abs/2612.04716v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04716v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": "NeurIPS 2026",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "导航与移动",
+        "强化/模仿学习",
+        "人形与灵巧",
+        "数据集/评测",
+        "双足机器人"
+      ],
+      "topic": "导航与移动",
+      "score": 9,
+      "anchor_terms": [
+        "humanoid",
+        "locomotion",
+        "reinforcement learning"
+      ],
+      "matched_terms": [
+        "diffusion policy",
+        "humanoid",
+        "locomotion",
+        "offline reinforcement learning",
+        "reinforcement learning"
+      ],
+      "title_zh": "AEGIS: Almost Surely Safe Offline Reinforcement Learning",
+      "summary_zh": "Ensuring safety guarantees in offline reinforcement learning remains challenging, especially when safety constraints must hold almost surely. Moreover, as pre-specifying a single safety budget (constraint threshold) is often challenging, it is desirable to learn a foundation policy that can be deployed across a broad range of budgets. We introduce AEGIS (Almost-sure Epigraph-Guided Implicit Safety), a safe offline RL framework that can guide diffusion policy training via critics that account for almost-sure constraints across various feasible budgets. AEGIS characterizes the feasible set of initial state-budget pairs as the epigraph of a feasibility critic updated via the worst-case backup. Building on the proposed characterization, we extend implicit Q-learning (IQL) to train both feasibility and reward critics. We use these critics to bias a diffusion policy toward high-value feasible actions. Consequently, AEGIS turns diffusion from a generative prior into a safety-aware controller, enabling a single general policy to respect various budgets without further tuning. Empirical results on the DSRL benchmark and humanoid locomotion tasks show that AEGIS achieves high feasibility with competitive returns, generalizing across feasible constraint thresholds.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-04T11:52:25.038242+00:00"
+      }
+    },
+    {
+      "title": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
+      "authors": [
+        "1-Rachel Hill",
+        "2-Tom Owen",
+        "3-Julian Hough",
+        "4-Muneeb Ahmad"
+      ],
+      "summary": "Artificial Intelligence (AI) is increasingly adopted within UK public sector governance, yet technological innovation within Anti-Social Behaviour (ASB) intervention and practitioner training remains limited. This work presents the Complex Persona Embodiment Framework (CPEF), a multi-factorial framework built using existing research on LLM embodied tone, ASB forms, and psychological theory, designed to create complex LLM persona embodiment for practitioner training. The work further presents a pilot study that tested Claude's Haiku 4.5 model was able to understand and embody CPEF, but iterative prompt and system engineering was required to improve conversational pacing, immersion, and contextual appropriateness, demonstrated through interaction excerpts. CPEF opens the possibility for complex persona embodiment in ASB victim simulation training settings.",
+      "published": "2026-12-02T22:51:10Z",
+      "updated": "2026-12-02T22:51:10Z",
+      "arxiv_id": "2612.04711v1",
+      "abs_url": "http://arxiv.org/abs/2612.04711v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04711v1",
+      "primary_category": "cs.HC",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "comment": "Preprint of an accepted paper peer-reviewed and presented at the UK AI Research Symposium (UKAIRS 2026), 24-25 November 2026, Edinburgh. This symposium has no proceedings",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "世界模型与仿真",
+        "其他机器人"
+      ],
+      "topic": "世界模型与仿真",
+      "score": 2,
+      "anchor_terms": [
+        "embodied"
+      ],
+      "matched_terms": [
+        "embodied"
+      ],
+      "title_zh": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
+      "summary_zh": "Artificial Intelligence (AI) is increasingly adopted within UK public sector governance, yet technological innovation within Anti-Social Behaviour (ASB) intervention and practitioner training remains limited. This work presents the Complex Persona Embodiment Framework (CPEF), a multi-factorial framework built using existing research on LLM embodied tone, ASB forms, and psychological theory, designed to create complex LLM persona embodiment for practitioner training. The work further presents a pilot study that tested Claude's Haiku 4.5 model was able to understand and embody CPEF, but iterative prompt and system engineering was required to improve conversational pacing, immersion, and contextual appropriateness, demonstrated through interaction excerpts. CPEF opens the possibility for complex persona embodiment in ASB victim simulation training settings.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-04T11:52:25.038242+00:00"
+      }
+    },
+    {
+      "title": "Teaching Robots to Grasp Unknown Objects using Foundation Models and Quality-Diversity Algorithms",
+      "authors": [
+        "Alessandro Tarsi",
+        "Mohamed Amine Marnissi",
+        "Mahdi Khoramshahi",
+        "Stephane Doncieux"
+      ],
+      "summary": "Grasping novel objects typically requires large training datasets, careful tuning, and expert knowledge. We present a modular architecture that learns to grasp a previously unseen object autonomously, from a single stereo image pair and a text prompt, in about six minutes. Once a novel object is placed in front of the robot, the system leverages foundation models and quality-diversity algorithms to learn to grasp it. Foundation models handle perception: SAM 3 segments the target object, SAM 3D reconstructs its mesh, and SAM-6D estimates its pose. For grasp generation, we introduce QD-Grasp 2, a quality-diversity algorithm that generates a large, diverse set of high-quality grasps in simulation. The object's mesh, the object templates for coarse pose estimation and the grasp candidates are generated offline. At inference, the system estimates the object pose, ranks the candidate grasps, and computes and executes the best collision-free grasp trajectory. The proposed approach was tested on 30 objects and achieved a success rate of $92.8\\%$. Source code and videos are available at the project page: https://aletarsi.github.io/grasp_unknown_objects/.",
+      "published": "2026-12-02T22:39:07Z",
+      "updated": "2026-12-02T22:39:07Z",
+      "arxiv_id": "2612.04702v1",
+      "abs_url": "http://arxiv.org/abs/2612.04702v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04702v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "世界模型与仿真",
+        "数据集/评测",
+        "感知与3D理解",
+        "其他机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 10,
+      "anchor_terms": [
+        "grasp",
+        "grasping",
+        "robot"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "grasp",
+        "grasping",
+        "robot"
+      ],
+      "title_zh": "Teaching Robots to Grasp Unknown Objects using Foundation Models and Quality-Diversity Algorithms",
+      "summary_zh": "Grasping novel objects typically requires large training datasets, careful tuning, and expert knowledge. We present a modular architecture that learns to grasp a previously unseen object autonomously, from a single stereo image pair and a text prompt, in about six minutes. Once a novel object is placed in front of the robot, the system leverages foundation models and quality-diversity algorithms to learn to grasp it. Foundation models handle perception: SAM 3 segments the target object, SAM 3D reconstructs its mesh, and SAM-6D estimates its pose. For grasp generation, we introduce QD-Grasp 2, a quality-diversity algorithm that generates a large, diverse set of high-quality grasps in simulation. The object's mesh, the object templates for coarse pose estimation and the grasp candidates are generated offline. At inference, the system estimates the object pose, ranks the candidate grasps, and computes and executes the best collision-free grasp trajectory. The proposed approach was tested on 30 objects and achieved a success rate of $92.8\\%$. Source code and videos are available at the project page: https://aletarsi.github.io/grasp_unknown_objects/.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-04T11:52:25.038242+00:00"
+      }
+    },
+    {
+      "title": "Learning from kinodynamic demonstrations for robotic selective fruit harvesting",
+      "authors": [
+        "Alejandro Velasquez",
+        "Cindy Grimm",
+        "Joseph R. Davidson"
+      ],
+      "summary": "Selective fruit harvesting is a multi-phase task that involves complex perception and motion. The picking process consists of three distinct stages, with different perception modalities for each. During approach the primary modality is visual, while establishing the grasp and the actual picking motion are driven by tactile/force feedback. We propose using learning from demonstration to teach a robot to pick apples with a gripper custom-designed for the task. Because the touch sensing modalities for the robot are different than human ones (air pressure and wrist force-torque) we use a puppeteering approach for collecting demonstrations. We collected over 374 kinesthetic demonstrations using a physical apple proxy that has similar physical characteristics to a real apple pick. We then train three Long Short Term Memory (LSTM) models to predict the End Effector (EEF) twist, one for each phase. The approach phase uses visual (in-hand camera plus time of flight) data, while the grasp and pick phase primarily use force-torque measured at the wrist. We trained the LSTM models on a subset of data, and evaluated the models on the remaining subset. The trained models were then tested by performing novel end-to-end pick sequences. In in-lab trials, we achieved success rates of 95%, 88%, and 97% for the approach, contact, and pick phases, respectively, and 83% for the full harvest cycle",
+      "published": "2026-12-02T22:12:46Z",
+      "updated": "2026-12-02T22:12:46Z",
+      "arxiv_id": "2612.04687v1",
+      "abs_url": "http://arxiv.org/abs/2612.04687v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04687v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "9 pages, 8 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "感知与3D理解",
+        "其他机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 9,
+      "anchor_terms": [
+        "grasp",
+        "robot",
+        "robotic",
+        "tactile"
+      ],
+      "matched_terms": [
+        "grasp",
+        "robot",
+        "robotic",
+        "tactile"
+      ],
+      "title_zh": "Learning from kinodynamic demonstrations for robotic selective fruit harvesting",
+      "summary_zh": "Selective fruit harvesting is a multi-phase task that involves complex perception and motion. The picking process consists of three distinct stages, with different perception modalities for each. During approach the primary modality is visual, while establishing the grasp and the actual picking motion are driven by tactile/force feedback. We propose using learning from demonstration to teach a robot to pick apples with a gripper custom-designed for the task. Because the touch sensing modalities for the robot are different than human ones (air pressure and wrist force-torque) we use a puppeteering approach for collecting demonstrations. We collected over 374 kinesthetic demonstrations using a physical apple proxy that has similar physical characteristics to a real apple pick. We then train three Long Short Term Memory (LSTM) models to predict the End Effector (EEF) twist, one for each phase. The approach phase uses visual (in-hand camera plus time of flight) data, while the grasp and pick phase primarily use force-torque measured at the wrist. We trained the LSTM models on a subset of data, and evaluated the models on the remaining subset. The trained models were then tested by performing novel end-to-end pick sequences. In in-lab trials, we achieved success rates of 95%, 88%, and 97% for the approach, contact, and pick phases, respectively, and 83% for the full harvest cycle",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-04T11:52:25.038242+00:00"
+      }
+    },
+    {
+      "title": "Look or Wait: Dispersion-Gated Sensor Acquisition for Driving Vision-Language-Action Models",
+      "authors": [
+        "Cigdem Kokenoz",
+        "Alkim Domeke",
+        "Christopher Salas",
+        "Long Cheng",
+        "Mert D. Pesé",
+        "Bing Li"
+      ],
+      "summary": "Driving vision-language-action (VLA) models commit to a trajectory from whatever sensors they are given, with no native signal that the stream is not enough. We ask whether that signal is already in the model: can its own sampling disagreement (dispersion, measured before acting) tell it when its sensors are insufficient, when to look or to wait, and which sensor to acquire? On a 10B driving VLA restricted to its forward camera, split-half dispersion predicts the committed plan's error across 768 held-out scenes (rho = +0.33) and, more usefully, where restoring the cameras pays: the camera gain grows from +0.58 to +1.49 m across dispersion quartiles. A calibrated threshold transfers to unseen clips, turning cameras on for 30% of frames while capturing 43% of the benefit; the same statistic drives deferral, closing 43% of the oracle risk-coverage gap; and a camera dose-response localizes the need to seeing further rather than wider: one added tele camera closes 86% of the late-horizon gap, two side cameras 34%. The loop replicates with LiDAR on a truncated-diffusion planner (NAVSIM), where dispersion beats the planner's own mode-based uncertainty, and two audits confirm the signal is information, not an order-statistics artifact. One statistic, read before acting, prices when to look, when to wait, and which sensor to turn on.",
+      "published": "2026-12-02T21:54:51Z",
+      "updated": "2026-12-02T21:54:51Z",
+      "arxiv_id": "2612.04672v1",
+      "abs_url": "http://arxiv.org/abs/2612.04672v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04672v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "13 pages, 9 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "VLA/多模态策略"
+      ],
+      "topic": "VLA/多模态策略",
+      "score": 5,
+      "anchor_terms": [
+        "vision-language-action",
+        "vla"
+      ],
+      "matched_terms": [
+        "vision-language-action",
+        "vla"
+      ],
+      "title_zh": "Look or Wait: Dispersion-Gated Sensor Acquisition for Driving Vision-Language-Action Models",
+      "summary_zh": "Driving vision-language-action (VLA) models commit to a trajectory from whatever sensors they are given, with no native signal that the stream is not enough. We ask whether that signal is already in the model: can its own sampling disagreement (dispersion, measured before acting) tell it when its sensors are insufficient, when to look or to wait, and which sensor to acquire? On a 10B driving VLA restricted to its forward camera, split-half dispersion predicts the committed plan's error across 768 held-out scenes (rho = +0.33) and, more usefully, where restoring the cameras pays: the camera gain grows from +0.58 to +1.49 m across dispersion quartiles. A calibrated threshold transfers to unseen clips, turning cameras on for 30% of frames while capturing 43% of the benefit; the same statistic drives deferral, closing 43% of the oracle risk-coverage gap; and a camera dose-response localizes the need to seeing further rather than wider: one added tele camera closes 86% of the late-horizon gap, two side cameras 34%. The loop replicates with LiDAR on a truncated-diffusion planner (NAVSIM), where dispersion beats the planner's own mode-based uncertainty, and two audits confirm the signal is information, not an order-statistics artifact. One statistic, read before acting, prices when to look, when to wait, and which sensor to turn on.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-04T11:52:25.038242+00:00"
+      }
+    },
+    {
+      "title": "An Integrated Framework for Robotic Assembly Sequence Discovery with Gripper-Aware Feasibility and Force-Guided Execution",
+      "authors": [
+        "Anton Kim",
+        "Chang Shu",
+        "Aigerim Nurbayeva",
+        "Shinkyu Park"
+      ],
+      "summary": "We present an integrated framework for automated robotic assembly sequence planning of multi-part structures, combining graph-based planning, gripper-aware feasibility recovery, learned computational acceleration, and force-guided execution on a physical robot. The assembly problem is formulated as a search over a graph in which each node represents a structurally stable subassembly and each edge corresponds to a feasible assembly action, evaluated through a multi-level hierarchy that applies inexpensive stability and dislocation checks before high-fidelity physics simulation. When gripper geometry disconnects the assembly graph, we restore connectivity with a non-prehensile pushing skill and a sampling-based method for identifying grasp-to-push transitions. Since edges verified as feasible without considering gripper geometry typically remain feasible once it is included, we train a Graph Neural Network (GNN) on less expensive gripper-unaware labels to prioritize candidate assembly sequences, relying on downstream verification and grasp-to-push recovery for the exceptions. Within the full framework, this prioritization reduces pre-feasibility checking time by 89% across 24 assembly sets. The complete framework is validated on a physical UR10e platform, completing multi-part assemblies of up to 12 parts with force servoing for contact-force regulation.",
+      "published": "2026-12-02T20:16:10Z",
+      "updated": "2026-12-02T20:16:10Z",
+      "arxiv_id": "2612.04597v1",
+      "abs_url": "http://arxiv.org/abs/2612.04597v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04597v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.LG",
+        "eess.SY"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "世界模型与仿真",
+        "其他机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 8,
+      "anchor_terms": [
+        "grasp",
+        "robot",
+        "robotic"
+      ],
+      "matched_terms": [
+        "grasp",
+        "robot",
+        "robotic"
+      ],
+      "title_zh": "An Integrated Framework for Robotic Assembly Sequence Discovery with Gripper-Aware Feasibility and Force-Guided Execution",
+      "summary_zh": "We present an integrated framework for automated robotic assembly sequence planning of multi-part structures, combining graph-based planning, gripper-aware feasibility recovery, learned computational acceleration, and force-guided execution on a physical robot. The assembly problem is formulated as a search over a graph in which each node represents a structurally stable subassembly and each edge corresponds to a feasible assembly action, evaluated through a multi-level hierarchy that applies inexpensive stability and dislocation checks before high-fidelity physics simulation. When gripper geometry disconnects the assembly graph, we restore connectivity with a non-prehensile pushing skill and a sampling-based method for identifying grasp-to-push transitions. Since edges verified as feasible without considering gripper geometry typically remain feasible once it is included, we train a Graph Neural Network (GNN) on less expensive gripper-unaware labels to prioritize candidate assembly sequences, relying on downstream verification and grasp-to-push recovery for the exceptions. Within the full framework, this prioritization reduces pre-feasibility checking time by 89% across 24 assembly sets. The complete framework is validated on a physical UR10e platform, completing multi-part assemblies of up to 12 parts with force servoing for contact-force regulation.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-04T11:52:25.038242+00:00"
+      }
+    },
+    {
+      "title": "OrganizeIt: Compiling Generated Images into Tidy Tabletop Arrangements",
+      "authors": [
+        "Junshan Huang",
+        "Xiyu Ke",
+        "Jintong Li",
+        "Litao Liu",
+        "Duo Zhang",
+        "Jingjin Yu"
+      ],
+      "summary": "We present OrganizeIt, a framework that uses visual and commonsense priors for open-ended tabletop organization. Given an RGB-D observation of a cluttered scene and a brief instruction (e.g., \"organize it\"), a vision-language model (VLM) infers the intent as an object-wise organization plan, which an image generator renders as a tidy preview; OrganizeIt then carries out the arrangement. The preview, however, commits in pixels rather than in directly usable poses. A key insight we establish is that tidiness is a joint function of object-object spatial relationships and each object's individual placement and pose: registering objects independently recovers only the latter, and the uncoupled errors leave the depicted rows and alignments ragged. We parse the preview through two channels. The VLM channel compiles the depicted relational structure into an arrangement program with open metric parameters; the perception channel fills them by registering reconstructed meshes against the preview, supplying the spacings, offsets, and off-axis orientations language cannot state precisely. Evaluating the completed program derives all target poses jointly, so placements and relations hold by construction, and the same program drives execution. For validation, we build the OrganizeIt dataset: 1,000 human-verified messy-tidy pairs spanning 74 daily activities, 100 object categories, and 766 assets, with an open-ended pairwise evaluation protocol. Three independent VLM judges all directionally prefer OrganizeIt over SG-Bot on its own 90-scene benchmark, by at least 17.8 tidiness points, and a human study confirms these verdicts track human judgment. Across 1,000 scenes, the full system's tidiness win rate exceeds its loss rate against either single-channel ablation by at least 32.9 points, and real-robot trials in four tabletop domains demonstrate physical execution.",
+      "published": "2026-12-02T20:02:51Z",
+      "updated": "2026-12-02T20:02:51Z",
+      "arxiv_id": "2612.04581v1",
+      "abs_url": "http://arxiv.org/abs/2612.04581v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04581v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "comment": "Accepted to AAAI 2027",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "数据集/评测",
+        "感知与3D理解",
+        "其他机器人"
+      ],
+      "topic": "数据集/评测",
+      "score": 4,
+      "anchor_terms": [
+        "robot"
+      ],
+      "matched_terms": [
+        "robot"
+      ],
+      "title_zh": "OrganizeIt: Compiling Generated Images into Tidy Tabletop Arrangements",
+      "summary_zh": "We present OrganizeIt, a framework that uses visual and commonsense priors for open-ended tabletop organization. Given an RGB-D observation of a cluttered scene and a brief instruction (e.g., \"organize it\"), a vision-language model (VLM) infers the intent as an object-wise organization plan, which an image generator renders as a tidy preview; OrganizeIt then carries out the arrangement. The preview, however, commits in pixels rather than in directly usable poses. A key insight we establish is that tidiness is a joint function of object-object spatial relationships and each object's individual placement and pose: registering objects independently recovers only the latter, and the uncoupled errors leave the depicted rows and alignments ragged. We parse the preview through two channels. The VLM channel compiles the depicted relational structure into an arrangement program with open metric parameters; the perception channel fills them by registering reconstructed meshes against the preview, supplying the spacings, offsets, and off-axis orientations language cannot state precisely. Evaluating the completed program derives all target poses jointly, so placements and relations hold by construction, and the same program drives execution. For validation, we build the OrganizeIt dataset: 1,000 human-verified messy-tidy pairs spanning 74 daily activities, 100 object categories, and 766 assets, with an open-ended pairwise evaluation protocol. Three independent VLM judges all directionally prefer OrganizeIt over SG-Bot on its own 90-scene benchmark, by at least 17.8 tidiness points, and a human study confirms these verdicts track human judgment. Across 1,000 scenes, the full system's tidiness win rate exceeds its loss rate against either single-channel ablation by at least 32.9 points, and real-robot trials in four tabletop domains demonstrate physical execution.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-04T11:52:25.038242+00:00"
       }
     },
     {
@@ -1121,50 +1593,6 @@
       }
     },
     {
-      "title": "OrthoSLAM: Aerial Localization and Mapping without a Surface Model",
-      "authors": [
-        "Oussema Dhaouadi",
-        "Dominik Muhle",
-        "Nick Alexander Hübner",
-        "Markus Gross",
-        "Daniel Cremers"
-      ],
-      "summary": "Accurate six-degree-of-freedom localization is essential for unmanned aerial vehicle navigation when satellite positioning is unreliable. Prior work has addressed this problem by matching live images against geographically referenced orthophotos. Co-registered digital surface models (DSMs) provide height-aligned 3D anchor positions that enable perspective-n-point camera localization. Misaligned, coarse, inaccurate, or out-of-date DSM data can corrupt this camera localization. We propose OrthoBA, a sliding-window bundle adjustment estimator that jointly estimates georeferenced camera poses and landmark heights without a DSM. We examine weak tilt constraints on flat ground and show how inertial and relative altitude measurements can constrain both orientation and vertical drift. We then build OrthoSLAM on top of this back end and sensor constraints to enable online localization and sparse mapping, using the orthophoto as the sole reference map. With an approximate initial pose, the system achieves near-meter horizontal accuracy and higher joint pose recall than all baselines without a DSM input across 10 synthetic and 26 real flights. With OrthoSLAM, we extend aerial localization and sparse mapping to areas without a high-resolution surface model.",
-      "published": "2026-12-02T18:02:56Z",
-      "updated": "2026-12-02T18:02:56Z",
-      "arxiv_id": "2612.04261v1",
-      "abs_url": "http://arxiv.org/abs/2612.04261v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.04261v1",
-      "primary_category": "cs.CV",
-      "categories": [
-        "cs.CV"
-      ],
-      "comment": "Project page with video: https://tum-vision.github.io/OrthoSLAM/",
-      "code_url": "",
-      "has_code": false,
-      "labels": [
-        "导航与移动",
-        "感知与3D理解"
-      ],
-      "topic": "导航与移动",
-      "score": 3,
-      "anchor_terms": [
-        "navigation"
-      ],
-      "matched_terms": [
-        "navigation",
-        "slam"
-      ],
-      "title_zh": "OrthoSLAM: Aerial Localization and Mapping without a Surface Model",
-      "summary_zh": "Accurate six-degree-of-freedom localization is essential for unmanned aerial vehicle navigation when satellite positioning is unreliable. Prior work has addressed this problem by matching live images against geographically referenced orthophotos. Co-registered digital surface models (DSMs) provide height-aligned 3D anchor positions that enable perspective-n-point camera localization. Misaligned, coarse, inaccurate, or out-of-date DSM data can corrupt this camera localization. We propose OrthoBA, a sliding-window bundle adjustment estimator that jointly estimates georeferenced camera poses and landmark heights without a DSM. We examine weak tilt constraints on flat ground and show how inertial and relative altitude measurements can constrain both orientation and vertical drift. We then build OrthoSLAM on top of this back end and sensor constraints to enable online localization and sparse mapping, using the orthophoto as the sole reference map. With an approximate initial pose, the system achieves near-meter horizontal accuracy and higher joint pose recall than all baselines without a DSM input across 10 synthetic and 26 real flights. With OrthoSLAM, we extend aerial localization and sparse mapping to areas without a high-resolution surface model.",
-      "translation": {
-        "language": "zh-CN",
-        "provider": "google",
-        "model": "deep-translator/google",
-        "generated_at": "2026-12-03T22:52:50.479543+00:00"
-      }
-    },
-    {
       "title": "Object persistence under correlated RGB-D misses: a matched-count study of evidence accumulation",
       "authors": [
         "Abdul Basit",
@@ -1203,6 +1631,56 @@
         "provider": "google",
         "model": "deep-translator/google",
         "generated_at": "2026-12-03T22:52:50.479543+00:00"
+      }
+    },
+    {
+      "title": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
+      "authors": [
+        "William Sharpless",
+        "Apoorva Sharma",
+        "Edward Schmerling",
+        "Karen Leung",
+        "Asher James Hancock",
+        "Maximilian Igl",
+        "Sushant Veer",
+        "Thomas Tian",
+        "Sylvia Lee Herbert",
+        "Boris Ivanovic",
+        "Marco Pavone"
+      ],
+      "summary": "A generalist policy must continuously navigate a diverse range of hazards under uncertainty and latency. Yet, state-of-the-art driving foundation models exhibit collision rates that are orders of magnitude higher than those of humans. Moreover, existing methods treat failure as the binary complement of success, obscuring differences in severity and frequency. We investigate whether a VLA forecasts its own safety failures from the latent state of its underlying VLM, enabling proactive failure prediction and mitigation. To investigate this, we introduce the Cross-Attention Safety Critic (CASC), which predicts (a) the distribution of downstream action-expert (AE) failures and (b) the safety values of candidate trajectories. We demonstrate the CASC achieves the strongest failure prediction compared to foundation-model baselines, probing methods, and the VLA's own VLM. Furthermore, using the CASC to rank AE actions for selection reduces failures by 15% with only one additional candidate draw. Together, these results establish the VLM's key-value cache as a resource for predicting and mitigating unsafe behavior.",
+      "published": "2026-12-02T17:44:01Z",
+      "updated": "2026-12-02T17:44:01Z",
+      "arxiv_id": "2612.04466v1",
+      "abs_url": "http://arxiv.org/abs/2612.04466v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04466v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "VLA/多模态策略"
+      ],
+      "topic": "VLA/多模态策略",
+      "score": 3,
+      "anchor_terms": [
+        "vla"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "vla"
+      ],
+      "title_zh": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
+      "summary_zh": "A generalist policy must continuously navigate a diverse range of hazards under uncertainty and latency. Yet, state-of-the-art driving foundation models exhibit collision rates that are orders of magnitude higher than those of humans. Moreover, existing methods treat failure as the binary complement of success, obscuring differences in severity and frequency. We investigate whether a VLA forecasts its own safety failures from the latent state of its underlying VLM, enabling proactive failure prediction and mitigation. To investigate this, we introduce the Cross-Attention Safety Critic (CASC), which predicts (a) the distribution of downstream action-expert (AE) failures and (b) the safety values of candidate trajectories. We demonstrate the CASC achieves the strongest failure prediction compared to foundation-model baselines, probing methods, and the VLA's own VLM. Furthermore, using the CASC to rank AE actions for selection reduces failures by 15% with only one additional candidate draw. Together, these results establish the VLM's key-value cache as a resource for predicting and mitigating unsafe behavior.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-04T11:52:25.038242+00:00"
       }
     },
     {
@@ -2258,17 +2736,17 @@
       "title": "Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models",
       "authors": [
         "Xuan Dong",
-        "Zhe Han",
         "Tianhao Niu",
+        "Zhe Han",
         "Qingfu Zhu",
         "Wanxiang Che"
       ],
       "summary": "Vision-Language-Action (VLA) models map visual observations and language instructions into executable robot actions. Recent progress has mainly strengthened the underlying policy through larger models, broader data, stronger pretraining, and more expressive action representations. However, reliable closed-loop deployment depends not only on the learned observation-to-action mapping, but also on how the policy is invoked, guided, evaluated, and updated as observations and feedback unfold. Existing VLA surveys largely focus on policy construction and optimization, leaving deployment-time mechanisms without a unified treatment. We introduce deployment-time intelligence as a unified perspective and organize the literature into five families: (i) thinking, which expands explicit or implicit reasoning before action generation, (ii) inference steering and decoding, which steers representations, action distributions, or generation processes, (iii) verification, which selects, filters, or commits actions before execution, (iv) adaptation, which modifies behavior through scheduling, feedback, or online improvement, and (v) deployment-state reuse, which uses internal memory and external demonstrations, skills, and knowledge across steps or episodes. We further discuss future directions toward robust VLA harnesses and self-evolving VLA agents.",
       "published": "2026-12-02T14:17:18Z",
-      "updated": "2026-12-02T14:17:18Z",
-      "arxiv_id": "2612.03897v1",
-      "abs_url": "http://arxiv.org/abs/2612.03897v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.03897v1",
+      "updated": "2026-12-03T14:12:32Z",
+      "arxiv_id": "2612.03897v2",
+      "abs_url": "http://arxiv.org/abs/2612.03897v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.03897v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -2299,7 +2777,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-03T22:52:50.479543+00:00"
+        "generated_at": "2026-12-04T11:52:25.038242+00:00"
       }
     },
     {
@@ -3340,10 +3818,10 @@
       ],
       "summary": "Vision-language-action (VLA) and world-action model (WAM) policies can fail at familiar tasks when lighting, sensor noise, object color, or workspace texture changes. Collecting action-labeled trajectories and retraining policies across visual conditions is time-consuming. Even a policy trained on individual variations may fail on new combinations. Agent or planner wrappers still leave the shifted observation in the control loop. We introduce World-as-Prompt (WAP), which uses an in-domain reference image and a structured appearance description to specify the visual world a frozen policy expects. A world-to-world translator combines this prompt with depth estimated from the current view to render an RGB observation in the policy's training domain without new action labels or policy updates. We implement WAP with a pretrained 38B generator and evaluate it on RoboTwin2.0 Clean2Random, on held-out trajectories from LIBERO-Plus configurations used in translator training, and on a real robot folding cloth under unseen visual conditions. In closed-loop trials, WAP improves task success for every VLA and WAM tested with the translator, with gains ranging from 10.3 to 53.3 percentage points. Our error analysis identifies inaccurate depth estimates, distorted gripper-object contact geometry, and incomplete appearance translation as recurring sources of failure. The current translator adds 7-9 seconds per policy query. Because WAP operates on the RGB observations that robot policies already use, a single translator serves different VLA and WAM architectures without policy-specific fine-tuning or additional action-labeled demonstrations. Together, these experiments demonstrate the feasibility of WAP's central idea and highlight observation rewriting as a promising direction for future research on extending learned robot skills to new visual environments.",
       "published": "2026-12-02T09:24:17Z",
-      "updated": "2026-12-02T09:24:17Z",
-      "arxiv_id": "2612.03472v1",
-      "abs_url": "http://arxiv.org/abs/2612.03472v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.03472v1",
+      "updated": "2026-12-03T11:43:33Z",
+      "arxiv_id": "2612.03472v2",
+      "abs_url": "http://arxiv.org/abs/2612.03472v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.03472v2",
       "primary_category": "cs.AI",
       "categories": [
         "cs.AI"
@@ -3375,7 +3853,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-03T22:52:50.479543+00:00"
+        "generated_at": "2026-12-04T11:52:25.038242+00:00"
       }
     },
     {
@@ -3778,16 +4256,17 @@
         "Wenxiang Huo",
         "Yongkang Zou",
         "Yajie Chai",
+        "Chunlei Meng",
         "Xiaoxuan Liu",
         "Lei Wang",
         "Zhan Chen"
       ],
       "summary": "Language-guided fine-grained UAV flight requires translating short instructions and egocentric observations into continuous, precise low-level flight actions. Vision-language-action (VLA) models offer an end-to-end framework by jointly modeling visual observations, language instructions, and control actions. Although each instruction typically describes a compact maneuver, its execution unfolds over time and across changing viewpoints, requiring the policy to jointly model temporal evolution and the cross-view geometry linking observations to the current scene. To this end, we propose AeroChrono, a temporal VLA model for language-guided fine-grained UAV flight. AeroChrono combines geometry-conditioned visual history with short-horizon future-motion supervision to capture temporal information during continuous flight. Specifically, it expresses historical viewing geometry in the current heading-aligned local frame and retrieves decision-relevant history under a fixed visual-token budget. It further derives multi-horizon displacement and relative-yaw targets from future poses in demonstration trajectories to learn short-term motion trends. The future-motion head is used only during training, while cached historical visual features enable efficient online control at deployment without additional manual annotations. Experimental results demonstrate that AeroChrono achieves a 7.69% higher success rate (SR) and a 7.67% higher normalized Dynamic Time Warping (nDTW) than state-of-the-art baselines. Real-world flights further demonstrate AeroChrono's capability for online closed-loop control.",
       "published": "2026-12-02T07:45:43Z",
-      "updated": "2026-12-02T07:45:43Z",
-      "arxiv_id": "2612.03337v1",
-      "abs_url": "http://arxiv.org/abs/2612.03337v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.03337v1",
+      "updated": "2026-12-03T09:57:30Z",
+      "arxiv_id": "2612.03337v2",
+      "abs_url": "http://arxiv.org/abs/2612.03337v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.03337v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -3819,7 +4298,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-03T22:52:50.479543+00:00"
+        "generated_at": "2026-12-04T11:52:25.038242+00:00"
       }
     },
     {
@@ -5407,10 +5886,10 @@
       ],
       "summary": "Agentic robot systems, in which multimodal large language models (MLLMs) plan and act through tools, can follow open-ended instructions. When controlling a physical robot that works alongside people, however, they are slow to react and hard to extend: a capable model needs seconds per decision, so a robot told to stop keeps walking until the model finishes its turn, and every new behavior still requires new code or training data. We present ReSOAR, a transferable framework that makes agentic robots responsive and adaptive. It reaches the robot only through a tool interface, so it is not tied to particular hardware, and it keeps the LLM out of the control loop wherever possible. A planner self-organizes each task once, at run time, as a semi-formal task graph: steps in natural language, joined by formal rules for when each starts and stops, with priorities and signals. While it runs, background reflexes driven by a fast decision model and an operating-system-style interrupt hierarchy halt, resume, preempt or redirect the robot directly in code, and the planner is consulted only when something needs its judgment. The same components make the robot adaptive: from a single sentence, optionally with one demonstration, the system composes a new reflex or task graph and has it running within seconds, without collecting data or training any model. We implement ReSOAR with Razmo, an articulated sensor head with color, depth, thermal and audio sensing and onboard compute that lets the robot look around without turning its body and can be mounted on different robots. With Razmo on a Unitree G1 humanoid, ReSOAR carries out open-ended tasks that need a newly acquired reflex, a search conditioned on object relationships, or an active search for a hidden object within a confined area.",
       "published": "2026-12-02T00:58:17Z",
-      "updated": "2026-12-02T00:58:17Z",
-      "arxiv_id": "2612.02952v1",
-      "abs_url": "http://arxiv.org/abs/2612.02952v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.02952v1",
+      "updated": "2026-12-03T06:30:28Z",
+      "arxiv_id": "2612.02952v2",
+      "abs_url": "http://arxiv.org/abs/2612.02952v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.02952v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO",
@@ -5439,7 +5918,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-03T22:52:50.479543+00:00"
+        "generated_at": "2026-12-04T11:52:25.038242+00:00"
       }
     },
     {
