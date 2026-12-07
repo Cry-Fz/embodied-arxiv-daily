@@ -1,12 +1,12 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-06T04:34:36.713400+00:00",
+  "generated_at": "2026-12-07T04:54:06.502319+00:00",
   "timezone": "Asia/Shanghai",
   "source": "arXiv",
   "source_url": "https://arxiv.org/",
   "query": "(cat:cs.RO OR cat:cs.AI OR cat:cs.CV OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.HC OR cat:stat.ML OR cat:eess.SY OR cat:eess.IV) AND submittedDate:[202612030000 TO 202612032359]",
-  "total_fetched": 693,
-  "total_matched": 130,
+  "total_fetched": 799,
+  "total_matched": 144,
   "papers": [
     {
       "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
@@ -252,7 +252,6 @@
         "Yifan Xie",
         "Jinkun Liu",
         "Wen-Tse Chen",
-        "Huixuan Cheng",
         "Ji Xie",
         "Yue Chen",
         "Yuran Wang",
@@ -302,10 +301,10 @@
       ],
       "summary": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol measures gains on tasks held out from practice across operating periods, using a matched control with the updated weights, skills, or memory held fixed to estimate the effect of the update. A reporting template traces each retained update to its source and records the human effort involved in practice, resets, and approval. We audited public evidence for 24 selected systems. The reports document different parts of the learning cycle, from months of experience collection to skill gains within individual sessions. No system in the sample had public evidence that met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The roadmap proposes experiments to compare learning in service with further offline training, test retention of earlier skills through self-initiated learning cycles, and assess revised learning procedures on fresh learners facing unfamiliar tasks. The comparisons account for computation, robot time, and human assistance.",
       "published": "2026-12-03T13:44:12Z",
-      "updated": "2026-12-03T13:44:12Z",
-      "arxiv_id": "2612.05701v1",
-      "abs_url": "http://arxiv.org/abs/2612.05701v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.05701v1",
+      "updated": "2026-12-04T07:45:06Z",
+      "arxiv_id": "2612.05701v2",
+      "abs_url": "http://arxiv.org/abs/2612.05701v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.05701v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO",
@@ -336,7 +335,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-04T11:56:26.162828+00:00"
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
       }
     },
     {
@@ -813,7 +812,7 @@
     {
       "title": "Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception",
       "authors": [
-        "Seung Hoon Jeong",
+        "Seunghoon Jeong",
         "Eric Minjun Kim",
         "Hansol Ryu",
         "Jeongho Noh",
@@ -821,10 +820,10 @@
       ],
       "summary": "Safe manipulation in cluttered scenes requires robots to retrieve grasped objects while limiting unintended disturbance to surrounding objects that may be in contact with, supporting, or constraining the target. Conventional planners can fail or become overly conservative when the grasped object is already touching nearby objects, while most learning-based policies do not account for disturbance during the retrieval stage. To address this, we propose a disturbance-aware post-grasp retrieval framework that selects a 3D extraction direction for retrieving a grasped object from clutter. The voxel-based active perception module acquires informative views, while the VLM aggregation converts image-level directional reasoning into a 3D retrieval direction field. Combined with TSDF-based geometric scoring, our method selects directions that balance semantic plausibility and geometric feasibility. Experiments in simulation and the real-world show that our method reduces environmental disturbance, maintains a consistently high post-grasp success rate, and remains robust to incomplete geometry. In simulation, it reduces translational and rotational disturbance by 48.9% and 37.8% compared with cuRobo planning with incomplete geometry, and by 56.8% and 51.3% compared with the FetchBench imitation learning baseline. We make our code available at https://github.com/HFTshoon/post-grasp-retrieval.git.",
       "published": "2026-12-03T03:41:46Z",
-      "updated": "2026-12-03T03:41:46Z",
-      "arxiv_id": "2612.04919v1",
-      "abs_url": "http://arxiv.org/abs/2612.04919v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.04919v1",
+      "updated": "2026-12-04T06:14:10Z",
+      "arxiv_id": "2612.04919v2",
+      "abs_url": "http://arxiv.org/abs/2612.04919v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.04919v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -860,7 +859,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-04T11:56:26.162828+00:00"
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
       }
     },
     {
@@ -911,6 +910,625 @@
         "provider": "google",
         "model": "deep-translator/google",
         "generated_at": "2026-12-04T11:56:26.162828+00:00"
+      }
+    },
+    {
+      "title": "Efficient Latent Planning with Pretrained Encoders",
+      "authors": [
+        "Yuchen Fang",
+        "Roger Hsiao",
+        "James Demmel",
+        "Javad Lavaei"
+      ],
+      "summary": "World models built on frozen visual encoders typically propagate dense patch features through imagined trajectories, creating a major computational bottleneck during action search. We introduce Frozen Eyes, a framework that compresses these frozen visual features into a single 192-dimensional state for fast latent planning. By jointly training a task-specific adapter and an action-conditioned predictor on reward-free interaction data -- while leaving the visual backbone entirely frozen -- we demonstrate that effective planning does not actually require dense spatial patches. Across four benchmark tasks, the method proves highly efficient. On Push-T, Frozen Eyes (using DINOv2 ViT-S) achieves a 90.0% success rate, outperforming DINO-WM by 16.5 percentage points and approaching the success rate of LeWM. It matches LeWM's sub-second planning latency (0.63s), running roughly 200x faster than DINO-WM. Downstream training, including offline feature extraction, takes only 1.8 hours, compared to 9.4 hours for LeWM and over 30 hours for DINO-WM. The framework also scales well to long-horizon navigation; on Two-Room distant goals, compact V-JEPA 2 states reach 67.7% success, beating LeWM by nearly 50 percentage points. While heavily compressed states still struggle with precise spatial tasks like Cube manipulation, our diagnostics show that selecting the right adapter architecture and applying offline color augmentation significantly improves visual robustness and narrows the accuracy gap. Ultimately, these results establish compact frozen-feature states as a highly efficient and competitive alternative to dense patch rollouts.",
+      "published": "2026-12-03T23:35:16Z",
+      "updated": "2026-12-03T23:35:16Z",
+      "arxiv_id": "2612.06637v1",
+      "abs_url": "http://arxiv.org/abs/2612.06637v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06637v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "导航与移动",
+        "世界模型与仿真",
+        "数据集/评测"
+      ],
+      "topic": "机器人操作",
+      "score": 5,
+      "anchor_terms": [
+        "navigation",
+        "world model"
+      ],
+      "matched_terms": [
+        "manipulation",
+        "navigation",
+        "world model"
+      ],
+      "title_zh": "Efficient Latent Planning with Pretrained Encoders",
+      "summary_zh": "World models built on frozen visual encoders typically propagate dense patch features through imagined trajectories, creating a major computational bottleneck during action search. We introduce Frozen Eyes, a framework that compresses these frozen visual features into a single 192-dimensional state for fast latent planning. By jointly training a task-specific adapter and an action-conditioned predictor on reward-free interaction data -- while leaving the visual backbone entirely frozen -- we demonstrate that effective planning does not actually require dense spatial patches. Across four benchmark tasks, the method proves highly efficient. On Push-T, Frozen Eyes (using DINOv2 ViT-S) achieves a 90.0% success rate, outperforming DINO-WM by 16.5 percentage points and approaching the success rate of LeWM. It matches LeWM's sub-second planning latency (0.63s), running roughly 200x faster than DINO-WM. Downstream training, including offline feature extraction, takes only 1.8 hours, compared to 9.4 hours for LeWM and over 30 hours for DINO-WM. The framework also scales well to long-horizon navigation; on Two-Room distant goals, compact V-JEPA 2 states reach 67.7% success, beating LeWM by nearly 50 percentage points. While heavily compressed states still struggle with precise spatial tasks like Cube manipulation, our diagnostics show that selecting the right adapter architecture and applying offline color augmentation significantly improves visual robustness and narrows the accuracy gap. Ultimately, these results establish compact frozen-feature states as a highly efficient and competitive alternative to dense patch rollouts.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
+      }
+    },
+    {
+      "title": "FAR-1: a robotics-native omni-model",
+      "authors": [
+        "FAR Technical Staff"
+      ],
+      "summary": "We introduce FAR-1, a state-of-the-art foundation model for robotics and physical intelligence. FAR-1 is an autoregressive any-to-any model that natively supports text, images, depth maps, segmentation masks, and robot actions. It achieves state-of-the-art performance across many perception and understanding capabilities critical to robotics, and across a range of compute settings, from real-time to multimodal reasoning. Among perception tasks, FAR-1 outperforms specialist models like SAM 3 and DepthAnything3, and is competitive with frontier models like GPT-6 Astra, Gemini 4 Carbon, and Claude Fable 5.2 at a lower compute budget. On visual understanding, embodied reasoning and visual grounding, FAR-1 significantly outperforms the VLM backbones of popular robot manipulation and navigation policies, and also outperforms open-weight VLMs with similar per-token compute. We also demonstrate that FAR-1 can perform visual generation for world modeling applications without hurting its perception or understanding capabilities. We motivate FAR-1's design and showcase it as a powerful base model for a wide range of robotic capabilities, to be explored in future work.",
+      "published": "2026-12-03T23:14:20Z",
+      "updated": "2026-12-03T23:14:20Z",
+      "arxiv_id": "2612.06623v1",
+      "abs_url": "http://arxiv.org/abs/2612.06623v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06623v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.RO"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "导航与移动",
+        "世界模型与仿真",
+        "感知与3D理解",
+        "其他机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 17,
+      "anchor_terms": [
+        "embodied",
+        "manipulation",
+        "navigation",
+        "robot",
+        "robot manipulation",
+        "robotic",
+        "robotics",
+        "world model"
+      ],
+      "matched_terms": [
+        "embodied",
+        "foundation model",
+        "manipulation",
+        "navigation",
+        "robot",
+        "robot manipulation",
+        "robotic",
+        "robotics",
+        "world model"
+      ],
+      "title_zh": "FAR-1: a robotics-native omni-model",
+      "summary_zh": "We introduce FAR-1, a state-of-the-art foundation model for robotics and physical intelligence. FAR-1 is an autoregressive any-to-any model that natively supports text, images, depth maps, segmentation masks, and robot actions. It achieves state-of-the-art performance across many perception and understanding capabilities critical to robotics, and across a range of compute settings, from real-time to multimodal reasoning. Among perception tasks, FAR-1 outperforms specialist models like SAM 3 and DepthAnything3, and is competitive with frontier models like GPT-6 Astra, Gemini 4 Carbon, and Claude Fable 5.2 at a lower compute budget. On visual understanding, embodied reasoning and visual grounding, FAR-1 significantly outperforms the VLM backbones of popular robot manipulation and navigation policies, and also outperforms open-weight VLMs with similar per-token compute. We also demonstrate that FAR-1 can perform visual generation for world modeling applications without hurting its perception or understanding capabilities. We motivate FAR-1's design and showcase it as a powerful base model for a wide range of robotic capabilities, to be explored in future work.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
+      }
+    },
+    {
+      "title": "RealityGraph: Semantic Scene Graphs with Rich Object Relationships in Augmented Reality",
+      "authors": [
+        "Michael Pabst",
+        "Jan Kolberg",
+        "Verena Biener",
+        "Thinesh Thiyakesan Ponbagavathi",
+        "Shohei Mori",
+        "Alina Roitberg",
+        "Dieter Schmalstieg"
+      ],
+      "summary": "Augmented reality (AR) requires advanced scene understanding to enable context-awareness and spatially grounded interaction. Scene understanding based on machine learning has made tremendous progress, but its application in AR has been restricted mainly to interaction with individual objects. Multi-object relationships, which are essential for complex tasks and high-level reasoning, have been largely neglected. In this paper, we present RealityGraph, a novel framework that relies on a Semantic Scene Graph (SSG) for context-aware interactions in AR. We leverage foundation models to generate an SSG from real-world observations and ensure that the SSG is rich in representing both objects and their relationships. We evaluate the SSG on various benchmarks, including 3D object segmentation and complex query understanding. RealityGraph outperforms previous approaches, demonstrating its effectiveness in semantic understanding and object retrieval. We demonstrate the versatility of the SSG and, in particular, the stored relationships, for spontaneously performing tasks such as object search, inventorizing, spatial navigation, or remote control. We present results from two exploratory user studies: the first provides qualitative insights into the benefits of an SSG in AR applications, while the second provides quantitative evidence that an SSG offers advantages over a node-only baseline. In addition, we present a situated authoring tool that lets the user inspect and improve the SSG directly in AR. We conducted a quantitative evaluation of our AR authoring tool using a custom dataset, showing that AR-based authoring improves the quality of the SSG.",
+      "published": "2026-12-03T22:57:43Z",
+      "updated": "2026-12-03T22:57:43Z",
+      "arxiv_id": "2612.06614v1",
+      "abs_url": "http://arxiv.org/abs/2612.06614v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06614v1",
+      "primary_category": "cs.HC",
+      "categories": [
+        "cs.HC",
+        "cs.CV"
+      ],
+      "comment": "Project page: https://realitygraph.github.io/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "导航与移动",
+        "数据集/评测",
+        "感知与3D理解"
+      ],
+      "topic": "导航与移动",
+      "score": 2,
+      "anchor_terms": [
+        "navigation"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "navigation"
+      ],
+      "title_zh": "RealityGraph: Semantic Scene Graphs with Rich Object Relationships in Augmented Reality",
+      "summary_zh": "Augmented reality (AR) requires advanced scene understanding to enable context-awareness and spatially grounded interaction. Scene understanding based on machine learning has made tremendous progress, but its application in AR has been restricted mainly to interaction with individual objects. Multi-object relationships, which are essential for complex tasks and high-level reasoning, have been largely neglected. In this paper, we present RealityGraph, a novel framework that relies on a Semantic Scene Graph (SSG) for context-aware interactions in AR. We leverage foundation models to generate an SSG from real-world observations and ensure that the SSG is rich in representing both objects and their relationships. We evaluate the SSG on various benchmarks, including 3D object segmentation and complex query understanding. RealityGraph outperforms previous approaches, demonstrating its effectiveness in semantic understanding and object retrieval. We demonstrate the versatility of the SSG and, in particular, the stored relationships, for spontaneously performing tasks such as object search, inventorizing, spatial navigation, or remote control. We present results from two exploratory user studies: the first provides qualitative insights into the benefits of an SSG in AR applications, while the second provides quantitative evidence that an SSG offers advantages over a node-only baseline. In addition, we present a situated authoring tool that lets the user inspect and improve the SSG directly in AR. We conducted a quantitative evaluation of our AR authoring tool using a custom dataset, showing that AR-based authoring improves the quality of the SSG.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
+      }
+    },
+    {
+      "title": "Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution",
+      "authors": [
+        "Gyuree Kang",
+        "David Hyunchul Shim"
+      ],
+      "summary": "Executing natural-language goals over long horizons requires robots to connect high-level task reasoning with the constraints and failures of physical execution. Existing modular systems can detect planning or execution failures, but determining whether to repair the current plan, replan, or terminate requires reasoning over the task and failure context. Any corrective action must also use parameters grounded in the current state. We present an agentic robot system that combines VLM-based task planning, symbolic plan validation, primitive action execution, and a unified failure recovery model. Planning and execution failures are represented through a common structured context and processed by the same recovery model. The model performs structured recovery prediction by combining recovery-strategy classification, corrective-action classification, and action-conditioned parameter ranking over context-dependent candidates. This allows corrective actions to use parameters that vary with the task and environment without relying on free-form generation or a fixed parameter vocabulary. On a 100-sample recovery evaluation, the proposed model achieves 87.0\\% overall accuracy with 0.025\\,s inference time per sample, outperforming the evaluated baseline approaches. We further validate the integrated system on a real-world mobile manipulator across three tasks, including a long-horizon multi-floor delivery task, where it recovers from both planning violations and physical execution failures.",
+      "published": "2026-12-03T22:35:25Z",
+      "updated": "2026-12-03T22:35:25Z",
+      "arxiv_id": "2612.06597v1",
+      "abs_url": "http://arxiv.org/abs/2612.06597v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06597v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "数据集/评测",
+        "机械臂"
+      ],
+      "topic": "数据集/评测",
+      "score": 7,
+      "anchor_terms": [
+        "manipulator",
+        "robot"
+      ],
+      "matched_terms": [
+        "manipulator",
+        "robot",
+        "task planning"
+      ],
+      "title_zh": "Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution",
+      "summary_zh": "Executing natural-language goals over long horizons requires robots to connect high-level task reasoning with the constraints and failures of physical execution. Existing modular systems can detect planning or execution failures, but determining whether to repair the current plan, replan, or terminate requires reasoning over the task and failure context. Any corrective action must also use parameters grounded in the current state. We present an agentic robot system that combines VLM-based task planning, symbolic plan validation, primitive action execution, and a unified failure recovery model. Planning and execution failures are represented through a common structured context and processed by the same recovery model. The model performs structured recovery prediction by combining recovery-strategy classification, corrective-action classification, and action-conditioned parameter ranking over context-dependent candidates. This allows corrective actions to use parameters that vary with the task and environment without relying on free-form generation or a fixed parameter vocabulary. On a 100-sample recovery evaluation, the proposed model achieves 87.0\\% overall accuracy with 0.025\\,s inference time per sample, outperforming the evaluated baseline approaches. We further validate the integrated system on a real-world mobile manipulator across three tasks, including a long-horizon multi-floor delivery task, where it recovers from both planning violations and physical execution failures.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
+      }
+    },
+    {
+      "title": "Low-Cost Laser-Line Sensing for small-Obstacle Detection and metric Localization on mobile Robots",
+      "authors": [
+        "Jan Andre Rudolph",
+        "Kaya Erbil",
+        "Markus Ulrich"
+      ],
+      "summary": "Small obstacles on industrial floors can damage tools and sensors of mobile robots operating only a few millimeters above the surface. We investigate a low-cost color-camera and line-laser sensing head for image-based obstacle detection and localization in the coordinate system of an external laser tracker. Our preprocessing method forms a response image designed to retain weak laser-line segments while preserving obstacle-induced interruptions and deformations. For measuring the laser-line in the image, we compare Gaussian-derivative ridge extraction and intensity-weighted center-of-gravity extraction on this response as well as on the raw red channel. On 83 realistic test images, preprocessing reduces the image-level error rate from 34.9% and 55.4% to 12.0% for both extraction principles. Laboratory detection of a 0.8 mm-high probe demonstrates sensitivity below the applications few-millimeter clearance. Separate reference experiments yield RMSEs of approximately 1.0 mm normal to a wall and 1.0-2.3 mm laterally. Preprocessing improves weak-line continuity, although very dark images illustrate its limits as the laser signal approaches the noise level. The results support sensitive image-based detection followed by approximate metric localization for low-clearance applications.",
+      "published": "2026-12-03T22:15:23Z",
+      "updated": "2026-12-03T22:15:23Z",
+      "arxiv_id": "2612.06585v1",
+      "abs_url": "http://arxiv.org/abs/2612.06585v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06585v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "comment": "Accepted for publication in The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences (ISPRS Archives)",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "导航与移动",
+        "其他机器人"
+      ],
+      "topic": "导航与移动",
+      "score": 7,
+      "anchor_terms": [
+        "robot"
+      ],
+      "matched_terms": [
+        "mobile robot",
+        "robot"
+      ],
+      "title_zh": "Low-Cost Laser-Line Sensing for small-Obstacle Detection and metric Localization on mobile Robots",
+      "summary_zh": "Small obstacles on industrial floors can damage tools and sensors of mobile robots operating only a few millimeters above the surface. We investigate a low-cost color-camera and line-laser sensing head for image-based obstacle detection and localization in the coordinate system of an external laser tracker. Our preprocessing method forms a response image designed to retain weak laser-line segments while preserving obstacle-induced interruptions and deformations. For measuring the laser-line in the image, we compare Gaussian-derivative ridge extraction and intensity-weighted center-of-gravity extraction on this response as well as on the raw red channel. On 83 realistic test images, preprocessing reduces the image-level error rate from 34.9% and 55.4% to 12.0% for both extraction principles. Laboratory detection of a 0.8 mm-high probe demonstrates sensitivity below the applications few-millimeter clearance. Separate reference experiments yield RMSEs of approximately 1.0 mm normal to a wall and 1.0-2.3 mm laterally. Preprocessing improves weak-line continuity, although very dark images illustrate its limits as the laser signal approaches the noise level. The results support sensitive image-based detection followed by approximate metric localization for low-clearance applications.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
+      }
+    },
+    {
+      "title": "SirenScene: Evaluating Video World Models in Emergency-Vehicle Scenarios",
+      "authors": [
+        "Yang Chen",
+        "Yicheng Zhu",
+        "Tianmu Zhao",
+        "Fan Zuo",
+        "Zhenning Li",
+        "Tao Li",
+        "Zilin Bian"
+      ],
+      "summary": "Recent video world models can generate visually convincing driving scenes, but their ability to reproduce realistic traffic interactions remains uncertain. In particular, it is unclear whether these models can capture how surrounding vehicles adapt their behavior when an event changes their driving obligations. We investigate this question through emergency-vehicle (EMV) encounters, where appropriate responses depend on warning signals, road geometry, and the positions of nearby vehicles. We introduce SirenScene, an image-to-video benchmark containing eight CARLA scenarios with controlled emergency conditions and simulation-grounded road geometry. For conditions involving an EMV, matched inputs share the same initial frame and differ only in the description of its lights and siren without specifying how surrounding vehicles should respond. We develop a map-based evaluation pipeline that reconstructs vehicle movements from generated videos and assesses three dimensions: visual plausibility, traffic realism, and physical consistency. The evaluation is validated using scripted CARLA trajectories and supported by reference interactions from SUMO-CARLA co-simulation. Across ten open-weight models and 1,160 generated videos, activating the EMV's lights and siren produces no statistically distinguishable improvement in strict yielding in the chase-camera view (paired difference -0.004, 95% CI [-0.026, 0.017]). These results reveal a gap between generating emergency-vehicle scenes and generating the corresponding traffic responses.",
+      "published": "2026-12-03T21:53:53Z",
+      "updated": "2026-12-03T21:53:53Z",
+      "arxiv_id": "2612.06567v1",
+      "abs_url": "http://arxiv.org/abs/2612.06567v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06567v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "26 pages, 6 figures, 17 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "世界模型与仿真",
+        "数据集/评测"
+      ],
+      "topic": "世界模型与仿真",
+      "score": 2,
+      "anchor_terms": [
+        "world model"
+      ],
+      "matched_terms": [
+        "world model"
+      ],
+      "title_zh": "SirenScene: Evaluating Video World Models in Emergency-Vehicle Scenarios",
+      "summary_zh": "Recent video world models can generate visually convincing driving scenes, but their ability to reproduce realistic traffic interactions remains uncertain. In particular, it is unclear whether these models can capture how surrounding vehicles adapt their behavior when an event changes their driving obligations. We investigate this question through emergency-vehicle (EMV) encounters, where appropriate responses depend on warning signals, road geometry, and the positions of nearby vehicles. We introduce SirenScene, an image-to-video benchmark containing eight CARLA scenarios with controlled emergency conditions and simulation-grounded road geometry. For conditions involving an EMV, matched inputs share the same initial frame and differ only in the description of its lights and siren without specifying how surrounding vehicles should respond. We develop a map-based evaluation pipeline that reconstructs vehicle movements from generated videos and assesses three dimensions: visual plausibility, traffic realism, and physical consistency. The evaluation is validated using scripted CARLA trajectories and supported by reference interactions from SUMO-CARLA co-simulation. Across ten open-weight models and 1,160 generated videos, activating the EMV's lights and siren produces no statistically distinguishable improvement in strict yielding in the chase-camera view (paired difference -0.004, 95% CI [-0.026, 0.017]). These results reveal a gap between generating emergency-vehicle scenes and generating the corresponding traffic responses.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
+      }
+    },
+    {
+      "title": "Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models",
+      "authors": [
+        "Jintao Cheng",
+        "Haozhe Wang",
+        "Weibin Li",
+        "Qiuchi Xiang",
+        "Yipu Zhang",
+        "Gang Wang",
+        "Jin Wu",
+        "Xieyuanli Chen",
+        "Yunhui Liu",
+        "Wei Zhang"
+      ],
+      "summary": "Vision-Language-Action (VLA) models have achieved remarkable success in embodied intelligence by enabling end-to-end robotic control from visual observations and language instructions. However, processing dense visual tokens with billion-parameter backbones incurs substantial inference latency, limiting real-time deployment on resource-constrained robots. Existing training-free token pruning methods, largely adapted from Vision-Language Models (VLMs), rely on visual saliency or text-image alignment to rank token importance. Such visual-centric strategies overlook whether retained observations remain compatible with the robot's intended physical interactions, making token selection vulnerable to observation noise and causing action-critical information to be discarded. To address this issue, we propose \\textbf{PCP} (\\textbf{P}hysical \\textbf{C}onsistency \\textbf{P}runing), a training-free token compression framework guided by \\textit{physical consistency proxy}, defined as the compatibility between visual observations and future physical interactions. Rather than explicitly modeling physical dynamics, PCP estimates physical consistency through multi-order action-conditioned covariance between projected robot actions and visual tokens, enabling robust and interpretable token selection. Extensive experiments on simulation and real-world benchmarks show that PCP consistently outperforms existing pruning methods, maintains clean-observation performance comparable to the unpruned baseline, and improves robustness under observation noise. It remains nearly lossless even at a 70% pruning ratio. Code will be released.",
+      "published": "2026-12-03T20:44:59Z",
+      "updated": "2026-12-03T20:44:59Z",
+      "arxiv_id": "2612.06518v1",
+      "abs_url": "http://arxiv.org/abs/2612.06518v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06518v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "comment": "10 pages, 8 figures, 4 tables. Accepted at AAAI 2027",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "VLA/多模态策略",
+        "世界模型与仿真",
+        "数据集/评测",
+        "其他机器人"
+      ],
+      "topic": "VLA/多模态策略",
+      "score": 14,
+      "anchor_terms": [
+        "embodied",
+        "robot",
+        "robotic",
+        "vision-language-action",
+        "vla"
+      ],
+      "matched_terms": [
+        "embodied",
+        "embodied intelligence",
+        "robot",
+        "robotic",
+        "vision-language-action",
+        "vla"
+      ],
+      "title_zh": "Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models",
+      "summary_zh": "Vision-Language-Action (VLA) models have achieved remarkable success in embodied intelligence by enabling end-to-end robotic control from visual observations and language instructions. However, processing dense visual tokens with billion-parameter backbones incurs substantial inference latency, limiting real-time deployment on resource-constrained robots. Existing training-free token pruning methods, largely adapted from Vision-Language Models (VLMs), rely on visual saliency or text-image alignment to rank token importance. Such visual-centric strategies overlook whether retained observations remain compatible with the robot's intended physical interactions, making token selection vulnerable to observation noise and causing action-critical information to be discarded. To address this issue, we propose \\textbf{PCP} (\\textbf{P}hysical \\textbf{C}onsistency \\textbf{P}runing), a training-free token compression framework guided by \\textit{physical consistency proxy}, defined as the compatibility between visual observations and future physical interactions. Rather than explicitly modeling physical dynamics, PCP estimates physical consistency through multi-order action-conditioned covariance between projected robot actions and visual tokens, enabling robust and interpretable token selection. Extensive experiments on simulation and real-world benchmarks show that PCP consistently outperforms existing pruning methods, maintains clean-observation performance comparable to the unpruned baseline, and improves robustness under observation noise. It remains nearly lossless even at a 70% pruning ratio. Code will be released.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
+      }
+    },
+    {
+      "title": "Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints",
+      "authors": [
+        "Leon Sievers",
+        "Berthold Bäuml"
+      ],
+      "summary": "Dexterous manipulation with multi-fingered robotic hands depends on the precise control of contact forces. For torque-controlled hands, achieving the necessary reliability and, especially for learning in simulation, successful sim-to-real transfer relies heavily on accurately calibrated torque sensing. Conventional calibration methodologies, however, are notoriously tedious, often demanding specialized external measurement hardware and partial system disassembly. This paper introduces a novel, autonomous approach that calibrates a complete multi-fingered hand in situ within minutes, simply through pairwise fingertip contacts in multiple configurations. Adding a single external reference measurement then even allows correct metric scaling. The proposed framework exploits the fact that a low-dimensional contact wrench induces a self-consistency constraint on the joint torques of the involved fingers, completely bypassing the need to know the wrench's actual value. Building on this, we present a thorough Bayesian formulation that accounts for sensor and contact-model uncertainty, integrates optional external measurements, and conduct a comprehensive observability analysis. In experiments with the DLR Hand II, our automated procedure achieves a precision on par with the manual benchmark (which requires disassembling the hand) resulting in a force error of only 0.39 N at the fingertip.",
+      "published": "2026-12-03T20:02:31Z",
+      "updated": "2026-12-03T20:02:31Z",
+      "arxiv_id": "2612.06487v1",
+      "abs_url": "http://arxiv.org/abs/2612.06487v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06487v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "Website: https://aidx-lab.org/2026-humanoids-contact/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "世界模型与仿真",
+        "人形与灵巧",
+        "数据集/评测",
+        "双足机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 14,
+      "anchor_terms": [
+        "humanoid",
+        "manipulation",
+        "robot",
+        "robotic",
+        "sim-to-real"
+      ],
+      "matched_terms": [
+        "dexterous",
+        "dexterous manipulation",
+        "humanoid",
+        "manipulation",
+        "robot",
+        "robotic",
+        "sim-to-real"
+      ],
+      "title_zh": "Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints",
+      "summary_zh": "Dexterous manipulation with multi-fingered robotic hands depends on the precise control of contact forces. For torque-controlled hands, achieving the necessary reliability and, especially for learning in simulation, successful sim-to-real transfer relies heavily on accurately calibrated torque sensing. Conventional calibration methodologies, however, are notoriously tedious, often demanding specialized external measurement hardware and partial system disassembly. This paper introduces a novel, autonomous approach that calibrates a complete multi-fingered hand in situ within minutes, simply through pairwise fingertip contacts in multiple configurations. Adding a single external reference measurement then even allows correct metric scaling. The proposed framework exploits the fact that a low-dimensional contact wrench induces a self-consistency constraint on the joint torques of the involved fingers, completely bypassing the need to know the wrench's actual value. Building on this, we present a thorough Bayesian formulation that accounts for sensor and contact-model uncertainty, integrates optional external measurements, and conduct a comprehensive observability analysis. In experiments with the DLR Hand II, our automated procedure achieves a precision on par with the manual benchmark (which requires disassembling the hand) resulting in a force error of only 0.39 N at the fingertip.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
+      }
+    },
+    {
+      "title": "Personalization Without the Person: A Scoping Review of Physical AI in Assistive and Rehabilitative Systems",
+      "authors": [
+        "Melika Barjesteh Vaezi",
+        "Faraz Gholamzadeh Gharehgheshlaghi",
+        "Ahmad Gholizadeh Lonbar"
+      ],
+      "summary": "Personalization is the usual justification for machine learning in assistive and rehabilitative robotics. The word covers two claims, though: adapting to a signal the person emits, and adapting to what the person experiences and wants. Objective. To map Physical AI in these systems on two axes: a User Involvement Tier (Ignored, Modeled, Engaged) and a Personalization Level (A, mechanical, to F, participatory). We also tested whether methodological sophistication goes together with evidence about the person. Methods. This was a scoping review reported according to PRISMA-ScR. We searched Scopus, Web of Science and IEEE Xplore on 7 June 2026. Records were ranked by TF-IDF similarity to a topic statement and screened to rank 110. We charted 86 studies and tested associations with risk ratios on the 52 primary studies. To estimate recall below the cutoff, a language model screened 150 unscreened records. Results. Of the 52 primary studies, 7 were Ignored, 28 Modeled and 17 Engaged. Of 19 real-time adaptive controllers, 14 adapted to the wearer's signal without engaging the wearer, and 1 measured a subjective outcome. Nine of 86 studies measured anyone's subjective experience, and no worn-device study asked a patient. Advanced-AI studies recruited patients less often (RR 0.27, 95% CI 0.09 to 0.85). This association was confounded by embodiment, because worn devices reached the Engaged tier less often than non-worn systems (22% vs 75%; RR 0.29, 0.14 to 0.61). The Engaged share fell from 44% before 2023 to 22% after. An estimated 85 more eligible studies lie below the screening threshold. Conclusions. The field personalizes to the signal, not to the person. Claims of personalization should state which sense is meant, on whom it was shown, and whether anyone was asked.",
+      "published": "2026-12-03T19:45:46Z",
+      "updated": "2026-12-03T19:45:46Z",
+      "arxiv_id": "2612.06472v1",
+      "abs_url": "http://arxiv.org/abs/2612.06472v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06472v1",
+      "primary_category": "cs.HC",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "其他机器人"
+      ],
+      "topic": "其他机器人",
+      "score": 4,
+      "anchor_terms": [
+        "robot",
+        "robotic",
+        "robotics"
+      ],
+      "matched_terms": [
+        "robot",
+        "robotic",
+        "robotics"
+      ],
+      "title_zh": "Personalization Without the Person: A Scoping Review of Physical AI in Assistive and Rehabilitative Systems",
+      "summary_zh": "Personalization is the usual justification for machine learning in assistive and rehabilitative robotics. The word covers two claims, though: adapting to a signal the person emits, and adapting to what the person experiences and wants. Objective. To map Physical AI in these systems on two axes: a User Involvement Tier (Ignored, Modeled, Engaged) and a Personalization Level (A, mechanical, to F, participatory). We also tested whether methodological sophistication goes together with evidence about the person. Methods. This was a scoping review reported according to PRISMA-ScR. We searched Scopus, Web of Science and IEEE Xplore on 7 June 2026. Records were ranked by TF-IDF similarity to a topic statement and screened to rank 110. We charted 86 studies and tested associations with risk ratios on the 52 primary studies. To estimate recall below the cutoff, a language model screened 150 unscreened records. Results. Of the 52 primary studies, 7 were Ignored, 28 Modeled and 17 Engaged. Of 19 real-time adaptive controllers, 14 adapted to the wearer's signal without engaging the wearer, and 1 measured a subjective outcome. Nine of 86 studies measured anyone's subjective experience, and no worn-device study asked a patient. Advanced-AI studies recruited patients less often (RR 0.27, 95% CI 0.09 to 0.85). This association was confounded by embodiment, because worn devices reached the Engaged tier less often than non-worn systems (22% vs 75%; RR 0.29, 0.14 to 0.61). The Engaged share fell from 44% before 2023 to 22% after. An estimated 85 more eligible studies lie below the screening threshold. Conclusions. The field personalizes to the signal, not to the person. Claims of personalization should state which sense is meant, on whom it was shown, and whether anyone was asked.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
+      }
+    },
+    {
+      "title": "DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments",
+      "authors": [
+        "Juexiao Zhang",
+        "Luca Macesanu",
+        "Yanheng Zhu",
+        "Mohammed K Imam",
+        "Yaxi Wang",
+        "Greta Perez-Haiek",
+        "Prem Sukhadwala",
+        "Xinhao Liu",
+        "Jing Zhang",
+        "Chen Feng"
+      ],
+      "summary": "Long-term robot autonomy requires spatial memory that persists over time and adapts as the environment changes. Most robotic systems build this memory on dense 3D geometric maps, which are costly to keep semantically up-to-date and degrade as pose and depth errors accumulate over large scenes and long deployments. We argue that precise global geometry as spatial memory is no longer a prerequisite: with today's open-vocabulary perception, vision-language understanding, and learned navigation policies, a memory carefully organized in feature space can be an effective format of robot's spatial memory, and an even better one for long-term deployment in dynamic environments. We present DejaVenu, a metric-free dynamic spatial memory built solely from RGB observations. DejaVenu incrementally consolidates visual experiences into a set of semantic place cells that encode places and associated objects as compact visual-semantic representations. These cells form a graph-structured memory that supports efficient and localized recall, update, and forgetting without expensive global re-mapping or dense semantic-geometric integration. We also introduce DejaZoo, a real-world benchmark of 12 scenes traversed repeatedly with scripted object additions, removals, and relocations. On DejaZoo, DejaVenu outperforms eleven geometric and topological memories in change-aware object state estimation by 14.3 F1 points, with the best retrieval accuracy among RGB-only methods. It also matches memories built from ground-truth depth and pose on GOAT-Bench and, in real-world navigation, improves three navigation policies on two robots.",
+      "published": "2026-12-03T19:41:28Z",
+      "updated": "2026-12-03T19:41:28Z",
+      "arxiv_id": "2612.06469v1",
+      "abs_url": "http://arxiv.org/abs/2612.06469v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06469v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "comment": "15 pages, 12 figures, 6 tables. Project page: https://ai4ce.github.io/DejaVenu/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "导航与移动",
+        "数据集/评测",
+        "感知与3D理解",
+        "其他机器人"
+      ],
+      "topic": "导航与移动",
+      "score": 9,
+      "anchor_terms": [
+        "navigation",
+        "robot",
+        "robotic"
+      ],
+      "matched_terms": [
+        "mobile robot",
+        "navigation",
+        "robot",
+        "robotic"
+      ],
+      "title_zh": "DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments",
+      "summary_zh": "Long-term robot autonomy requires spatial memory that persists over time and adapts as the environment changes. Most robotic systems build this memory on dense 3D geometric maps, which are costly to keep semantically up-to-date and degrade as pose and depth errors accumulate over large scenes and long deployments. We argue that precise global geometry as spatial memory is no longer a prerequisite: with today's open-vocabulary perception, vision-language understanding, and learned navigation policies, a memory carefully organized in feature space can be an effective format of robot's spatial memory, and an even better one for long-term deployment in dynamic environments. We present DejaVenu, a metric-free dynamic spatial memory built solely from RGB observations. DejaVenu incrementally consolidates visual experiences into a set of semantic place cells that encode places and associated objects as compact visual-semantic representations. These cells form a graph-structured memory that supports efficient and localized recall, update, and forgetting without expensive global re-mapping or dense semantic-geometric integration. We also introduce DejaZoo, a real-world benchmark of 12 scenes traversed repeatedly with scripted object additions, removals, and relocations. On DejaZoo, DejaVenu outperforms eleven geometric and topological memories in change-aware object state estimation by 14.3 F1 points, with the best retrieval accuracy among RGB-only methods. It also matches memories built from ground-truth depth and pose on GOAT-Bench and, in real-world navigation, improves three navigation policies on two robots.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
+      }
+    },
+    {
+      "title": "Few-shot Task Learning via Compositional Concept Inference",
+      "authors": [
+        "Hanming Ye",
+        "Yiding Song",
+        "Yilun Du"
+      ],
+      "summary": "Humans can learn new tasks from just a few demonstrations. Prior methods like behavior cloning struggle to replicate this ability because they imitate demonstrations without learning the underlying concepts, such as goals, positional relations, and constraints. To address this challenge, we propose COIN, an approach that solves novel tasks by inferring familiar concepts from contextual demonstrations then composing them. We implement this approach with a diffusion model, and show that it is effective at few-shot learning across diverse domains. On tasks including object rearrangement and goal-oriented navigation, COIN recombines previously seen concepts to solve novel tasks at inference time. On the LIBERO robotics benchmark, COIN achieves a 96.6% average success rate on LIBERO-90, matching pretrained policies such as $π_0$ with roughly $7\\times$ fewer parameters. When fine-tuning on unseen tasks with limited demonstrations, COIN outperforms baselines by an increased margin, highlighting the advantage of concept inference over end-to-end policy adaptation in the few-shot regime. The website and code for this paper can be found at https://compositional-concepts.github.io/.",
+      "published": "2026-12-03T19:28:38Z",
+      "updated": "2026-12-03T19:28:38Z",
+      "arxiv_id": "2612.06459v1",
+      "abs_url": "http://arxiv.org/abs/2612.06459v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06459v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "NeurIPS 2026. 22 pages, 12 figures, 13 tables. Project page: https://compositional-concepts.github.io/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "导航与移动",
+        "强化/模仿学习",
+        "数据集/评测",
+        "其他机器人"
+      ],
+      "topic": "导航与移动",
+      "score": 9,
+      "anchor_terms": [
+        "navigation",
+        "robot",
+        "robotic",
+        "robotics"
+      ],
+      "matched_terms": [
+        "behavior cloning",
+        "libero",
+        "navigation",
+        "robot",
+        "robotic",
+        "robotics"
+      ],
+      "title_zh": "Few-shot Task Learning via Compositional Concept Inference",
+      "summary_zh": "Humans can learn new tasks from just a few demonstrations. Prior methods like behavior cloning struggle to replicate this ability because they imitate demonstrations without learning the underlying concepts, such as goals, positional relations, and constraints. To address this challenge, we propose COIN, an approach that solves novel tasks by inferring familiar concepts from contextual demonstrations then composing them. We implement this approach with a diffusion model, and show that it is effective at few-shot learning across diverse domains. On tasks including object rearrangement and goal-oriented navigation, COIN recombines previously seen concepts to solve novel tasks at inference time. On the LIBERO robotics benchmark, COIN achieves a 96.6% average success rate on LIBERO-90, matching pretrained policies such as $π_0$ with roughly $7\\times$ fewer parameters. When fine-tuning on unseen tasks with limited demonstrations, COIN outperforms baselines by an increased margin, highlighting the advantage of concept inference over end-to-end policy adaptation in the few-shot regime. The website and code for this paper can be found at https://compositional-concepts.github.io/.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
+      }
+    },
+    {
+      "title": "$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
+      "authors": [
+        "Hongyi Jing",
+        "Jionghao Wang",
+        "Songlin Wei",
+        "Weiduo Yuan",
+        "Liang Heng",
+        "Haoyi Lin",
+        "Yunwan Fu",
+        "Junsoo Kim",
+        "Andrew Park",
+        "Xiawei Liu",
+        "Muchen Xu",
+        "Xin Li",
+        "Wenping Wang",
+        "Di Huang",
+        "Yue Wang"
+      ],
+      "summary": "Vision-language-action models predict action chunks efficiently but tend to blindly follow training trajectories when facing out-of-domain tasks. While world models generalize more robustly, their longer inference times hinder humanoid loco-manipulation, which demands real-time execution. Combining the best of both, we present $Ψ_{0.1}$, a hybrid humanoid foundation model with unprecedented steerability that enables up to five minutes of autonomous execution on long-horizon, whole-body loco-manipulation tasks. Specifically, we first train a predictor: a time-conditioned image world model that predicts a future image to steer task execution. We then re-purpose an existing VLA model, which predicts actions from only the current observation, to also condition on a future image. It acts as a planner in action space, steering the humanoid from the current observation toward the future image. Finally, we implement a real-time execution pipeline that streams actions to a whole-body controller, enabling more diverse motions, such as kicking and bending, that are challenging for a decoupled controller. To obtain steerability, we draw on priors from the existing image generation model and further condition it on the time horizon and language instruction. In addition, we pretrain the VLA model with variable-length action chunk prediction, allowing it to better understand the dynamics between the current observation and future image. Compared with baselines, $Ψ_{0.1}$ generalizes better, follows language instructions more reliably, and succeeds more often on long-horizon tasks. Across seven real-world tasks, our model achieves the highest overall performance, outperforming the strongest baseline by 25% in success rate in novel scenes with unseen objects and layouts, and by 43% in task progress on cross-task transitions, supporting whole-body loco-manipulation tasks lasting up to five minutes.",
+      "published": "2026-12-03T19:05:29Z",
+      "updated": "2026-12-03T19:05:29Z",
+      "arxiv_id": "2612.06431v1",
+      "abs_url": "http://arxiv.org/abs/2612.06431v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06431v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "VLA/多模态策略",
+        "世界模型与仿真",
+        "人形与灵巧",
+        "双足机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 16,
+      "anchor_terms": [
+        "humanoid",
+        "manipulation",
+        "vision-language-action",
+        "vla",
+        "world model"
+      ],
+      "matched_terms": [
+        "foundation model",
+        "humanoid",
+        "manipulation",
+        "vision-language-action",
+        "vla",
+        "vla model",
+        "world model"
+      ],
+      "title_zh": "$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
+      "summary_zh": "Vision-language-action models predict action chunks efficiently but tend to blindly follow training trajectories when facing out-of-domain tasks. While world models generalize more robustly, their longer inference times hinder humanoid loco-manipulation, which demands real-time execution. Combining the best of both, we present $Ψ_{0.1}$, a hybrid humanoid foundation model with unprecedented steerability that enables up to five minutes of autonomous execution on long-horizon, whole-body loco-manipulation tasks. Specifically, we first train a predictor: a time-conditioned image world model that predicts a future image to steer task execution. We then re-purpose an existing VLA model, which predicts actions from only the current observation, to also condition on a future image. It acts as a planner in action space, steering the humanoid from the current observation toward the future image. Finally, we implement a real-time execution pipeline that streams actions to a whole-body controller, enabling more diverse motions, such as kicking and bending, that are challenging for a decoupled controller. To obtain steerability, we draw on priors from the existing image generation model and further condition it on the time horizon and language instruction. In addition, we pretrain the VLA model with variable-length action chunk prediction, allowing it to better understand the dynamics between the current observation and future image. Compared with baselines, $Ψ_{0.1}$ generalizes better, follows language instructions more reliably, and succeeds more often on long-horizon tasks. Across seven real-world tasks, our model achieves the highest overall performance, outperforming the strongest baseline by 25% in success rate in novel scenes with unseen objects and layouts, and by 43% in task progress on cross-task transitions, supporting whole-body loco-manipulation tasks lasting up to five minutes.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
       }
     },
     {
@@ -1011,6 +1629,58 @@
         "provider": "google",
         "model": "deep-translator/google",
         "generated_at": "2026-12-04T11:56:26.162828+00:00"
+      }
+    },
+    {
+      "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+      "authors": [
+        "Zichen Jeff Cui",
+        "Gaoyue Zhou",
+        "Pierrick Rugery",
+        "Hengkai Pan",
+        "Bowen Tan",
+        "Yann LeCun",
+        "Lerrel Pinto"
+      ],
+      "summary": "Latent action models aim to learn action representations from video, enabling visuomotor learning beyond action-labeled demonstrations. Since actions cause state changes, their representations should reflect the visual changes they produce. We present DOLA (Delta-Observation Latent Actions), which builds this prior into a jointly learned visual encoder and inverse dynamics model: latent actions are constructed from differences between consecutive observation embeddings, with autoregressive forward prediction and action grounding shaping the representation. We then evaluate latent action models as action representation learners using two standard measures: linear probing of frozen representations, and downstream task performance of policies trained in latent action space. On simulated benchmarks, DOLA achieves the lowest linear probe error on three manipulation benchmarks, and strong downstream policy performance across all four environments, using less than 7% of the parameters of the strongest baseline. Trained on unpaired demonstrations from two robot embodiments, DOLA learns shared action structure that supports cross-embodiment transfer. On a real Franka arm, a single model trained on random task-agnostic calibration data enables zero-shot execution of generated video plans across diverse manipulation tasks, including language-conditioned object pickup in clutter. Videos are available at https://dola-ssl.github.io",
+      "published": "2026-12-03T18:59:00Z",
+      "updated": "2026-12-03T18:59:00Z",
+      "arxiv_id": "2612.06391v1",
+      "abs_url": "http://arxiv.org/abs/2612.06391v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06391v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "VLA/多模态策略",
+        "数据集/评测",
+        "其他机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 6,
+      "anchor_terms": [
+        "manipulation",
+        "robot"
+      ],
+      "matched_terms": [
+        "manipulation",
+        "robot",
+        "visuomotor"
+      ],
+      "title_zh": "DOLA: Latent Action Representation Learning from Delta Observations",
+      "summary_zh": "Latent action models aim to learn action representations from video, enabling visuomotor learning beyond action-labeled demonstrations. Since actions cause state changes, their representations should reflect the visual changes they produce. We present DOLA (Delta-Observation Latent Actions), which builds this prior into a jointly learned visual encoder and inverse dynamics model: latent actions are constructed from differences between consecutive observation embeddings, with autoregressive forward prediction and action grounding shaping the representation. We then evaluate latent action models as action representation learners using two standard measures: linear probing of frozen representations, and downstream task performance of policies trained in latent action space. On simulated benchmarks, DOLA achieves the lowest linear probe error on three manipulation benchmarks, and strong downstream policy performance across all four environments, using less than 7% of the parameters of the strongest baseline. Trained on unpaired demonstrations from two robot embodiments, DOLA learns shared action structure that supports cross-embodiment transfer. On a real Franka arm, a single model trained on random task-agnostic calibration data enables zero-shot execution of generated video plans across diverse manipulation tasks, including language-conditioned object pickup in clutter. Videos are available at https://dola-ssl.github.io",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
       }
     },
     {
@@ -1377,12 +2047,12 @@
         "Randall Balestriero",
         "John Sous"
       ],
-      "summary": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data. We show that the test loss correlates strongly with downstream performance on tasks across image recognition, video understanding, and robotic manipulation as a function of scale, indicating that the reduction in test loss predicted by our scaling law translates into improved capabilities. We further study the limit of fresh data by fitting a scaling law over one nominal pass, composed mostly of fresh data, and make contact with scaling laws found in the prior literature. Both scaling laws show that LeVJEPA is data efficient, more so on fresh data, and that its compute-optimal allocation assigns a larger share of additional compute to model size than to data. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.",
+      "summary": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M-1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data. We show that the test loss correlates strongly with downstream performance on tasks across image recognition, video understanding, and robotic manipulation as a function of scale, indicating that the reduction in test loss predicted by our scaling law translates into improved capabilities. We further study the limit of fresh data by fitting a scaling law over one nominal pass, composed mostly of fresh data, and make contact with scaling laws found in the prior literature. Both scaling laws show that LeVJEPA is data efficient, more so on fresh data, and that its compute-optimal allocation assigns a larger share of additional compute to model size than to data. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.",
       "published": "2026-12-03T18:29:31Z",
-      "updated": "2026-12-03T18:29:31Z",
-      "arxiv_id": "2612.06223v1",
-      "abs_url": "http://arxiv.org/abs/2612.06223v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.06223v1",
+      "updated": "2026-12-04T18:07:42Z",
+      "arxiv_id": "2612.06223v2",
+      "abs_url": "http://arxiv.org/abs/2612.06223v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.06223v2",
       "primary_category": "cs.LG",
       "categories": [
         "cs.LG",
@@ -1390,7 +2060,7 @@
         "cs.CV",
         "stat.ML"
       ],
-      "comment": "",
+      "comment": "50 pages, 16 figures. Updated an author affiliation. No changes to the technical content",
       "code_url": "",
       "has_code": false,
       "labels": [
@@ -1412,12 +2082,12 @@
         "robotics"
       ],
       "title_zh": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
-      "summary_zh": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data. We show that the test loss correlates strongly with downstream performance on tasks across image recognition, video understanding, and robotic manipulation as a function of scale, indicating that the reduction in test loss predicted by our scaling law translates into improved capabilities. We further study the limit of fresh data by fitting a scaling law over one nominal pass, composed mostly of fresh data, and make contact with scaling laws found in the prior literature. Both scaling laws show that LeVJEPA is data efficient, more so on fresh data, and that its compute-optimal allocation assigns a larger share of additional compute to model size than to data. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.",
+      "summary_zh": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M-1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data. We show that the test loss correlates strongly with downstream performance on tasks across image recognition, video understanding, and robotic manipulation as a function of scale, indicating that the reduction in test loss predicted by our scaling law translates into improved capabilities. We further study the limit of fresh data by fitting a scaling law over one nominal pass, composed mostly of fresh data, and make contact with scaling laws found in the prior literature. Both scaling laws show that LeVJEPA is data efficient, more so on fresh data, and that its compute-optimal allocation assigns a larger share of additional compute to model size than to data. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-04T11:56:26.162828+00:00"
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
       }
     },
     {
@@ -3440,10 +4110,10 @@
       ],
       "summary": "Demonstrations are a major recurring cost of imitation learning, yet the data a manipulation skill needs is still found by trial, through repeated rounds of collection, training and evaluation that focus on contacts. We find that most failed rollouts of imitation policies terminate between contacts, not at them. Across 784 policies with 3 imitation learners and 5 vision-language-action models in simulation, 74-95% of failed rollouts at the largest data size terminate in the free-space segments between contacts, and the pattern persists under 4 perturbations. Contact constraints can attenuate deviations, whereas between contacts only the policy corrects them, and it does so reliably where demonstrations are dense. We therefore hypothesize that demonstration coverage at contact onsets, rather than the number of demonstrations, predicts whether the free-space segments of a task are traversed. We propose DEMAND, a framework that segments a task at contact events, measures the nearest-neighbor coverage of demonstrations at each onset and converts it into a success forecast through an empirical familiarity law. The forecast yields a data plan for a target: the amount of data it requires, with emphasis on the frames that precede contacts. Removing the frames that precede contacts lowered success more than removing the contact frames (28.7% against 36.2%). Forecasts made before training ranked capability better than data size (Spearman 0.84 against 0.35 on held-out families and 0.79 against 0.28 on new families). With 200 demonstrations, up-weighting the frames that precede contacts reached 41.1% success, against 34.3% for up-weighting the contacts. Replayed on existing training grids, starting at the forecast amount reached the same targets as doubling from a small dataset with 53-54% fewer training rounds and a similar number of demonstrations.",
       "published": "2026-12-03T13:04:10Z",
-      "updated": "2026-12-03T13:04:10Z",
-      "arxiv_id": "2612.05635v1",
-      "abs_url": "http://arxiv.org/abs/2612.05635v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.05635v1",
+      "updated": "2026-12-04T06:08:17Z",
+      "arxiv_id": "2612.05635v2",
+      "abs_url": "http://arxiv.org/abs/2612.05635v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.05635v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -3476,7 +4146,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-04T11:56:26.162828+00:00"
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
       }
     },
     {
@@ -5287,15 +5957,16 @@
         "Hanyang Cao",
         "Yangchen Zhou",
         "Fanghai Zhang",
+        "Ruoli Dai",
         "Renjing Xu",
         "Lei Han"
       ],
       "summary": "Generating human-object-scene interactions (HOSI) requires coordinating scene-scale navigation and object transport with fine-grained hand-object contact. Existing human-object interaction (HOI) datasets capture detailed human-object motions without scene geometry, whereas human-scene interaction (HSI) datasets lack articulated object manipulation, leaving paired supervision for both capabilities scarce. We present \\textbf{InterWeave}, a data and generation framework for full-body HOSI synthesis with articulated hands in indoor scenes. InterWeave voxelizes HOI swept volumes on a metric grid shared with indoor scenes to enable geometry-aware scene grounding and continuous collision verification, yielding 24 hours of motion (13,910 sequences) across 54 scenes. Building on this data, InterWeave decomposes generation across scene and contact scales. A global-to-local diffusion model first generates scene-compatible human and object trajectories together with body articulation from dynamic voxel observations. Given this coarse rollout, an object-centric refiner preserves the established scene-level motion and jointly denoises only contact-related articulation and a dense hand--surface relation field, using persistent surface anchors to suppress contact drift over time. Experiments show that InterWeave consistently outperforms prior methods on HOSI generation and transfers well to unseen scenes.",
       "published": "2026-12-03T05:43:19Z",
-      "updated": "2026-12-03T05:43:19Z",
-      "arxiv_id": "2612.05040v1",
-      "abs_url": "http://arxiv.org/abs/2612.05040v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.05040v1",
+      "updated": "2026-12-04T12:01:10Z",
+      "arxiv_id": "2612.05040v2",
+      "abs_url": "http://arxiv.org/abs/2612.05040v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.05040v2",
       "primary_category": "cs.CV",
       "categories": [
         "cs.CV"
@@ -5325,7 +5996,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-04T11:56:26.162828+00:00"
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
       }
     },
     {
@@ -6216,6 +6887,57 @@
         "provider": "google",
         "model": "deep-translator/google",
         "generated_at": "2026-12-04T11:56:26.162828+00:00"
+      }
+    },
+    {
+      "title": "Isaac 0.5: Percepts Scale Control",
+      "authors": [
+        "Perceptron Team"
+      ],
+      "summary": "We introduce Isaac 0.5, a 36B-parameter open-weight embodied foundation model that unifies video perception, embodied visual reasoning, and robot control in one sparse backbone. Every output reads from one shared representation. The model emits language and grounding outputs, discrete FAST action tokens, and continuous actions through a dedicated Flow expert conditioned on backbone states. We also introduce null-expert routing, which lets each token use 0 to 8 of the model's 256 routed experts as needed. Teleoperation provides direct control supervision. Video is cheaper and more abundant but lacks robot actions and proprioception. Isaac 0.5 uses a proprietary self-supervised video objective that predicts the semantic content of future observations from preceding frames. We call the predicted task-relevant visible states and changes percepts. We construct targets automatically from video, without human annotation or action labels. The target construction and loss implementation remain proprietary. Video and autoregressive action supervision update the shared representation, while continuous actions train a Flow expert conditioned on its states. To our knowledge, this is the first study to scale general action-free video to one million hours alongside egocentric, handheld-gripper (UMI), and robot data. Increasing general video from 1,000 to one million hours at a fixed 80:30:30 ratio of general, egocentric, and UMI video moves the within-grid teleoperation crossing for a well-calibrated offline action-loss threshold from 5,884 hours to 28, a 210.3-fold reduction. The adjacent measured teleoperation rungs bound this ratio at 83 to 300. Additional video reduces action loss more when paired with more teleoperation data. We release the weights, inference and adaptation code, evaluation settings, and robot-specific deployment configurations for more than 35 embodiments represented in training.",
+      "published": "2026-12-03T03:14:49Z",
+      "updated": "2026-12-03T03:14:49Z",
+      "arxiv_id": "2612.07098v1",
+      "abs_url": "http://arxiv.org/abs/2612.07098v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07098v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "55 pages, 22 figures, 19 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "世界模型与仿真",
+        "数据集/评测",
+        "感知与3D理解",
+        "其他机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 9,
+      "anchor_terms": [
+        "embodied",
+        "proprioception",
+        "robot",
+        "teleoperation"
+      ],
+      "matched_terms": [
+        "egocentric",
+        "embodied",
+        "foundation model",
+        "isaac",
+        "proprioception",
+        "robot",
+        "teleoperation"
+      ],
+      "title_zh": "Isaac 0.5: Percepts Scale Control",
+      "summary_zh": "We introduce Isaac 0.5, a 36B-parameter open-weight embodied foundation model that unifies video perception, embodied visual reasoning, and robot control in one sparse backbone. Every output reads from one shared representation. The model emits language and grounding outputs, discrete FAST action tokens, and continuous actions through a dedicated Flow expert conditioned on backbone states. We also introduce null-expert routing, which lets each token use 0 to 8 of the model's 256 routed experts as needed. Teleoperation provides direct control supervision. Video is cheaper and more abundant but lacks robot actions and proprioception. Isaac 0.5 uses a proprietary self-supervised video objective that predicts the semantic content of future observations from preceding frames. We call the predicted task-relevant visible states and changes percepts. We construct targets automatically from video, without human annotation or action labels. The target construction and loss implementation remain proprietary. Video and autoregressive action supervision update the shared representation, while continuous actions train a Flow expert conditioned on its states. To our knowledge, this is the first study to scale general action-free video to one million hours alongside egocentric, handheld-gripper (UMI), and robot data. Increasing general video from 1,000 to one million hours at a fixed 80:30:30 ratio of general, egocentric, and UMI video moves the within-grid teleoperation crossing for a well-calibrated offline action-loss threshold from 5,884 hours to 28, a 210.3-fold reduction. The adjacent measured teleoperation rungs bound this ratio at 83 to 300. Additional video reduces action loss more when paired with more teleoperation data. We release the weights, inference and adaptation code, evaluation settings, and robot-specific deployment configurations for more than 35 embodiments represented in training.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-07T04:55:08.210161+00:00"
       }
     },
     {
