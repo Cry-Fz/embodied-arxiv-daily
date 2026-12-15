@@ -1,12 +1,12 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-14T11:16:25.929085+00:00",
+  "generated_at": "2026-12-15T17:18:40.067051+00:00",
   "timezone": "Asia/Shanghai",
   "source": "arXiv",
   "source_url": "https://arxiv.org/",
   "query": "(cat:cs.RO OR cat:cs.AI OR cat:cs.CV OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.HC OR cat:stat.ML OR cat:eess.SY OR cat:eess.IV) AND submittedDate:[202612080000 TO 202612082359]",
-  "total_fetched": 705,
-  "total_matched": 105,
+  "total_fetched": 715,
+  "total_matched": 106,
   "papers": [
     {
       "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
@@ -1059,6 +1059,57 @@
       }
     },
     {
+      "title": "JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards",
+      "authors": [
+        "Haichao Zhang",
+        "Yijiang Li",
+        "Shwai He",
+        "Van Thanh Le",
+        "Nuno Vasconcelos",
+        "Yun Fu"
+      ],
+      "summary": "JEPA-style latent world models offer efficient future prediction in representation space, but their action-conditioned predictors are typically trained on narrow embodied datasets and struggle to generalize beyond the training distribution. In contrast, large controllable video world models encode broad visual-dynamics priors through large-scale video pretraining, but are too computationally expensive for online rollout and lack a direct interface to latent action-conditioned prediction. We introduce JEPAGeneralist, a framework that transfers generalist motion priors from video world models to efficient action-conditioned JEPA predictors. Rather than directly distilling generated futures, whose latents entangle useful action dynamics with source-mismatched content and generation artifacts, JEPAGeneralist factorizes future latent prediction into source-conditioned content continuation and action-induced dynamics. Controllable video world models serve as same-action environment randomizers to construct an offline motion-reward bank. Generated rollouts are encoded with a frozen JEPA encoder, and only their patch-level temporal deltas are distilled as motion rewards, while real future latents anchor the full prediction. This preserves the efficiency of latent rollout without requiring video generation at inference. We evaluate JEPAGeneralist on EgoDex for held-out subtask generalization and action recoverability, BAIR robot pushing for latent prediction and action sensitivity, and Physion for physical contact readout. On EgoDex, motion rewards improve action-relevant prediction over real-only training and naive generated-latent distillation. Across benchmarks, JEPAGeneralist improves latent prediction, action sensitivity, action recoverability, and physical contact readout, suggesting a scalable training path for more generalist action-conditioned latent world models.",
+      "published": "2026-12-08T18:59:22Z",
+      "updated": "2026-12-08T18:59:22Z",
+      "arxiv_id": "2612.19163v1",
+      "abs_url": "http://arxiv.org/abs/2612.19163v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19163v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "comment": "Accepted to NeurIPS 2026. 34 pages, 2 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "世界模型与仿真",
+        "数据集/评测",
+        "其他机器人"
+      ],
+      "topic": "世界模型与仿真",
+      "score": 7,
+      "anchor_terms": [
+        "embodied",
+        "robot",
+        "world model"
+      ],
+      "matched_terms": [
+        "embodied",
+        "robot",
+        "world model"
+      ],
+      "title_zh": "JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards",
+      "summary_zh": "JEPA-style latent world models offer efficient future prediction in representation space, but their action-conditioned predictors are typically trained on narrow embodied datasets and struggle to generalize beyond the training distribution. In contrast, large controllable video world models encode broad visual-dynamics priors through large-scale video pretraining, but are too computationally expensive for online rollout and lack a direct interface to latent action-conditioned prediction. We introduce JEPAGeneralist, a framework that transfers generalist motion priors from video world models to efficient action-conditioned JEPA predictors. Rather than directly distilling generated futures, whose latents entangle useful action dynamics with source-mismatched content and generation artifacts, JEPAGeneralist factorizes future latent prediction into source-conditioned content continuation and action-induced dynamics. Controllable video world models serve as same-action environment randomizers to construct an offline motion-reward bank. Generated rollouts are encoded with a frozen JEPA encoder, and only their patch-level temporal deltas are distilled as motion rewards, while real future latents anchor the full prediction. This preserves the efficiency of latent rollout without requiring video generation at inference. We evaluate JEPAGeneralist on EgoDex for held-out subtask generalization and action recoverability, BAIR robot pushing for latent prediction and action sensitivity, and Physion for physical contact readout. On EgoDex, motion rewards improve action-relevant prediction over real-only training and naive generated-latent distillation. Across benchmarks, JEPAGeneralist improves latent prediction, action sensitivity, action recoverability, and physical contact readout, suggesting a scalable training path for more generalist action-conditioned latent world models.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-15T17:19:22.413964+00:00"
+      }
+    },
+    {
       "title": "Ranking Is Not Deciding: Anytime Regret Guarantees for Robot Policy Deployment",
       "authors": [
         "Hamed Khosravi",
@@ -1400,12 +1451,12 @@
       "authors": [
         "Lin Yao"
       ],
-      "summary": "Robot-Use Agents (RUAs) let coding and vision-language models control robots through perception-and-motion harnesses, yet coupling low-level motion with visual termination forces either slow step-by-step replanning or brittle open-loop scripts. We introduce FlashRUA, a slow-early, fast-late framework uniting a preemptible execution harness with queue-level post-training and reinforcement learning. Externalizing stopping to a 1-token ternary Quick Spotter (GO/PASS/ABORT) and 0 ms contact reflexes strips perception out of skills into blindfolded micro-actions, enabling automatic AST Parameter Lifting into a compact Action Library and amortized multi-stage Action Queues. For compact 7B planners, we pair Joint Visual-Spatial SFT with Preemption-Aware Policy GRPO (PAP-GRPO) and Hindsight Queue Stitching (HQS) (with optional intra-block dead-turn pruning) under a unified wakeup- and step-efficiency reward. Training-free, FlashRUA compresses physical Tower of Hanoi from 82 to 5 wakeups (5.60x faster), cuts wakeups by 2.77x and wall time by 2.13x across libero_10 and RoboSuite 1.4.1, and reaches 60.0% (3.0x Step-Wise RUA) on libero_spatial. On unseen randomized Tower of Hanoi layouts, Joint Visual-Spatial SFT lifts a local 7B planner from 0.0% to 50.0% greedy (66.7% sampled) strict zero-violation success (7.0 wakeups), enabling online PAP-GRPO+HQS wakeup and step compression.",
+      "summary": "Robot-Use Agents (RUAs) let vision-language models control robots via perception-and-motion harnesses, yet coupling motion with visual termination forces either slow step-wise replanning or brittle open-loop scripts. We introduce FlashRUA, a slow-early, fast-late protocol over unmodified 7D OSC_POSE control pairing a deployment-time non-privileged harness with optional local 7B queue learning. Offloading termination to a two-tier monitor (same-cycle proprioceptive NEXT/ABORT control plus a lightweight visual Spotter outputting PASS/ABORT) strips perception out of skills into blindfolded micro-actions, unlocking AST Parameter Lifting, amortized multi-stage Action Queues, and modular perception/VLA plugins. Across 560 audited LIBERO-PRO episodes (80 tasks, strict 220-520 steps), FlashRUA reaches 57.5% without external vision weights (RGB-D only), 65.0% single-attempt with shared SAM3 (+27.5 pp over same-machine Fast-RUA, p = 0.00020, 3.6-3.8 calls/win), and 80.0% across up to 3 sim-paused attempts without VLA or notes; attaching frozen pi0.5 lifts Standard LIBERO to 70.0% in 2.9 calls/win. On pure-RGB simulated Tower of Hanoi, FlashRUA compresses wakeups from 82 to 5 (5.6x lower simulator-scheduled time), and asymmetric teacher-to-RGB SFT plus on-policy PAP-GRPO lifts a local 7B planner from 0.0% to 83.3% across 84 unseen layouts (+19.0 pp over SFT, p = 0.0070).",
       "published": "2026-12-08T17:41:43Z",
-      "updated": "2026-12-10T15:54:50Z",
-      "arxiv_id": "2612.13580v3",
-      "abs_url": "http://arxiv.org/abs/2612.13580v3",
-      "pdf_url": "https://arxiv.org/pdf/2612.13580v3",
+      "updated": "2026-12-14T17:32:30Z",
+      "arxiv_id": "2612.13580v4",
+      "abs_url": "http://arxiv.org/abs/2612.13580v4",
+      "pdf_url": "https://arxiv.org/pdf/2612.13580v4",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -1414,29 +1465,31 @@
       "code_url": "",
       "has_code": false,
       "labels": [
-        "强化/模仿学习",
+        "VLA/多模态策略",
+        "世界模型与仿真",
         "数据集/评测",
         "感知与3D理解",
         "其他机器人"
       ],
-      "topic": "强化/模仿学习",
+      "topic": "VLA/多模态策略",
       "score": 9,
       "anchor_terms": [
-        "reinforcement learning",
-        "robot"
+        "robot",
+        "vla"
       ],
       "matched_terms": [
         "libero",
-        "reinforcement learning",
-        "robot"
+        "robot",
+        "simulator",
+        "vla"
       ],
       "title_zh": "FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL",
-      "summary_zh": "Robot-Use Agents (RUAs) let coding and vision-language models control robots through perception-and-motion harnesses, yet coupling low-level motion with visual termination forces either slow step-by-step replanning or brittle open-loop scripts. We introduce FlashRUA, a slow-early, fast-late framework uniting a preemptible execution harness with queue-level post-training and reinforcement learning. Externalizing stopping to a 1-token ternary Quick Spotter (GO/PASS/ABORT) and 0 ms contact reflexes strips perception out of skills into blindfolded micro-actions, enabling automatic AST Parameter Lifting into a compact Action Library and amortized multi-stage Action Queues. For compact 7B planners, we pair Joint Visual-Spatial SFT with Preemption-Aware Policy GRPO (PAP-GRPO) and Hindsight Queue Stitching (HQS) (with optional intra-block dead-turn pruning) under a unified wakeup- and step-efficiency reward. Training-free, FlashRUA compresses physical Tower of Hanoi from 82 to 5 wakeups (5.60x faster), cuts wakeups by 2.77x and wall time by 2.13x across libero_10 and RoboSuite 1.4.1, and reaches 60.0% (3.0x Step-Wise RUA) on libero_spatial. On unseen randomized Tower of Hanoi layouts, Joint Visual-Spatial SFT lifts a local 7B planner from 0.0% to 50.0% greedy (66.7% sampled) strict zero-violation success (7.0 wakeups), enabling online PAP-GRPO+HQS wakeup and step compression.",
+      "summary_zh": "Robot-Use Agents (RUAs) let vision-language models control robots via perception-and-motion harnesses, yet coupling motion with visual termination forces either slow step-wise replanning or brittle open-loop scripts. We introduce FlashRUA, a slow-early, fast-late protocol over unmodified 7D OSC_POSE control pairing a deployment-time non-privileged harness with optional local 7B queue learning. Offloading termination to a two-tier monitor (same-cycle proprioceptive NEXT/ABORT control plus a lightweight visual Spotter outputting PASS/ABORT) strips perception out of skills into blindfolded micro-actions, unlocking AST Parameter Lifting, amortized multi-stage Action Queues, and modular perception/VLA plugins. Across 560 audited LIBERO-PRO episodes (80 tasks, strict 220-520 steps), FlashRUA reaches 57.5% without external vision weights (RGB-D only), 65.0% single-attempt with shared SAM3 (+27.5 pp over same-machine Fast-RUA, p = 0.00020, 3.6-3.8 calls/win), and 80.0% across up to 3 sim-paused attempts without VLA or notes; attaching frozen pi0.5 lifts Standard LIBERO to 70.0% in 2.9 calls/win. On pure-RGB simulated Tower of Hanoi, FlashRUA compresses wakeups from 82 to 5 (5.6x lower simulator-scheduled time), and asymmetric teacher-to-RGB SFT plus on-policy PAP-GRPO lifts a local 7B planner from 0.0% to 83.3% across 84 unseen layouts (+19.0 pp over SFT, p = 0.0070).",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-11T12:33:20.018836+00:00"
+        "generated_at": "2026-12-15T17:19:22.413964+00:00"
       }
     },
     {
@@ -1798,15 +1851,15 @@
       ],
       "summary": "We prove that for nonlinear hybrid dynamical games---including systems with bang--bang control switches realized as discrete automata---the backward reachable set governed by the Hamilton--Jacobi--Isaacs (HJI) viscosity equation is identically the Pontryagin Maximum Principle (PMP) attainable space. Classical control theory separates Pontryagin's ODE characteristic flow on the cotangent bundle $T^*S$ from Bellman--Isaacs PDE dynamic programming on the state space $S$: PMP yields smooth local bicharacteristics but suffers from shooting sensitivity and caustic breakdown, whereas HJI dynamic programming provides a globally contractive $L^\\infty(S)$ topology at the cost of nonsmooth kinks across switching and dispersal surfaces. By lifting both formulations into Connes' noncommutative geometry, we show that at any positive viscosity/diffusion scale $\\varepsilon > 0$ equipped with the canonical symplectic vorticity $2$-form $ω= dp \\wedge dx$, the Bismut--Peng stochastic PMP spectral triple and the Witten-deformed HJI spectral triple are unitarily gauge-equivalent via a spinor-prequantum intertwiner $W_\\varepsilon$ and define the identical Kasparov $K$-homology class in $KK^0(\\cA_{\\mathrm{HJI}}, \\C)$. Descending to the ground floor $S$ via a Maslov-dequantized tropical conditional expectation $\\mathbb{E}_{\\mathrm{trop}}^{\\mathrm{game}}$ (and Connes--Marcolli Birkhoff pole subtraction as $\\varepsilon \\to 0^+$) prunes post-caustic branches, equates the HJI safety boundary $Σ_0 = \\{V = 0\\}$ with the PMP attainable boundary, and imparts the Crandall--Tartar $L^\\infty(S)$-contraction directly onto the projected hybrid PMP backup operator. We illustrate the spectral equivalence and guard boundary localization on a four-mode quadruped robot differential game.",
       "published": "2026-12-08T16:08:45Z",
-      "updated": "2026-12-10T17:26:19Z",
-      "arxiv_id": "2612.13435v2",
-      "abs_url": "http://arxiv.org/abs/2612.13435v2",
-      "pdf_url": "https://arxiv.org/pdf/2612.13435v2",
+      "updated": "2026-12-14T15:43:23Z",
+      "arxiv_id": "2612.13435v3",
+      "abs_url": "http://arxiv.org/abs/2612.13435v3",
+      "pdf_url": "https://arxiv.org/pdf/2612.13435v3",
       "primary_category": "eess.SY",
       "categories": [
         "eess.SY"
       ],
-      "comment": "",
+      "comment": ": v3: Reformulated on a compact Riemannian hybrid manifold with explicit proofs of all Connes spectral triple axioms (",
       "code_url": "",
       "has_code": false,
       "labels": [
@@ -1830,7 +1883,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-11T12:33:20.018836+00:00"
+        "generated_at": "2026-12-15T17:19:22.413964+00:00"
       }
     },
     {
@@ -2550,10 +2603,10 @@
       ],
       "summary": "Vision-language-action (VLA) models and world-action models (WAMs) enable versatile manipulation, yet tasks sensitive to physical properties require quantitative information that visual and tactile observations do not directly specify. Large language model (LLM) agents possess physical priors and reasoning capabilities, but need task-relevant property estimates to apply them effectively. Inspired by human exploratory actions, we develop an active physical perception approach that couples controlled visuo-tactile interactions with a shared global Transformer estimator, achieving 98.00% tolerance-based validation accuracy. We present PhysGuide, an agent framework whose harness connects an LLM agent, active perception tools, this estimator, and a shared robot executor. The agent invokes active perception tools, uses the resulting property estimates to select actions, and updates its decisions from execution feedback. We also introduce PhysVarBench to assess different policy paradigms on manipulation tasks with individual and coupled physical dependencies. Its eight simulation tasks support training and evaluation of agent, VLA, and WAM policies, with property-labeled interaction data and synchronized manipulation demonstrations. PhysGuide achieves 68.00% average success on PhysVarBench, outperforming the strongest VLA/WAM baseline by 47.63 percentage points, and achieves 51.25% average success across four real-world tasks, exceeding the strongest baseline by 38.75 percentage points.",
       "published": "2026-12-08T14:13:24Z",
-      "updated": "2026-12-08T14:13:24Z",
-      "arxiv_id": "2612.13239v1",
-      "abs_url": "http://arxiv.org/abs/2612.13239v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.13239v1",
+      "updated": "2026-12-13T13:04:19Z",
+      "arxiv_id": "2612.13239v2",
+      "abs_url": "http://arxiv.org/abs/2612.13239v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.13239v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -2593,7 +2646,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-09T08:18:54.171594+00:00"
+        "generated_at": "2026-12-15T17:19:22.413964+00:00"
       }
     },
     {
