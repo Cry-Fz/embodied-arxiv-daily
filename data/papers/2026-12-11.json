@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-17T03:43:05.101827+00:00",
+  "generated_at": "2026-12-18T02:56:35.150375+00:00",
   "timezone": "Asia/Shanghai",
   "source": "arXiv",
   "source_url": "https://arxiv.org/",
@@ -20,10 +20,10 @@
       ],
       "summary": "We present Robotic Reward-R1, a video-language reward model that reasons before it scores and that replaces the task-specific success classifier in world-model-based policy optimization without any in-domain reward training. Learned world models let Vision-Language-Action (VLA) policies improve by reinforcement learning in imagination, but the reward is still a classifier trained on labeled frames of each target task suite, and this classifier stops working outside the suite it was trained on. Robotic Reward-R1 is a vision-language model trained with Group Relative Policy Optimization (GRPO) to produce chain-of-thought reasoning followed by a five-level progress score, and it is paired with a clip-construction recipe that controls how many frames, and at what resolution, of an imagined rollout the model sees. On RoboRewardBench, Robotic Reward-R1 lowers mean absolute error from 0.597 to 0.499 relative to the supervised RoboReward model of the same size, with the gain concentrated on RoboArena, the subset of real policy rollouts (0.992 to 0.694). Measured against simulator ground truth on LIBERO, Robotic Reward-R1 detects success with 87.5%, 93.8%, and 71.9% accuracy on three task suites it has never seen, whereas a classifier trained on a different suite is at chance (44-51%); used as the reward inside a video world model on LIBERO-Spatial, it yields the same policy success as the in-domain classifier (60.0% vs. 60.3%). Clip construction is decisive: showing the model 8 frames at 256 px recovers 9% of true successes, and showing it 33 frames at 512 px recovers 83%.",
       "published": "2026-12-11T19:41:53Z",
-      "updated": "2026-12-11T19:41:53Z",
-      "arxiv_id": "2612.19314v1",
-      "abs_url": "http://arxiv.org/abs/2612.19314v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.19314v1",
+      "updated": "2026-12-16T19:10:29Z",
+      "arxiv_id": "2612.19314v2",
+      "abs_url": "http://arxiv.org/abs/2612.19314v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.19314v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO",
@@ -67,7 +67,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-15T17:20:18.945826+00:00"
+        "generated_at": "2026-12-18T02:57:11.478997+00:00"
       }
     },
     {
@@ -2158,10 +2158,10 @@
       ],
       "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.",
       "published": "2026-12-11T14:56:37Z",
-      "updated": "2026-12-11T14:56:37Z",
-      "arxiv_id": "2612.18627v1",
-      "abs_url": "http://arxiv.org/abs/2612.18627v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.18627v1",
+      "updated": "2026-12-16T17:04:16Z",
+      "arxiv_id": "2612.18627v2",
+      "abs_url": "http://arxiv.org/abs/2612.18627v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.18627v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -2195,7 +2195,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-14T11:20:25.086773+00:00"
+        "generated_at": "2026-12-18T02:57:11.478997+00:00"
       }
     },
     {
@@ -3012,10 +3012,10 @@
       ],
       "summary": "Training-free agentic vision-language navigation often requires repeated interactions between the model and the environment to translate instruction-level decisions into low-level motion, incurring substantial token overhead. To reduce this overhead, we introduce an agentic navigation system that decouples semantic reasoning from geometric execution, using a single general-purpose vision-language model without additional learned components. By combining multi-view observation with image-space target selection, the interface enables the model to gather surrounding context in a single interaction and express navigation intent through visible destinations without detection, segmentation, or waypoint-prediction networks. A low-level executor grounds these targets into feasible navigable motion using geometry information, while the model retains control over observation timing, target selection, discrete adjustments, and stopping. TERN achieves success rates of 87.8% and 93.9% on the full R2R-CE and RxR-CE val-unseen splits, respectively, surpassing the strongest baseline by 6.3 and 3.5 percentage points. In controlled ablations on R2R-CE rand100, the full interface increases success from 77% to 88% while reducing tool calls by 62% and input tokens by 43% relative to the minimal interface. These results demonstrate efficient agentic navigation through direct visual target selection and geometric execution, without auxiliary learned perception modules.",
       "published": "2026-12-11T10:26:16Z",
-      "updated": "2026-12-11T10:26:16Z",
-      "arxiv_id": "2612.18284v1",
-      "abs_url": "http://arxiv.org/abs/2612.18284v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.18284v1",
+      "updated": "2026-12-16T16:50:39Z",
+      "arxiv_id": "2612.18284v2",
+      "abs_url": "http://arxiv.org/abs/2612.18284v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.18284v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -3041,7 +3041,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-14T11:20:25.086773+00:00"
+        "generated_at": "2026-12-18T02:57:11.478997+00:00"
       }
     },
     {
