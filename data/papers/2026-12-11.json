@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-18T02:56:35.150375+00:00",
+  "generated_at": "2026-12-19T02:53:14.855977+00:00",
   "timezone": "Asia/Shanghai",
   "source": "arXiv",
   "source_url": "https://arxiv.org/",
@@ -1218,6 +1218,7 @@
         "Shaoting Qiao",
         "Heyuan Yao",
         "Hao Luo",
+        "Yucheng Wang",
         "Zhilong Zhang",
         "Guanghao Li",
         "Shanghang Zhang",
@@ -1227,15 +1228,15 @@
       ],
       "summary": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.",
       "published": "2026-12-11T18:59:17Z",
-      "updated": "2026-12-11T18:59:17Z",
-      "arxiv_id": "2612.19032v1",
-      "abs_url": "http://arxiv.org/abs/2612.19032v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.19032v1",
+      "updated": "2026-12-17T11:40:57Z",
+      "arxiv_id": "2612.19032v2",
+      "abs_url": "http://arxiv.org/abs/2612.19032v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.19032v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
       ],
-      "comment": "28 pages, 13 figures. Project page: https://visual-thought-action-model.github.io/",
+      "comment": "28 pages, 13 figures. v2 updates the author list and affiliations. Project page: https://visual-thought-action-model.github.io/",
       "code_url": "",
       "has_code": false,
       "labels": [
@@ -1265,7 +1266,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-14T11:20:25.086773+00:00"
+        "generated_at": "2026-12-19T02:53:53.801489+00:00"
       }
     },
     {
@@ -3561,10 +3562,10 @@
       ],
       "summary": "To assist humans and perform tasks on their behalf, robots must be capable of reliable manipulation across diverse real-world environments. Although vision-language-action (VLA) models have shown promising results toward generalist robot manipulation, they require large-scale action-labeled data, which remain expensive to collect. We introduce GLA, a VLA model pretrained on 14.1k hours of heterogeneous videos using latent action supervision. To this end, we develop MVP-LAM v2, an extension of MVP-LAM that extracts effective training signals from heterogeneous videos. MVP-LAM v2 learns task-relevant and view-consistent latent actions in an unsupervised manner, which are used to jointly train GLA on latent action prediction and robot action prediction. Extensive experiments demonstrate that GLA achieves strong task-specific performance and improved generalization under out-of-distribution conditions. Notably, GLA also outperforms previously proposed generalist models in zero-shot evaluations on tasks and scenes unseen during training, without task-specific finetuning. We find that effective latent action supervision from MVP-LAM v2 and large-scale pretraining beyond robot demonstrations are key to GLA's strong generalization performance.",
       "published": "2026-12-11T07:18:56Z",
-      "updated": "2026-12-11T07:18:56Z",
-      "arxiv_id": "2612.18079v1",
-      "abs_url": "http://arxiv.org/abs/2612.18079v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.18079v1",
+      "updated": "2026-12-17T09:02:06Z",
+      "arxiv_id": "2612.18079v2",
+      "abs_url": "http://arxiv.org/abs/2612.18079v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.18079v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -3604,7 +3605,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-14T11:20:25.086773+00:00"
+        "generated_at": "2026-12-19T02:53:53.801489+00:00"
       }
     },
     {
@@ -3955,18 +3956,18 @@
         "Fan Li",
         "Jing Jie Tan"
       ],
-      "summary": "Remote vision-language-action (VLA) inference transmits action chunks that robots execute before receiving further policy feedback, exposing control to interference between prediction and execution. Whereas prior VLA attacks target model inputs, weights or training data, we evaluate five action-in-transit attacks -- delay, selective holding, replay, bounded modification, and message dropping -- on SmolVLA and $π_0$ in LIBERO. The core evaluation comprises 1,210 retained closed-loop episodes, plus delay-budget and held-out detector experiments. We distinguish time-delay attacks available to an on-path adversary under transport layer security (TLS) from content attacks requiring an unprotected link or compromised server. A persistent bias constrained by per-coordinate training-action bounds reduced SmolVLA task success from 0.87 to 0.17. Under synchronous execution with a fixed 280-step budget and excluding server computation, a 500 ms per-chunk delay reduced $π_0$ success from 0.97 to 0.20; allowing 280 moving steps in addition to waiting increased success to 0.90. Within $π_0$, doubling the actions executed per chunk roughly doubled the tolerated delay. Robot-local checks detected replay and bounded bias in 29/30 and 24/30 held-out SmolVLA episodes but only 11/30 delayed episodes; early warning degraded, and calibration was sensitive to atypical clean runs. On $π_0$, the checks detected only 5/30 replay and 3/30 bias episodes, each after 5 cm of deviation. Rejecting flagged chunks and re-requesting over the same link did not improve task completion, suggesting recovery independent of the attacked link. These results distinguish deadline exhaustion from trajectory deviation and expose limitations in the timeliness, calibration robustness, and policy transferability of the evaluated robot-local checks.",
+      "summary": "Remote vision-language-action (VLA) inference transmits action chunks that robots execute before receiving further policy feedback, exposing control to interference between prediction and execution. Whereas prior VLA attacks target model inputs, weights or training data, we evaluate five action-in-transit attacks -- delay, selective holding, replay, bounded modification, and message dropping -- on SmolVLA and $π_0$ in LIBERO across 1,740 retained closed-loop episodes. We distinguish time-delay attacks available to an on-path adversary under transport layer security (TLS) from content attacks requiring an unprotected link or compromised server. A persistent bias constrained by training-action bounds reduced SmolVLA task success from 0.87 to 0.17. Under a fixed 280-step budget, a 500 ms per-chunk delay reduced $π_0$ success from 0.97 to 0.20; allowing 280 moving steps in addition to waiting restored it to 0.90, and doubling the actions executed per chunk roughly doubled the tolerated delay. That same change made content attacks worse: holding attack onset and duration fixed, replay cost 0.10 of task success at five actions per chunk and 0.52 at ten, with the clean rate unchanged. The execution horizon thus trades delay tolerance against exposure to content attacks in the configurations we tested. Robot-local checks detected replay and bounded bias in 29/30 and 24/30 held-out SmolVLA episodes, but only 11/30 delayed episodes, and on $π_0$ only 5/30 and 3/30, each after 5 cm of deviation. Rejecting flagged chunks and re-requesting over the same attacked service did not restore completion, motivating a locally available fallback.",
       "published": "2026-12-11T04:25:43Z",
-      "updated": "2026-12-11T04:25:43Z",
-      "arxiv_id": "2612.17963v1",
-      "abs_url": "http://arxiv.org/abs/2612.17963v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.17963v1",
+      "updated": "2026-12-17T14:42:46Z",
+      "arxiv_id": "2612.17963v2",
+      "abs_url": "http://arxiv.org/abs/2612.17963v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.17963v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO",
         "cs.CR"
       ],
-      "comment": "22 pages, 14 figures. Preprint; not peer-reviewed",
+      "comment": "24 pages, 14 figures, 19 tables. Submitted to the IEEE for possible publication. v2: corrected episode counts, paired horizon comparison, narrowed horizon claim",
       "code_url": "",
       "has_code": false,
       "labels": [
@@ -3988,12 +3989,12 @@
         "vla"
       ],
       "title_zh": "Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference",
-      "summary_zh": "Remote vision-language-action (VLA) inference transmits action chunks that robots execute before receiving further policy feedback, exposing control to interference between prediction and execution. Whereas prior VLA attacks target model inputs, weights or training data, we evaluate five action-in-transit attacks -- delay, selective holding, replay, bounded modification, and message dropping -- on SmolVLA and $π_0$ in LIBERO. The core evaluation comprises 1,210 retained closed-loop episodes, plus delay-budget and held-out detector experiments. We distinguish time-delay attacks available to an on-path adversary under transport layer security (TLS) from content attacks requiring an unprotected link or compromised server. A persistent bias constrained by per-coordinate training-action bounds reduced SmolVLA task success from 0.87 to 0.17. Under synchronous execution with a fixed 280-step budget and excluding server computation, a 500 ms per-chunk delay reduced $π_0$ success from 0.97 to 0.20; allowing 280 moving steps in addition to waiting increased success to 0.90. Within $π_0$, doubling the actions executed per chunk roughly doubled the tolerated delay. Robot-local checks detected replay and bounded bias in 29/30 and 24/30 held-out SmolVLA episodes but only 11/30 delayed episodes; early warning degraded, and calibration was sensitive to atypical clean runs. On $π_0$, the checks detected only 5/30 replay and 3/30 bias episodes, each after 5 cm of deviation. Rejecting flagged chunks and re-requesting over the same link did not improve task completion, suggesting recovery independent of the attacked link. These results distinguish deadline exhaustion from trajectory deviation and expose limitations in the timeliness, calibration robustness, and policy transferability of the evaluated robot-local checks.",
+      "summary_zh": "Remote vision-language-action (VLA) inference transmits action chunks that robots execute before receiving further policy feedback, exposing control to interference between prediction and execution. Whereas prior VLA attacks target model inputs, weights or training data, we evaluate five action-in-transit attacks -- delay, selective holding, replay, bounded modification, and message dropping -- on SmolVLA and $π_0$ in LIBERO across 1,740 retained closed-loop episodes. We distinguish time-delay attacks available to an on-path adversary under transport layer security (TLS) from content attacks requiring an unprotected link or compromised server. A persistent bias constrained by training-action bounds reduced SmolVLA task success from 0.87 to 0.17. Under a fixed 280-step budget, a 500 ms per-chunk delay reduced $π_0$ success from 0.97 to 0.20; allowing 280 moving steps in addition to waiting restored it to 0.90, and doubling the actions executed per chunk roughly doubled the tolerated delay. That same change made content attacks worse: holding attack onset and duration fixed, replay cost 0.10 of task success at five actions per chunk and 0.52 at ten, with the clean rate unchanged. The execution horizon thus trades delay tolerance against exposure to content attacks in the configurations we tested. Robot-local checks detected replay and bounded bias in 29/30 and 24/30 held-out SmolVLA episodes, but only 11/30 delayed episodes, and on $π_0$ only 5/30 and 3/30, each after 5 cm of deviation. Rejecting flagged chunks and re-requesting over the same attacked service did not restore completion, motivating a locally available fallback.",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-14T11:20:25.086773+00:00"
+        "generated_at": "2026-12-19T02:53:53.801489+00:00"
       }
     },
     {
