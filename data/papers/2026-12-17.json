@@ -1,13 +1,63 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-20T02:38:07.510291+00:00",
+  "generated_at": "2026-12-21T02:53:56.624419+00:00",
   "timezone": "Asia/Shanghai",
   "source": "arXiv",
   "source_url": "https://arxiv.org/",
   "query": "(cat:cs.RO OR cat:cs.AI OR cat:cs.CV OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.HC OR cat:stat.ML OR cat:eess.SY OR cat:eess.IV) AND submittedDate:[202612170000 TO 202612172359]",
-  "total_fetched": 646,
-  "total_matched": 98,
+  "total_fetched": 751,
+  "total_matched": 112,
   "papers": [
+    {
+      "title": "JEPath: a world model for first-person navigation",
+      "authors": [
+        "Lounes Meddahi",
+        "Elias Ramzi",
+        "Yuan Yin",
+        "Olivier Sigaud",
+        "Nicolas Thome"
+      ],
+      "summary": "JEPA world models combined with test-time trajectory optimization have recently achieved strong results on tasks conditioned on a single goal image. However, most of these results assume fully observable environments, and their adaptation to first-person navigation raises specific challenges. In this study, we introduce PADoom, a benchmark built on ViZDoom where the same environments and trajectories can be observed either from a fully observable top-down view or from a first-person view. We show that perceptual aliasing, where different locations produce nearly identical observations, requires combining visual and spatial information, and that the spatial signal must avoid absolute position encoding to generalize across maps. Based on these findings, we propose JEPath, a new JEPA world model that jointly predicts future visual features and ego-motion from observations and actions. Unlike models that predict absolute position, JEPath predicts motion and integrates it along candidate paths. The planner scores paths by distance to the goal rather than visual similarity, while still relying on vision to handle navigation-relevant scene structure such as obstacles. On PADoom, JEPath outperforms recent world models and goal-conditioned policies for first-person navigation. It also generalizes substantially better to unseen maps, where competing methods experience a pronounced performance drop. With the same recipe, JEPath also outperforms the world-model baselines in DMLab mazes and on long-horizon navigation in photorealistic ProcTHOR environments. Code, data, and checkpoints are available at https://github.com/LounesMD/JEPath",
+      "published": "2026-12-17T22:27:41Z",
+      "updated": "2026-12-17T22:27:41Z",
+      "arxiv_id": "2612.29746v1",
+      "abs_url": "http://arxiv.org/abs/2612.29746v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29746v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "comment": "",
+      "code_url": "https://github.com/LounesMD/JEPath",
+      "has_code": true,
+      "labels": [
+        "开源",
+        "导航与移动",
+        "世界模型与仿真",
+        "数据集/评测"
+      ],
+      "topic": "导航与移动",
+      "score": 5,
+      "anchor_terms": [
+        "navigation",
+        "world model"
+      ],
+      "matched_terms": [
+        "navigation",
+        "trajectory optimization",
+        "world model"
+      ],
+      "title_zh": "JEPath: a world model for first-person navigation",
+      "summary_zh": "JEPA world models combined with test-time trajectory optimization have recently achieved strong results on tasks conditioned on a single goal image. However, most of these results assume fully observable environments, and their adaptation to first-person navigation raises specific challenges. In this study, we introduce PADoom, a benchmark built on ViZDoom where the same environments and trajectories can be observed either from a fully observable top-down view or from a first-person view. We show that perceptual aliasing, where different locations produce nearly identical observations, requires combining visual and spatial information, and that the spatial signal must avoid absolute position encoding to generalize across maps. Based on these findings, we propose JEPath, a new JEPA world model that jointly predicts future visual features and ego-motion from observations and actions. Unlike models that predict absolute position, JEPath predicts motion and integrates it along candidate paths. The planner scores paths by distance to the goal rather than visual similarity, while still relying on vision to handle navigation-relevant scene structure such as obstacles. On PADoom, JEPath outperforms recent world models and goal-conditioned policies for first-person navigation. It also generalizes substantially better to unseen maps, where competing methods experience a pronounced performance drop. With the same recipe, JEPath also outperforms the world-model baselines in DMLab mazes and on long-horizon navigation in photorealistic ProcTHOR environments. Code, data, and checkpoints are available at https://github.com/LounesMD/JEPath",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-21T02:54:37.785579+00:00"
+      }
+    },
     {
       "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
       "authors": [
@@ -414,6 +464,691 @@
         "provider": "google",
         "model": "deep-translator/google",
         "generated_at": "2026-12-19T02:57:18.082357+00:00"
+      }
+    },
+    {
+      "title": "DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling",
+      "authors": [
+        "Imran Adham",
+        "Hang Wang",
+        "Boqi Zhao",
+        "Shatadal Mishra",
+        "Ahmadreza Moradipari",
+        "Nejib Ammar",
+        "Junshan Zhang"
+      ],
+      "summary": "World models enable sample-efficient policy learning by allowing agents to optimize action decisions through rollouts based on physical environment representation. In the offline-to-online reinforcement learning setting, the data distribution often shifts as the policy improves, requiring the world model to continuously adapt to on-policy data. In this work, we propose DiPA-WM (Diffusion Policy Adaptation with Continual World Modeling), which addresses this tension through a factorized two-stage design, outlined as follows. In Stage 1, the world model is pretrained on offline data and a 1-step Gaussian policy is learned over imagination; and the context encoder is frozen after Stage 1 training. In Stage 2, a diffusion policy is initialized via behavior cloning and then trained further over imagination while the adapter is updated on freshly collected on-policy data. The frozen context encoder provides stationary conditioning features, mitigating representation drift; the world model adapter enables continual adaptation of the world model dynamics to the evolving policy distribution. To address possible non-stationarity, we further develop a nested two-loop adaptation for the world model and diffusion policy, facilitated by periodic updates of context encoder on a larger timescale. DiPA-WM is modular and general: it consistently improves multiple diffusion policy optimization methods across continuous locomotion, robotic manipulation, and autonomous driving benchmarks, outperforming frozen-world-model and model-free baselines without modifying any core training objectives.",
+      "published": "2026-12-17T23:44:36Z",
+      "updated": "2026-12-17T23:44:36Z",
+      "arxiv_id": "2612.29789v1",
+      "abs_url": "http://arxiv.org/abs/2612.29789v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29789v1",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "11 pages, 6 figures, submitted to ICLR 2027",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "导航与移动",
+        "世界模型与仿真",
+        "强化/模仿学习",
+        "数据集/评测",
+        "其他机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 15,
+      "anchor_terms": [
+        "locomotion",
+        "manipulation",
+        "reinforcement learning",
+        "robot",
+        "robotic",
+        "world model"
+      ],
+      "matched_terms": [
+        "behavior cloning",
+        "diffusion policy",
+        "locomotion",
+        "manipulation",
+        "policy learning",
+        "reinforcement learning",
+        "robot",
+        "robotic",
+        "world model"
+      ],
+      "title_zh": "DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling",
+      "summary_zh": "World models enable sample-efficient policy learning by allowing agents to optimize action decisions through rollouts based on physical environment representation. In the offline-to-online reinforcement learning setting, the data distribution often shifts as the policy improves, requiring the world model to continuously adapt to on-policy data. In this work, we propose DiPA-WM (Diffusion Policy Adaptation with Continual World Modeling), which addresses this tension through a factorized two-stage design, outlined as follows. In Stage 1, the world model is pretrained on offline data and a 1-step Gaussian policy is learned over imagination; and the context encoder is frozen after Stage 1 training. In Stage 2, a diffusion policy is initialized via behavior cloning and then trained further over imagination while the adapter is updated on freshly collected on-policy data. The frozen context encoder provides stationary conditioning features, mitigating representation drift; the world model adapter enables continual adaptation of the world model dynamics to the evolving policy distribution. To address possible non-stationarity, we further develop a nested two-loop adaptation for the world model and diffusion policy, facilitated by periodic updates of context encoder on a larger timescale. DiPA-WM is modular and general: it consistently improves multiple diffusion policy optimization methods across continuous locomotion, robotic manipulation, and autonomous driving benchmarks, outperforming frozen-world-model and model-free baselines without modifying any core training objectives.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-21T02:54:37.785579+00:00"
+      }
+    },
+    {
+      "title": "Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation",
+      "authors": [
+        "Shri Harish Manoharan",
+        "Wei-Yu Chiu",
+        "Chao-Tsung Huang"
+      ],
+      "summary": "The objective of PointGoal navigation is to guide mobile robot to their destination in the shortest distance possible without a prioir map. However, due to the environment uncertainty, finding a solution is complicated. To address this issue, we propose a conscious frontier analysis model based on a partially observable Markov decision process. Our model uses synthetic maps for training and selects frontiers (points between known and unknown areas). By leveraging a reinforcement learning framework for path planning, the model efficiently navigates without prior mapping, enhancing exploration and pathfinding capabilities to reach the PointGoal in unknown environments. We utilize a modified belief-based version of the Bellman equation to assess the cost of failing to reach the goal, enabling the selection of frontiers with the least associated cost. Additionally, we train a modified ResNet18 model to identify the cost and valuable properties of each frontier. We evaluated our model's performance using the large-scale RGB-D indoor dataset Matterport3D on the Habitat simulator, achieving a 90.7% successful completion of the path in the environment, outperforming traditional frontier-based model by 27.9\\%, active neural SLAM by 14.3\\%, and learning augmented model by 2.8%. In certain paths, our model outperformed the Habitat simulator's state-of-the-art baseline normalized path length by 3.6\\%. Also, we reckon the efficacy of the model on the real robot, and it proved to be effective. This model supports 3D Lidar, 2D Lidar, and RGB-D perception, enabling exploration in complex environments before pinpointing the goal frontier, while synthetic maps reduce sampling biases in new environments.",
+      "published": "2026-12-17T23:35:27Z",
+      "updated": "2026-12-17T23:35:27Z",
+      "arxiv_id": "2612.29779v1",
+      "abs_url": "http://arxiv.org/abs/2612.29779v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29779v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "eess.SY"
+      ],
+      "comment": "13 pages, 10 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "导航与移动",
+        "世界模型与仿真",
+        "强化/模仿学习",
+        "数据集/评测",
+        "感知与3D理解",
+        "其他机器人"
+      ],
+      "topic": "导航与移动",
+      "score": 15,
+      "anchor_terms": [
+        "navigation",
+        "reinforcement learning",
+        "robot"
+      ],
+      "matched_terms": [
+        "habitat",
+        "mobile robot",
+        "navigation",
+        "path planning",
+        "reinforcement learning",
+        "robot",
+        "simulator",
+        "slam"
+      ],
+      "title_zh": "Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation",
+      "summary_zh": "The objective of PointGoal navigation is to guide mobile robot to their destination in the shortest distance possible without a prioir map. However, due to the environment uncertainty, finding a solution is complicated. To address this issue, we propose a conscious frontier analysis model based on a partially observable Markov decision process. Our model uses synthetic maps for training and selects frontiers (points between known and unknown areas). By leveraging a reinforcement learning framework for path planning, the model efficiently navigates without prior mapping, enhancing exploration and pathfinding capabilities to reach the PointGoal in unknown environments. We utilize a modified belief-based version of the Bellman equation to assess the cost of failing to reach the goal, enabling the selection of frontiers with the least associated cost. Additionally, we train a modified ResNet18 model to identify the cost and valuable properties of each frontier. We evaluated our model's performance using the large-scale RGB-D indoor dataset Matterport3D on the Habitat simulator, achieving a 90.7% successful completion of the path in the environment, outperforming traditional frontier-based model by 27.9\\%, active neural SLAM by 14.3\\%, and learning augmented model by 2.8%. In certain paths, our model outperformed the Habitat simulator's state-of-the-art baseline normalized path length by 3.6\\%. Also, we reckon the efficacy of the model on the real robot, and it proved to be effective. This model supports 3D Lidar, 2D Lidar, and RGB-D perception, enabling exploration in complex environments before pinpointing the goal frontier, while synthetic maps reduce sampling biases in new environments.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-21T02:54:37.785579+00:00"
+      }
+    },
+    {
+      "title": "BOP-Active: Where to look and what to trust in active 6D pose estimation",
+      "authors": [
+        "Davide Allegro",
+        "Stefano Ghidoni",
+        "Fabio Poiesi",
+        "Davide Boscaini"
+      ],
+      "summary": "Object occlusions are a major source of error in 6D pose estimation, yet pose estimators are typically evaluated on images acquired from predefined viewpoints. Active methods move the camera to more informative viewpoints, but each uses its own estimator, data, and robot, so it is unclear which selection strategy works best. We introduce BOP-Active, an interactive benchmark of 60 BOP-based scenes where methods can actively control the camera and are compared under the same initial occlusion and camera-travel budgets. Comparing five pose estimators and seven viewpoint selection strategies on BOP-Active, we find that additional views matter more than the choice of estimator, that simple geometric heuristics outperform re-implemented active methods, and that unreliable initial hypotheses mislead pose-guided selection. To address this, we propose PROVE, a training-free, estimator-agnostic method that verifies pose hypotheses against all acquired images and balances confirming well-supported poses with exploring unobserved regions. PROVE outperforms all competitors with every estimator, improving average recall by an average of 9.9 points. With the same verification for all, its viewpoints remain the best, and its verification slightly outperforms a trained pose scorer with no training. Benchmark and code are available at https://tev-fbk.github.io/BOP-Active/.",
+      "published": "2026-12-17T23:07:47Z",
+      "updated": "2026-12-17T23:07:47Z",
+      "arxiv_id": "2612.29769v1",
+      "abs_url": "http://arxiv.org/abs/2612.29769v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29769v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project page: https://tev-fbk.github.io/BOP-Active/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "数据集/评测",
+        "其他机器人"
+      ],
+      "topic": "数据集/评测",
+      "score": 2,
+      "anchor_terms": [
+        "robot"
+      ],
+      "matched_terms": [
+        "robot"
+      ],
+      "title_zh": "BOP-Active: Where to look and what to trust in active 6D pose estimation",
+      "summary_zh": "Object occlusions are a major source of error in 6D pose estimation, yet pose estimators are typically evaluated on images acquired from predefined viewpoints. Active methods move the camera to more informative viewpoints, but each uses its own estimator, data, and robot, so it is unclear which selection strategy works best. We introduce BOP-Active, an interactive benchmark of 60 BOP-based scenes where methods can actively control the camera and are compared under the same initial occlusion and camera-travel budgets. Comparing five pose estimators and seven viewpoint selection strategies on BOP-Active, we find that additional views matter more than the choice of estimator, that simple geometric heuristics outperform re-implemented active methods, and that unreliable initial hypotheses mislead pose-guided selection. To address this, we propose PROVE, a training-free, estimator-agnostic method that verifies pose hypotheses against all acquired images and balances confirming well-supported poses with exploring unobserved regions. PROVE outperforms all competitors with every estimator, improving average recall by an average of 9.9 points. With the same verification for all, its viewpoints remain the best, and its verification slightly outperforms a trained pose scorer with no training. Benchmark and code are available at https://tev-fbk.github.io/BOP-Active/.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-21T02:54:37.785579+00:00"
+      }
+    },
+    {
+      "title": "Robomorphic by Design: Measuring and Decomposing Robot-like Design from Rankings Across 201 Robots",
+      "authors": [
+        "Nathaniel Dennler",
+        "Andreea Bobu",
+        "Filipa Correia"
+      ],
+      "summary": "Robot morphology shapes how people perceive, relate to, and interact with robots, yet most systematic research on design-driven perception has focused on human-likeness. This paper presents the first systematic investigation of robot-likeness in robot design. We conducted an online user study (N=248) in which participants evaluated 201 robots along four perceptual axes (i.e., robot-likeness, human-likeness, animal-likeness, and machine-likeness), and computed rank-based scores for each robot on each axis to establish a measure of robot-likeness alongside the other three. We show that these rank-derived scores are valid and reliable, and that robot-likeness is a distinct construct from human-, animal-, and machine-likeness. It is the strongest predictor of perceived competence and is positively associated with likeability. We further link robot-likeness to concrete design features, such as hard or plastic exteriors and articulated bodies, and release these results as the RObot-like MOrphology (ROMO) dataset, a public resource to further study robot-likeness. This work aims to define and measure robot-likeness as a new dimension of robot morphology. The ROMO dataset, code, and an interactive data explorer are available at https://ndennler.github.io/ROMO-Dataset/",
+      "published": "2026-12-17T23:05:05Z",
+      "updated": "2026-12-17T23:05:05Z",
+      "arxiv_id": "2612.29766v1",
+      "abs_url": "http://arxiv.org/abs/2612.29766v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29766v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.HC"
+      ],
+      "comment": "Accepted to HRI '27; 14 pages, 8 figures, 3 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "数据集/评测",
+        "感知与3D理解",
+        "其他机器人"
+      ],
+      "topic": "数据集/评测",
+      "score": 5,
+      "anchor_terms": [
+        "robot"
+      ],
+      "matched_terms": [
+        "robot"
+      ],
+      "title_zh": "Robomorphic by Design: Measuring and Decomposing Robot-like Design from Rankings Across 201 Robots",
+      "summary_zh": "Robot morphology shapes how people perceive, relate to, and interact with robots, yet most systematic research on design-driven perception has focused on human-likeness. This paper presents the first systematic investigation of robot-likeness in robot design. We conducted an online user study (N=248) in which participants evaluated 201 robots along four perceptual axes (i.e., robot-likeness, human-likeness, animal-likeness, and machine-likeness), and computed rank-based scores for each robot on each axis to establish a measure of robot-likeness alongside the other three. We show that these rank-derived scores are valid and reliable, and that robot-likeness is a distinct construct from human-, animal-, and machine-likeness. It is the strongest predictor of perceived competence and is positively associated with likeability. We further link robot-likeness to concrete design features, such as hard or plastic exteriors and articulated bodies, and release these results as the RObot-like MOrphology (ROMO) dataset, a public resource to further study robot-likeness. This work aims to define and measure robot-likeness as a new dimension of robot morphology. The ROMO dataset, code, and an interactive data explorer are available at https://ndennler.github.io/ROMO-Dataset/",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-21T02:54:37.785579+00:00"
+      }
+    },
+    {
+      "title": "SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving",
+      "authors": [
+        "Edoardo Palladin",
+        "Parker Ewen",
+        "Dmitriy Rivkin",
+        "Behdad Chalaki",
+        "Mario Bijelic",
+        "Felix Heide"
+      ],
+      "summary": "End-to-end (E2E) autonomous driving models map raw sensor observations directly to actions, reducing reliance on hand-designed interfaces between perception, prediction, and planning. Scaling their training in closed-loop (CL) simulation requires synthesizing these observations through video world models or neural rendering and re-encoding sensor information at every step, incurring in substantial computational costs, limiting training scale. We introduce SkipDreaming, a renderless CL simulation approach that skips pixel-level rendering with direct synthesis of the driving model's perceptual latents. We first train a perceptual encoder on open-loop data, then learn a state-conditioned feature model that predicts its latent representations from simulator states $s$. In a high-throughput vectorized physics simulator, we train a privileged state-based teacher policy $π_{\\mathrm{exp}}$ with reinforcement learning (RL) for over 15 billion agent steps. We then distill this teacher into the E2E model's trajectory head $f_T$ with closed-loop DAgger: the student drives in the simulator, the feature model supplies its perceptual features $φ'$, and the teacher provides target trajectories at the states the student visits. No image is rendered or encoded during training. On the NAVSIM v2 benchmark, SkipDreaming improves EPDMS from 48.3 to 52.3 for DrivoR and from 47.4 to 50.8 for DrivoR-BEV. On HUGSIM, it achieves a planned HD-Score of 0.395 and the highest realized HD-Score (0.426).",
+      "published": "2026-12-17T21:42:44Z",
+      "updated": "2026-12-17T21:42:44Z",
+      "arxiv_id": "2612.29704v1",
+      "abs_url": "http://arxiv.org/abs/2612.29704v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29704v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "世界模型与仿真",
+        "强化/模仿学习",
+        "数据集/评测",
+        "感知与3D理解"
+      ],
+      "topic": "世界模型与仿真",
+      "score": 5,
+      "anchor_terms": [
+        "world model"
+      ],
+      "matched_terms": [
+        "reinforcement learning",
+        "simulator",
+        "world model"
+      ],
+      "title_zh": "SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving",
+      "summary_zh": "End-to-end (E2E) autonomous driving models map raw sensor observations directly to actions, reducing reliance on hand-designed interfaces between perception, prediction, and planning. Scaling their training in closed-loop (CL) simulation requires synthesizing these observations through video world models or neural rendering and re-encoding sensor information at every step, incurring in substantial computational costs, limiting training scale. We introduce SkipDreaming, a renderless CL simulation approach that skips pixel-level rendering with direct synthesis of the driving model's perceptual latents. We first train a perceptual encoder on open-loop data, then learn a state-conditioned feature model that predicts its latent representations from simulator states $s$. In a high-throughput vectorized physics simulator, we train a privileged state-based teacher policy $π_{\\mathrm{exp}}$ with reinforcement learning (RL) for over 15 billion agent steps. We then distill this teacher into the E2E model's trajectory head $f_T$ with closed-loop DAgger: the student drives in the simulator, the feature model supplies its perceptual features $φ'$, and the teacher provides target trajectories at the states the student visits. No image is rendered or encoded during training. On the NAVSIM v2 benchmark, SkipDreaming improves EPDMS from 48.3 to 52.3 for DrivoR and from 47.4 to 50.8 for DrivoR-BEV. On HUGSIM, it achieves a planned HD-Score of 0.395 and the highest realized HD-Score (0.426).",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-21T02:54:37.785579+00:00"
+      }
+    },
+    {
+      "title": "Admissible Over Winning: Rational Reactive Synthesis in Robotics",
+      "authors": [
+        "Karan Muvvala",
+        "Morteza Lahijanian"
+      ],
+      "summary": "Reactive synthesis is a framework for synthesizing strategies for robots from high-level (task) requirements to interact with dynamic environments. This is typically achieved through modeling the interaction as a 2-player reachability game and computing a winning strategy. However, winning strategies may not exist, even in simple scenarios. In such cases, it is still desirable for the robot to attempt the task rather than \"give up.\" In this work, we explore the notion of admissibility to define strategies beyond winning, tailored for robotic systems. We introduce an ordering of admissible strategies and define admissibly-rational strategies, which aim to be winning and cooperative when possible, and task-feasibility preserving and hopeful when necessary. We provide a theoretical analysis of these strategies, showing that they always exist whenever the task can be achieved and can be implemented using memoryless strategies. We then present an efficient fixed-point-based algorithm for their synthesis. Finally, through benchmarks and case studies in mobile robotics and robotic manipulation, we demonstrate that admissibly-rational strategies yield desirable behaviors both quantitatively and qualitatively.",
+      "published": "2026-12-17T20:32:58Z",
+      "updated": "2026-12-17T20:32:58Z",
+      "arxiv_id": "2612.29641v1",
+      "abs_url": "http://arxiv.org/abs/2612.29641v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29641v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.GT"
+      ],
+      "comment": "Preprint. Under Review",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "导航与移动",
+        "数据集/评测",
+        "其他机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 11,
+      "anchor_terms": [
+        "manipulation",
+        "robot",
+        "robotic",
+        "robotics"
+      ],
+      "matched_terms": [
+        "manipulation",
+        "mobile robot",
+        "robot",
+        "robotic",
+        "robotics"
+      ],
+      "title_zh": "Admissible Over Winning: Rational Reactive Synthesis in Robotics",
+      "summary_zh": "Reactive synthesis is a framework for synthesizing strategies for robots from high-level (task) requirements to interact with dynamic environments. This is typically achieved through modeling the interaction as a 2-player reachability game and computing a winning strategy. However, winning strategies may not exist, even in simple scenarios. In such cases, it is still desirable for the robot to attempt the task rather than \"give up.\" In this work, we explore the notion of admissibility to define strategies beyond winning, tailored for robotic systems. We introduce an ordering of admissible strategies and define admissibly-rational strategies, which aim to be winning and cooperative when possible, and task-feasibility preserving and hopeful when necessary. We provide a theoretical analysis of these strategies, showing that they always exist whenever the task can be achieved and can be implemented using memoryless strategies. We then present an efficient fixed-point-based algorithm for their synthesis. Finally, through benchmarks and case studies in mobile robotics and robotic manipulation, we demonstrate that admissibly-rational strategies yield desirable behaviors both quantitatively and qualitatively.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-21T02:54:37.785579+00:00"
+      }
+    },
+    {
+      "title": "SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation",
+      "authors": [
+        "Zheng Wang",
+        "Yizhou Zhao",
+        "Bowen Wen",
+        "Wind Yuan",
+        "Nishant Sharma",
+        "Louise Huang",
+        "Gabriel James Goenawan",
+        "Zi Jian Yew",
+        "Felix Neumann",
+        "Anton Boykov"
+      ],
+      "summary": "Robotic manipulation requires accurate object localization in workcells whose part catalogues, camera configurations, and visual conditions can change. We present SAM-FoundationX, an open-source perception pipeline for CAD-based 6-DoF object pose estimation that combines pretrained segmentation, stereo, and pose models without target-object neural-network fine-tuning. SAM 3 generates text-prompted instance proposals, and FoundationPose registers each candidate against its object model. For calibrated multi-view RGB input, FoundationStereo provides metric depth through feasibility-aware stereo-pair selection; measured depth can be used when available. Geometric feedback connects these stages through optional CAD-guided re-segmentation, render-based candidate ranking, and cross-view pose consolidation. Dataset-specific configurations expose the sensing and selection choices needed for deployment while keeping the pretrained networks fixed. We evaluate the pipeline on selected BOP datasets, covering household-object manipulation and industrial part localization. We then demonstrate the pipeline on a real AgileX Piper arm in a camera-calibration and pick-and-place workflow. The study examines how component integration, calibration, and proposal selection influence application-relevant perception, and discusses the requirements for connecting the resulting poses to a robotic manipulation system.",
+      "published": "2026-12-17T20:19:56Z",
+      "updated": "2026-12-17T20:19:56Z",
+      "arxiv_id": "2612.29622v1",
+      "abs_url": "http://arxiv.org/abs/2612.29622v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29622v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "数据集/评测",
+        "感知与3D理解",
+        "机械臂"
+      ],
+      "topic": "机器人操作",
+      "score": 9,
+      "anchor_terms": [
+        "manipulation",
+        "robot",
+        "robotic"
+      ],
+      "matched_terms": [
+        "manipulation",
+        "open-source",
+        "pick-and-place",
+        "robot",
+        "robotic"
+      ],
+      "title_zh": "SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation",
+      "summary_zh": "Robotic manipulation requires accurate object localization in workcells whose part catalogues, camera configurations, and visual conditions can change. We present SAM-FoundationX, an open-source perception pipeline for CAD-based 6-DoF object pose estimation that combines pretrained segmentation, stereo, and pose models without target-object neural-network fine-tuning. SAM 3 generates text-prompted instance proposals, and FoundationPose registers each candidate against its object model. For calibrated multi-view RGB input, FoundationStereo provides metric depth through feasibility-aware stereo-pair selection; measured depth can be used when available. Geometric feedback connects these stages through optional CAD-guided re-segmentation, render-based candidate ranking, and cross-view pose consolidation. Dataset-specific configurations expose the sensing and selection choices needed for deployment while keeping the pretrained networks fixed. We evaluate the pipeline on selected BOP datasets, covering household-object manipulation and industrial part localization. We then demonstrate the pipeline on a real AgileX Piper arm in a camera-calibration and pick-and-place workflow. The study examines how component integration, calibration, and proposal selection influence application-relevant perception, and discusses the requirements for connecting the resulting poses to a robotic manipulation system.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-21T02:54:37.785579+00:00"
+      }
+    },
+    {
+      "title": "ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation",
+      "authors": [
+        "Fangcheng Jin",
+        "Yuqi Wang",
+        "Xiaoze Yuan",
+        "Guodong Yang",
+        "Zhengtao Zhang",
+        "En Li",
+        "Xinran Yu",
+        "Hongzheng Sun",
+        "Xiaolong Hui",
+        "Tianbo Yang",
+        "Boqian Liu"
+      ],
+      "summary": "World-model humanoid trackers can now train on a single GPU, yet their dynamics models rely on privileged simulator states and cannot be used onboard to diagnose latency, hardware wear, or unmodeled payloads. We present ShadowMimic, which pairs a proprioceptive whole-body motion tracker with a single frozen proprioceptive dynamics predictor reused across two timescales: online delay compensation and blind actuator identification from short onboard logs without motion capture, torque sensors, or simulator rollouts. Using the identified actuator profile for offline policy adaptation, we study which dynamics errors matter for closed-loop control. On two contrasting simulated plants, structured physical surrogates yield higher closed-loop completion than learned residual MLPs despite higher one-step prediction error. Across six out-of-family plants, adaptation recovers most of the oracle completion gap under actuator and inertial mismatch (with limited stance-slip recovery), but shows no detectable recovery under low ground friction. Conditioning the training-time world model alone on one cohort bit recovers most of the benefit of joint world-model and critic conditioning without adding actor inputs. On a physical Unitree G1 carrying an unmodeled chest payload, blind identification from unrelated dance logs enables one adapted policy to complete loaded kicks without safety stops while retaining unloaded execution, and lowers joint tracking error across alternating paired trials under severe leg-gain degradation.",
+      "published": "2026-12-17T19:46:10Z",
+      "updated": "2026-12-17T19:46:10Z",
+      "arxiv_id": "2612.29589v1",
+      "abs_url": "http://arxiv.org/abs/2612.29589v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29589v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "世界模型与仿真",
+        "人形与灵巧",
+        "双足机器人"
+      ],
+      "topic": "世界模型与仿真",
+      "score": 6,
+      "anchor_terms": [
+        "humanoid",
+        "world model"
+      ],
+      "matched_terms": [
+        "humanoid",
+        "simulator",
+        "world model"
+      ],
+      "title_zh": "ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation",
+      "summary_zh": "World-model humanoid trackers can now train on a single GPU, yet their dynamics models rely on privileged simulator states and cannot be used onboard to diagnose latency, hardware wear, or unmodeled payloads. We present ShadowMimic, which pairs a proprioceptive whole-body motion tracker with a single frozen proprioceptive dynamics predictor reused across two timescales: online delay compensation and blind actuator identification from short onboard logs without motion capture, torque sensors, or simulator rollouts. Using the identified actuator profile for offline policy adaptation, we study which dynamics errors matter for closed-loop control. On two contrasting simulated plants, structured physical surrogates yield higher closed-loop completion than learned residual MLPs despite higher one-step prediction error. Across six out-of-family plants, adaptation recovers most of the oracle completion gap under actuator and inertial mismatch (with limited stance-slip recovery), but shows no detectable recovery under low ground friction. Conditioning the training-time world model alone on one cohort bit recovers most of the benefit of joint world-model and critic conditioning without adding actor inputs. On a physical Unitree G1 carrying an unmodeled chest payload, blind identification from unrelated dance logs enables one adapted policy to complete loaded kicks without safety stops while retaining unloaded execution, and lowers joint tracking error across alternating paired trials under severe leg-gain degradation.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-21T02:54:37.785579+00:00"
+      }
+    },
+    {
+      "title": "Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations?",
+      "authors": [
+        "Shayok Bagchi",
+        "Abrar Majeedi",
+        "Yin Li"
+      ],
+      "summary": "Robustness of driving policies to camera corruption is usually reported open loop: corrupt a frame and measure how far the prediction moves. Closed-loop evaluation is mature but expensive, and to our knowledge the two have not been compared for the same policy under the same corruptions. We make that comparison for DriveMoE, a mixture-of-experts vision-language-action (VLA) model. We execute 130 closed-loop Bench2Drive runs in CARLA, covering ten routes under a clean condition and four camera corruptions at three severities, and replay the frames captured on the clean runs through the same model open loop with identical per-frame corruption seeds (6,298 frame evaluations). The open-loop quantity, the displacement of the predicted waypoints from the model's own clean prediction, measures sensitivity and not task error. It increases with severity in every corruption family, but it is small in physical terms: 0.7 to 5.2 cm on average and up to 15.2 cm at the 95th percentile. Closed loop, the paired change in Driving Score against each route's clean run lies between -3.85 and +10.73 points across the twelve corrupted conditions, and every 95% confidence interval contains zero. With one run per cell the design resolves only mean changes of about 23 points, and the clean runs of one route span 64 points, so the result bounds the effect of corruption and does not establish that the policy is robust. TCP, whose predictions move by 0.47 to 1.22 m under the same corruptions, scores below DriveMoE on matched cells and loses Driving Score at the highest severity. An open-loop corruption score should therefore be reported in physical units and read as a measure of the model. A claim about closed-loop driving requires closed-loop runs with repeated seeds.",
+      "published": "2026-12-17T19:42:08Z",
+      "updated": "2026-12-17T19:42:08Z",
+      "arxiv_id": "2612.29585v1",
+      "abs_url": "http://arxiv.org/abs/2612.29585v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29585v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "comment": "16 pages, 6 figures, 12 tables (includes supplementary material)",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "VLA/多模态策略",
+        "数据集/评测"
+      ],
+      "topic": "VLA/多模态策略",
+      "score": 5,
+      "anchor_terms": [
+        "vision-language-action",
+        "vla"
+      ],
+      "matched_terms": [
+        "vision-language-action",
+        "vla"
+      ],
+      "title_zh": "Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations?",
+      "summary_zh": "Robustness of driving policies to camera corruption is usually reported open loop: corrupt a frame and measure how far the prediction moves. Closed-loop evaluation is mature but expensive, and to our knowledge the two have not been compared for the same policy under the same corruptions. We make that comparison for DriveMoE, a mixture-of-experts vision-language-action (VLA) model. We execute 130 closed-loop Bench2Drive runs in CARLA, covering ten routes under a clean condition and four camera corruptions at three severities, and replay the frames captured on the clean runs through the same model open loop with identical per-frame corruption seeds (6,298 frame evaluations). The open-loop quantity, the displacement of the predicted waypoints from the model's own clean prediction, measures sensitivity and not task error. It increases with severity in every corruption family, but it is small in physical terms: 0.7 to 5.2 cm on average and up to 15.2 cm at the 95th percentile. Closed loop, the paired change in Driving Score against each route's clean run lies between -3.85 and +10.73 points across the twelve corrupted conditions, and every 95% confidence interval contains zero. With one run per cell the design resolves only mean changes of about 23 points, and the clean runs of one route span 64 points, so the result bounds the effect of corruption and does not establish that the policy is robust. TCP, whose predictions move by 0.47 to 1.22 m under the same corruptions, scores below DriveMoE on matched cells and loses Driving Score at the highest severity. An open-loop corruption score should therefore be reported in physical units and read as a measure of the model. A claim about closed-loop driving requires closed-loop runs with repeated seeds.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-21T02:54:37.785579+00:00"
+      }
+    },
+    {
+      "title": "Phase-Frame-Object: Pre-Execution Screening for One-Shot Imitation Learning in Robotic Manipulation",
+      "authors": [
+        "Xiaoshuai Chen",
+        "Wei Chen",
+        "Dongmyoung Lee",
+        "Rui Zong",
+        "Jingqi Jiang",
+        "Nicolas Rojas",
+        "Petar Kormushev"
+      ],
+      "summary": "One-shot imitation transfers a skill from a single demonstration to a new scene with different object poses. In object-centric transfer, the system estimates the boundaries of the demonstrated contact phases, the scene-to-robot frame transform, and the object and its pose for each phase. These estimates determine the trajectory. After contact, their errors are coupled with disturbances such as slip, so deviations do not reliably indicate which estimate was wrong. We therefore present Phase-Frame-Object (PFO), which checks temporal phase segmentation, frame alignment, and object binding before execution. The checks return dimensionless slacks, each zero at its acceptance boundary. PFO executes when their soft minimum is nonnegative, without per-deployment calibration. After a rejection, the slacks select the module to retry and the soft minimum ranks candidate object poses. On 451 real-world rollouts from seven multi-phase tasks, PFO predicted failure before motion with a mean AUROC of 0.969 and accepted 72.2% of rollouts on average, reducing the failure rate from 29.2% to 4.5%. With slack-directed re-binding, PFO accepted 82.3% on average at a 4.0% failure rate. Using one tenth of the time budget, PFO found acceptable bindings for nearly as many rejected rollouts as random restarts across all roles.",
+      "published": "2026-12-17T19:02:13Z",
+      "updated": "2026-12-17T19:02:13Z",
+      "arxiv_id": "2612.29549v1",
+      "abs_url": "http://arxiv.org/abs/2612.29549v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29549v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comment": "17 pages, 8 figures, 9 tables",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "强化/模仿学习",
+        "感知与3D理解",
+        "其他机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 12,
+      "anchor_terms": [
+        "imitation learning",
+        "manipulation",
+        "robot",
+        "robotic"
+      ],
+      "matched_terms": [
+        "imitation learning",
+        "manipulation",
+        "object-centric",
+        "robot",
+        "robotic"
+      ],
+      "title_zh": "Phase-Frame-Object: Pre-Execution Screening for One-Shot Imitation Learning in Robotic Manipulation",
+      "summary_zh": "One-shot imitation transfers a skill from a single demonstration to a new scene with different object poses. In object-centric transfer, the system estimates the boundaries of the demonstrated contact phases, the scene-to-robot frame transform, and the object and its pose for each phase. These estimates determine the trajectory. After contact, their errors are coupled with disturbances such as slip, so deviations do not reliably indicate which estimate was wrong. We therefore present Phase-Frame-Object (PFO), which checks temporal phase segmentation, frame alignment, and object binding before execution. The checks return dimensionless slacks, each zero at its acceptance boundary. PFO executes when their soft minimum is nonnegative, without per-deployment calibration. After a rejection, the slacks select the module to retry and the soft minimum ranks candidate object poses. On 451 real-world rollouts from seven multi-phase tasks, PFO predicted failure before motion with a mean AUROC of 0.969 and accepted 72.2% of rollouts on average, reducing the failure rate from 29.2% to 4.5%. With slack-directed re-binding, PFO accepted 82.3% on average at a 4.0% failure rate. Using one tenth of the time budget, PFO found acceptable bindings for nearly as many rejected rollouts as random restarts across all roles.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-21T02:54:37.785579+00:00"
+      }
+    },
+    {
+      "title": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+      "authors": [
+        "Youssef Ghallab",
+        "Asif Hanif",
+        "Shreya Shukla",
+        "Liang Ma",
+        "Xiaodan Liang",
+        "Fakhri Karray",
+        "Ivan Laptev"
+      ],
+      "summary": "Vision-language-action models can perform diverse manipulation tasks but tend to forget previously learned skills when learning new behaviors. World-action models can rehearse these skills by generating observations and actions, but prediction errors accumulate over full-episode rollouts, degrading replay and introducing errors in task learning. We introduce STAGE-WAM, a hierarchical generative replay method that exploits the local structure of policy and world-model training. Given a task instruction and a stage description, the model synthesizes an anchor comprising multi-view images and the robot's proprioceptive state. A frozen copy of the model generates short rollouts from these anchors, allowing replay to start at any task stage without first generating the preceding trajectory. Only task instructions and stage descriptions are retained from earlier tasks. The updated model trains on these rollouts alongside new demonstrations, prioritizing stages where its action predictions diverge most from those of the frozen model. Across all four LIBERO suites, STAGE-WAM reduces forgetting relative to full-episode replay under the same training budget while achieving comparable success on new tasks. Our experiments demonstrate a significant increase in success rates for previously learned tasks, from 8.9% to 70.4% on LIBERO-Long and from 71.8% to 93.6% on LIBERO-Object. Experiments with a Franka robot arm confirm the transfer of these results to real-world tasks. Code and models are available at https://youssef-ghallab.github.io/STAGE-WAM.",
+      "published": "2026-12-17T19:00:53Z",
+      "updated": "2026-12-17T19:00:53Z",
+      "arxiv_id": "2612.29539v1",
+      "abs_url": "http://arxiv.org/abs/2612.29539v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29539v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "VLA/多模态策略",
+        "数据集/评测",
+        "机械臂"
+      ],
+      "topic": "机器人操作",
+      "score": 18,
+      "anchor_terms": [
+        "manipulation",
+        "robot",
+        "robot learning",
+        "vision-language-action"
+      ],
+      "matched_terms": [
+        "libero",
+        "manipulation",
+        "robot",
+        "robot arm",
+        "robot learning",
+        "vision-language-action"
+      ],
+      "title_zh": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+      "summary_zh": "Vision-language-action models can perform diverse manipulation tasks but tend to forget previously learned skills when learning new behaviors. World-action models can rehearse these skills by generating observations and actions, but prediction errors accumulate over full-episode rollouts, degrading replay and introducing errors in task learning. We introduce STAGE-WAM, a hierarchical generative replay method that exploits the local structure of policy and world-model training. Given a task instruction and a stage description, the model synthesizes an anchor comprising multi-view images and the robot's proprioceptive state. A frozen copy of the model generates short rollouts from these anchors, allowing replay to start at any task stage without first generating the preceding trajectory. Only task instructions and stage descriptions are retained from earlier tasks. The updated model trains on these rollouts alongside new demonstrations, prioritizing stages where its action predictions diverge most from those of the frozen model. Across all four LIBERO suites, STAGE-WAM reduces forgetting relative to full-episode replay under the same training budget while achieving comparable success on new tasks. Our experiments demonstrate a significant increase in success rates for previously learned tasks, from 8.9% to 70.4% on LIBERO-Long and from 71.8% to 93.6% on LIBERO-Object. Experiments with a Franka robot arm confirm the transfer of these results to real-world tasks. Code and models are available at https://youssef-ghallab.github.io/STAGE-WAM.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-21T02:54:37.785579+00:00"
+      }
+    },
+    {
+      "title": "Hyper-Dynamic Robot Manipulation",
+      "authors": [
+        "Zhenyang Feng",
+        "Jimin Heo",
+        "Erik Sudderth",
+        "Unnat Jain"
+      ],
+      "summary": "Humans learn reactive skills like catching a ball in two parts: they first learn how a thrown ball flies, then practice moving their own hands to meet it. Getting robots to succeed at these tasks requires a similar process. However, manipulation is usually trained as one visuo-motor skill, by imitating demonstrations teleoperated by human experts. In hyper-dynamic tasks, the object moves at several meters per second, and the robot has a fraction of a second to react. A human expert teleoperating the robot cannot keep up, and the demonstrations miss much of the skill. We instead decouple visuo-motor learning, as people do. Until contact, the object's motion does not depend on the robot, so the robot learns these scene dynamics by watching. The robot then learns its actor dynamics by practice, with reinforcement learning in a physics simulator. Without demonstrations teleoperated by a human expert, our ExoDyn policy catches 65% of balls thrown from 6 meters away, blocks 80% of lightsaber swings, and completes 94% of handovers from a walking person, achieving better-than-teleoperation quality success. Vision-language-action models fall far behind on all three skills, and baseline RL policies trained on hand-designed physical parameters catch less than half as many balls. Project webpage: https://exodyn-robot.github.io/",
+      "published": "2026-12-17T19:00:29Z",
+      "updated": "2026-12-17T19:00:29Z",
+      "arxiv_id": "2612.29536v1",
+      "abs_url": "http://arxiv.org/abs/2612.29536v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29536v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comment": "Project webpage: https://exodyn-robot.github.io/",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "VLA/多模态策略",
+        "世界模型与仿真",
+        "强化/模仿学习",
+        "其他机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 18,
+      "anchor_terms": [
+        "manipulation",
+        "reinforcement learning",
+        "robot",
+        "robot manipulation",
+        "teleoperation",
+        "vision-language-action"
+      ],
+      "matched_terms": [
+        "manipulation",
+        "reinforcement learning",
+        "robot",
+        "robot manipulation",
+        "simulator",
+        "teleoperation",
+        "vision-language-action"
+      ],
+      "title_zh": "Hyper-Dynamic Robot Manipulation",
+      "summary_zh": "Humans learn reactive skills like catching a ball in two parts: they first learn how a thrown ball flies, then practice moving their own hands to meet it. Getting robots to succeed at these tasks requires a similar process. However, manipulation is usually trained as one visuo-motor skill, by imitating demonstrations teleoperated by human experts. In hyper-dynamic tasks, the object moves at several meters per second, and the robot has a fraction of a second to react. A human expert teleoperating the robot cannot keep up, and the demonstrations miss much of the skill. We instead decouple visuo-motor learning, as people do. Until contact, the object's motion does not depend on the robot, so the robot learns these scene dynamics by watching. The robot then learns its actor dynamics by practice, with reinforcement learning in a physics simulator. Without demonstrations teleoperated by a human expert, our ExoDyn policy catches 65% of balls thrown from 6 meters away, blocks 80% of lightsaber swings, and completes 94% of handovers from a walking person, achieving better-than-teleoperation quality success. Vision-language-action models fall far behind on all three skills, and baseline RL policies trained on hand-designed physical parameters catch less than half as many balls. Project webpage: https://exodyn-robot.github.io/",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-21T02:54:37.785579+00:00"
+      }
+    },
+    {
+      "title": "Targeted Reinforcement Learning via Agentic Programmatic Exploration",
+      "authors": [
+        "Bowen Li",
+        "Ziyong Ma",
+        "Matteo Merler",
+        "Yichao Liang",
+        "Yifan Lin",
+        "Qianwei Wang",
+        "Sebastian Scherer",
+        "Ruwan Wickramarachchi",
+        "Jonathan Francis",
+        "Tom Silver"
+      ],
+      "summary": "Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agents with deep reinforcement learning (RL) could enable hybrid skill libraries that combine modular programs with end-to-end learned policies. However, we observe that agents can overestimate the effectiveness and necessity of RL, invoking it prematurely for overly difficult or trivial tasks, resulting in prolonged training. We present EdgeRunner, an agentic system that uses programmatic exploration to inform task decomposition and RL allocation. Our key insight is that synthesizing and testing programmatic skills reveals task structure that helps agents revise their initial judgments before committing to RL. EdgeRunner first constructs a graph of candidate sub-MDPs through programmatic exploration. If no complete solution emerges within budget, the agent ranks unresolved gaps and generates RL training environments to learn end-to-end bridge policies. The resulting skills are composed to execute the full task. We evaluate EdgeRunner on two simulated tasks across a tabletop arm and a Unitree G1 humanoid, where it achieves performance comparable to or better than that achieved by a human expert. Our experiments show that programmatic exploration guides agents toward targeted RL subproblems. We further demonstrate sim-to-real transfer of the learned skills in a long-horizon whole-body loco-manipulation task.",
+      "published": "2026-12-17T19:00:00Z",
+      "updated": "2026-12-17T19:00:00Z",
+      "arxiv_id": "2612.29497v1",
+      "abs_url": "http://arxiv.org/abs/2612.29497v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29497v1",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "6 pages, 2 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "机器人操作",
+        "世界模型与仿真",
+        "强化/模仿学习",
+        "人形与灵巧",
+        "双足机器人"
+      ],
+      "topic": "机器人操作",
+      "score": 11,
+      "anchor_terms": [
+        "humanoid",
+        "manipulation",
+        "reinforcement learning",
+        "robot",
+        "sim-to-real"
+      ],
+      "matched_terms": [
+        "humanoid",
+        "manipulation",
+        "reinforcement learning",
+        "robot",
+        "sim-to-real"
+      ],
+      "title_zh": "Targeted Reinforcement Learning via Agentic Programmatic Exploration",
+      "summary_zh": "Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agents with deep reinforcement learning (RL) could enable hybrid skill libraries that combine modular programs with end-to-end learned policies. However, we observe that agents can overestimate the effectiveness and necessity of RL, invoking it prematurely for overly difficult or trivial tasks, resulting in prolonged training. We present EdgeRunner, an agentic system that uses programmatic exploration to inform task decomposition and RL allocation. Our key insight is that synthesizing and testing programmatic skills reveals task structure that helps agents revise their initial judgments before committing to RL. EdgeRunner first constructs a graph of candidate sub-MDPs through programmatic exploration. If no complete solution emerges within budget, the agent ranks unresolved gaps and generates RL training environments to learn end-to-end bridge policies. The resulting skills are composed to execute the full task. We evaluate EdgeRunner on two simulated tasks across a tabletop arm and a Unitree G1 humanoid, where it achieves performance comparable to or better than that achieved by a human expert. Our experiments show that programmatic exploration guides agents toward targeted RL subproblems. We further demonstrate sim-to-real transfer of the learned skills in a long-horizon whole-body loco-manipulation task.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-21T02:54:37.785579+00:00"
       }
     },
     {
