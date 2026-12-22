@@ -1,12 +1,12 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-21T02:53:42.202804+00:00",
+  "generated_at": "2026-12-22T04:38:05.003439+00:00",
   "timezone": "Asia/Shanghai",
   "source": "arXiv",
   "source_url": "https://arxiv.org/",
   "query": "(cat:cs.RO OR cat:cs.AI OR cat:cs.CV OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.HC OR cat:stat.ML OR cat:eess.SY OR cat:eess.IV) AND submittedDate:[202612140000 TO 202612142359]",
-  "total_fetched": 726,
-  "total_matched": 109,
+  "total_fetched": 735,
+  "total_matched": 110,
   "papers": [
     {
       "title": "SlicerCR: Open-Source Continuum Robot Visualization and Control Architecture in 3D Slicer",
@@ -119,7 +119,7 @@
       }
     },
     {
-      "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+      "title": "Scaling Native Robot Use in Foundation Models from Pre-Training to Real-Time Deployment",
       "authors": [
         "Manyuan Zhang",
         "Pingrui Zhang",
@@ -127,30 +127,32 @@
         "Guanglu Wan",
         "Jie Hu"
       ],
-      "summary": "Frontier models such as GPT-6 Astra show that vision-language models (VLMs) can control robots natively as robot-use agents (RUAs), directly outputting end-effector pose targets in native token space without external harnesses or continuous action heads. Yet existing open-weight RUAs apply RL directly to base VLMs without embodied pre-training or multi-task SFT, limiting generalization while requiring slow, multi-second chain-of-thought (CoT) reasoning at every step. We present SPAR (Scaling Pre-training for native Agentic Robot-use), a full-pipeline training paradigm and real-time inference system spanning Continual Pre-Training (CPT), Multi-Task Multimodal Co-SFT, Multi-Turn Agentic RL, and Sub-100 ms Edge Deployment. Our closed-loop physical data engine converts ~500K real-robot trajectories across 7 hardware platforms (~16B unique robot tokens) and 7 simulation suites into replay-verified multi-turn action dialogues. Starting from Qwen3.5-9B, we train SPAR via two-stage embodied CPT (~45B joint tokens), 278K-context Co-SFT, and KL-regularized multi-turn RL with Frontier-Discounted Policy Optimization (FDPO). Despite 3x fewer parameters than PEAR-27B, SPAR-9B reaches 99.55% (zero-CoT Fast) and 99.15% (Think) on LIBERO, 89.71% on LIBERO-Plus, 80.25% on OOD LIBERO-Pro (+27.0 pp over pi_0.5), and 12.27% overall on full dual-arm RoboDojo with non-zero success on 24/54 tasks (2.95x PEAR-27B), while improving 16-benchmark VLM accuracy by +5.09 pp over Base. Scaling to Qwen3.8-27B lifts full RoboDojo to 16.20% overall with non-zero success on 26/54 tasks and VLM accuracy to 76.85% (+6.18 pp over Base). Full-lifecycle training internalizes 3D spatial control from System 2 into System 1: zero-CoT outperforms Think mode on LIBERO and LIBERO-Pro, and runs at 92.0 ms/step (>10 Hz, 12.3x speedup) on one consumer RTX 5090D GPU.",
+      "summary": "Frontier models such as GPT-6 Astra have shown that vision-language models (VLMs) can act as native robot-use agents (RUAs), directly mapping camera images and robot state to end-effector pose targets in their native token space without external tool harnesses or continuous action heads. Existing open-weight RUAs apply reinforcement learning (RL) directly to base VLMs, skipping embodied pre-training and multi-task supervised fine-tuning (SFT). This limits cross-task generalization and requires seconds of chain-of-thought (CoT) reasoning per step. We present SPAR (Scaling Pre-training for native Agentic Robot-use), a training paradigm and real-time inference system for native robot use. Our data engine converts about 500K real-robot trajectories from 7 hardware platforms (about 16B unique robot tokens) and data from 7 simulation suites into replay-verified multi-turn action dialogues. Starting from Qwen3.5-9B, we perform two-stage continual pre-training on about 45B joint robot and VLM tokens, multi-source and VLM Co-SFT with 278K context, and KL-regularized multi-turn RL with Frontier-Discounted Policy Optimization (FDPO). SPAR-9B achieves 99.55% on LIBERO, 89.71% on LIBERO-Plus, and 80.25% on OOD LIBERO-Pro (+27.0 pp over $π_{0.5}$). On full dual-arm RoboDojo, it scores 12.27% overall with 24/54 tasks active, nearly 3x the score and over 3x the task coverage of PEAR-27B. VLM accuracy across 16 benchmarks improves by 5.09 pp over the base model. With zero CoT tokens, SPAR-9B outperforms Think mode on LIBERO (99.55% vs. 99.15%) and LIBERO-Pro (80.25% vs. 78.11%). Our hybrid persistent-megakernel engine runs SPAR-9B on a single consumer RTX 5090D GPU in 92.0 ms per step (over 10 Hz, 12.3x speedup), enabling real-time closed-loop control in simulation and on physical dual-arm robots.",
       "published": "2026-12-14T18:58:03Z",
-      "updated": "2026-12-14T18:58:03Z",
-      "arxiv_id": "2612.22941v1",
-      "abs_url": "http://arxiv.org/abs/2612.22941v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22941v1",
+      "updated": "2026-12-20T10:22:00Z",
+      "arxiv_id": "2612.22941v2",
+      "abs_url": "http://arxiv.org/abs/2612.22941v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.22941v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
       ],
-      "comment": "38 pages, 18 figures, 12 tables. Code, checkpoints, datasets, and project page: https://github.com/manyuan97/spar",
+      "comment": "Code, checkpoints, datasets, and project page: https://github.com/manyuan97/spar",
       "code_url": "https://github.com/manyuan97/spar",
       "has_code": true,
       "labels": [
         "开源",
         "世界模型与仿真",
+        "强化/模仿学习",
         "数据集/评测",
         "感知与3D理解",
         "机械臂"
       ],
       "topic": "世界模型与仿真",
-      "score": 12,
+      "score": 13,
       "anchor_terms": [
         "embodied",
+        "reinforcement learning",
         "robot"
       ],
       "matched_terms": [
@@ -158,15 +160,16 @@
         "end-effector",
         "foundation model",
         "libero",
+        "reinforcement learning",
         "robot"
       ],
-      "title_zh": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
-      "summary_zh": "Frontier models such as GPT-6 Astra show that vision-language models (VLMs) can control robots natively as robot-use agents (RUAs), directly outputting end-effector pose targets in native token space without external harnesses or continuous action heads. Yet existing open-weight RUAs apply RL directly to base VLMs without embodied pre-training or multi-task SFT, limiting generalization while requiring slow, multi-second chain-of-thought (CoT) reasoning at every step. We present SPAR (Scaling Pre-training for native Agentic Robot-use), a full-pipeline training paradigm and real-time inference system spanning Continual Pre-Training (CPT), Multi-Task Multimodal Co-SFT, Multi-Turn Agentic RL, and Sub-100 ms Edge Deployment. Our closed-loop physical data engine converts ~500K real-robot trajectories across 7 hardware platforms (~16B unique robot tokens) and 7 simulation suites into replay-verified multi-turn action dialogues. Starting from Qwen3.5-9B, we train SPAR via two-stage embodied CPT (~45B joint tokens), 278K-context Co-SFT, and KL-regularized multi-turn RL with Frontier-Discounted Policy Optimization (FDPO). Despite 3x fewer parameters than PEAR-27B, SPAR-9B reaches 99.55% (zero-CoT Fast) and 99.15% (Think) on LIBERO, 89.71% on LIBERO-Plus, 80.25% on OOD LIBERO-Pro (+27.0 pp over pi_0.5), and 12.27% overall on full dual-arm RoboDojo with non-zero success on 24/54 tasks (2.95x PEAR-27B), while improving 16-benchmark VLM accuracy by +5.09 pp over Base. Scaling to Qwen3.8-27B lifts full RoboDojo to 16.20% overall with non-zero success on 26/54 tasks and VLM accuracy to 76.85% (+6.18 pp over Base). Full-lifecycle training internalizes 3D spatial control from System 2 into System 1: zero-CoT outperforms Think mode on LIBERO and LIBERO-Pro, and runs at 92.0 ms/step (>10 Hz, 12.3x speedup) on one consumer RTX 5090D GPU.",
+      "title_zh": "Scaling Native Robot Use in Foundation Models from Pre-Training to Real-Time Deployment",
+      "summary_zh": "Frontier models such as GPT-6 Astra have shown that vision-language models (VLMs) can act as native robot-use agents (RUAs), directly mapping camera images and robot state to end-effector pose targets in their native token space without external tool harnesses or continuous action heads. Existing open-weight RUAs apply reinforcement learning (RL) directly to base VLMs, skipping embodied pre-training and multi-task supervised fine-tuning (SFT). This limits cross-task generalization and requires seconds of chain-of-thought (CoT) reasoning per step. We present SPAR (Scaling Pre-training for native Agentic Robot-use), a training paradigm and real-time inference system for native robot use. Our data engine converts about 500K real-robot trajectories from 7 hardware platforms (about 16B unique robot tokens) and data from 7 simulation suites into replay-verified multi-turn action dialogues. Starting from Qwen3.5-9B, we perform two-stage continual pre-training on about 45B joint robot and VLM tokens, multi-source and VLM Co-SFT with 278K context, and KL-regularized multi-turn RL with Frontier-Discounted Policy Optimization (FDPO). SPAR-9B achieves 99.55% on LIBERO, 89.71% on LIBERO-Plus, and 80.25% on OOD LIBERO-Pro (+27.0 pp over $π_{0.5}$). On full dual-arm RoboDojo, it scores 12.27% overall with 24/54 tasks active, nearly 3x the score and over 3x the task coverage of PEAR-27B. VLM accuracy across 16 benchmarks improves by 5.09 pp over the base model. With zero CoT tokens, SPAR-9B outperforms Think mode on LIBERO (99.55% vs. 99.15%) and LIBERO-Pro (80.25% vs. 78.11%). Our hybrid persistent-megakernel engine runs SPAR-9B on a single consumer RTX 5090D GPU in 92.0 ms per step (over 10 Hz, 12.3x speedup), enabling real-time closed-loop control in simulation and on physical dual-arm robots.",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-15T17:26:02.013976+00:00"
+        "generated_at": "2026-12-22T04:38:42.068039+00:00"
       }
     },
     {
@@ -4051,6 +4054,53 @@
         "provider": "google",
         "model": "deep-translator/google",
         "generated_at": "2026-12-15T17:26:02.013976+00:00"
+      }
+    },
+    {
+      "title": "SafeTraj: Watermarking the Vision-Action Binding in Embodied Trajectories",
+      "authors": [
+        "Rui Ma",
+        "Peidong Jia",
+        "Fangyuan Zhao",
+        "Wanjing He",
+        "Feihu Jin",
+        "Shanghang Zhang"
+      ],
+      "summary": "Correct correspondence between visual observations and robot actions is fundamental to using embodied trajectory data effectively. An attacker can modify the accompanying actions or replace visual segments, disrupting this correspondence and introducing incorrect training supervision or potential hazards during robot replay. We present SafeTraj, a framework that verifies vision action bindings through action conditioned visual watermarks while preserving robot actions. Before dataset release, it embeds representations of executed action chunks into subsequent visual observations. During verification, it compares recovered representations with those of the accompanying action chunks and combines per frame consistency with visual context to localize frames carrying mismatched action information. On LIBERO, SafeTraj achieves 100% mismatch detection at a 1.67% false alarm rate and a mean watermarked image PSNR of 53.09 dB while preserving other audited data; DROID experiments further demonstrate cross-dataset detection and localization capabilities. These results support the use of SafeTraj to verify vision action bindings in shared embodied datasets before policy training and action replay.",
+      "published": "2026-12-14T08:56:14Z",
+      "updated": "2026-12-14T08:56:14Z",
+      "arxiv_id": "2612.32449v1",
+      "abs_url": "http://arxiv.org/abs/2612.32449v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32449v1",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "21 pages, 12 figures",
+      "code_url": "",
+      "has_code": false,
+      "labels": [
+        "数据集/评测",
+        "其他机器人"
+      ],
+      "topic": "数据集/评测",
+      "score": 7,
+      "anchor_terms": [
+        "embodied",
+        "robot"
+      ],
+      "matched_terms": [
+        "embodied",
+        "libero",
+        "robot"
+      ],
+      "title_zh": "SafeTraj: Watermarking the Vision-Action Binding in Embodied Trajectories",
+      "summary_zh": "Correct correspondence between visual observations and robot actions is fundamental to using embodied trajectory data effectively. An attacker can modify the accompanying actions or replace visual segments, disrupting this correspondence and introducing incorrect training supervision or potential hazards during robot replay. We present SafeTraj, a framework that verifies vision action bindings through action conditioned visual watermarks while preserving robot actions. Before dataset release, it embeds representations of executed action chunks into subsequent visual observations. During verification, it compares recovered representations with those of the accompanying action chunks and combines per frame consistency with visual context to localize frames carrying mismatched action information. On LIBERO, SafeTraj achieves 100% mismatch detection at a 1.67% false alarm rate and a mean watermarked image PSNR of 53.09 dB while preserving other audited data; DROID experiments further demonstrate cross-dataset detection and localization capabilities. These results support the use of SafeTraj to verify vision action bindings in shared embodied datasets before policy training and action replay.",
+      "translation": {
+        "language": "zh-CN",
+        "provider": "google",
+        "model": "deep-translator/google",
+        "generated_at": "2026-12-22T04:38:42.068039+00:00"
       }
     },
     {
