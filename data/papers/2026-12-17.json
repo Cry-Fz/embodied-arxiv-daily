@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-22T04:38:18.420601+00:00",
+  "generated_at": "2026-12-23T03:51:23.458753+00:00",
   "timezone": "Asia/Shanghai",
   "source": "arXiv",
   "source_url": "https://arxiv.org/",
   "query": "(cat:cs.RO OR cat:cs.AI OR cat:cs.CV OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.HC OR cat:stat.ML OR cat:eess.SY OR cat:eess.IV) AND submittedDate:[202612170000 TO 202612172359]",
-  "total_fetched": 761,
+  "total_fetched": 762,
   "total_matched": 112,
   "papers": [
     {
@@ -218,17 +218,17 @@
       ],
       "summary": "Product development rests on model descriptions owned by proprietary files and reachable only through vendor interfaces. Knowledge-based engineering, design optimisation and product lifecycle management have built considerable automation on these descriptions, but every integration remains an adapter to a model it cannot fully read. Agent harnesses, in which language models carry out engineering tasks through tools, are likely to become the next integration layer, and on closed models they only add adapters. This paper argues that the model description must change and introduces Modelling Templates (.mt), an open, object-oriented modelling language for engineering models with declarative classes, inheritance and replaceable components, typed ports with units, class libraries and synchronised views of one textual source. User-defined classes receive the same guarantees as library classes, connections are explicit and typed, the structure of a model can be analysed without execution, and changes are structured operations verified before review. In LOOM (Lab for Object-Oriented Modeling), the environment implementing .mt, a declared class becomes part of a knowledge graph and available to agents through the harness's contract tools, without curation or automation scripts. Instead of following a procedure written for one task, an agent plans a route through this graph for each request, and LOOM verifies every proposal before an engineer reviews it. The language is applied first to exact geometry and demonstrated in four cases from aerospace, automotive production, robotics and architecture, whose case models were written with general-purpose coding agents. Controlled comparisons and multidisciplinary use are left to subsequent papers.",
       "published": "2026-12-17T16:14:40Z",
-      "updated": "2026-12-17T16:14:40Z",
-      "arxiv_id": "2612.29043v1",
-      "abs_url": "http://arxiv.org/abs/2612.29043v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.29043v1",
+      "updated": "2026-12-21T18:38:13Z",
+      "arxiv_id": "2612.29043v2",
+      "abs_url": "http://arxiv.org/abs/2612.29043v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.29043v2",
       "primary_category": "cs.CE",
       "categories": [
         "cs.CE",
         "cs.AI",
         "cs.SE"
       ],
-      "comment": "35 pages, 13 figures, 9 tables. Extended version; a shortened version has been submitted to the Journal of Computational Design and Engineering. Code, models and data of the paper: https://github.com/LiUAutomationLab/LOOM/tree/paper_Modelling_Templates ; latest version: https://github.com/LiUAutomationLab/LOOM/tree/main",
+      "comment": "38 pages, 14 figures, 10 tables. Extended version; a shortened version is in preparation for the Journal of Computational Design and Engineering. Code, models and data of the paper: https://github.com/LiUAutomationLab/LOOM/tree/paper_Modelling_Templates ; latest version: https://github.com/LiUAutomationLab/LOOM/tree/main",
       "code_url": "https://github.com/LiUAutomationLab/LOOM/tree/paper_Modelling_Templates",
       "has_code": true,
       "labels": [
@@ -253,7 +253,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-19T02:57:18.082357+00:00"
+        "generated_at": "2026-12-23T03:54:02.739508+00:00"
       }
     },
     {
@@ -867,7 +867,7 @@
       }
     },
     {
-      "title": "ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation",
+      "title": "ShadowMimic: Structured Adaptation of Humanoid Motion Trackers via a Frozen Proprioceptive Predictor",
       "authors": [
         "Fangcheng Jin",
         "Yuqi Wang",
@@ -881,17 +881,17 @@
         "Tianbo Yang",
         "Boqian Liu"
       ],
-      "summary": "World-model humanoid trackers can now train on a single GPU, yet their dynamics models rely on privileged simulator states and cannot be used onboard to diagnose latency, hardware wear, or unmodeled payloads. We present ShadowMimic, which pairs a proprioceptive whole-body motion tracker with a single frozen proprioceptive dynamics predictor reused across two timescales: online delay compensation and blind actuator identification from short onboard logs without motion capture, torque sensors, or simulator rollouts. Using the identified actuator profile for offline policy adaptation, we study which dynamics errors matter for closed-loop control. On two contrasting simulated plants, structured physical surrogates yield higher closed-loop completion than learned residual MLPs despite higher one-step prediction error. Across six out-of-family plants, adaptation recovers most of the oracle completion gap under actuator and inertial mismatch (with limited stance-slip recovery), but shows no detectable recovery under low ground friction. Conditioning the training-time world model alone on one cohort bit recovers most of the benefit of joint world-model and critic conditioning without adding actor inputs. On a physical Unitree G1 carrying an unmodeled chest payload, blind identification from unrelated dance logs enables one adapted policy to complete loaded kicks without safety stops while retaining unloaded execution, and lowers joint tracking error across alternating paired trials under severe leg-gain degradation.",
+      "summary": "World-model humanoid trackers can now train on a single GPU, yet their training transition models rely on privileged simulator states and cannot be applied directly to onboard IMU and encoder logs. We present ShadowMimic, which decouples the privileged training world model from an independently calibrated, frozen proprioceptive predictor reused across two timescales: lightweight online delay compensation and rollout-free fitting of a control-effective actuator surrogate from short onboard logs without motion capture or torque sensors. Using the fitted surrogate for offline policy fine-tuning in simulation, we study which dynamics errors matter for closed-loop control. On two contrasting simulated plants, structured physical surrogates yield higher closed-loop completion than learned residual MLPs despite higher one-step prediction error. Across six out-of-family plants, adaptation recovers the majority of the oracle completion gap in five actuator and inertial cases, with recovery strongest for actuator degradation and absent under low ground friction. Conditioning the training-time world model alone on one binary domain label approaches the benefit of joint world-model and critic conditioning without adding actor inputs. On a physical Unitree G1, blind fitting from unrelated dance logs enables one adapted policy to complete kicks under an unmodeled chest payload without safety stops while retaining unloaded execution. In separate alternating paired trials under severe leg-gain degradation, blind adaptation also lowers joint tracking error across all four pairs.",
       "published": "2026-12-17T19:46:10Z",
-      "updated": "2026-12-17T19:46:10Z",
-      "arxiv_id": "2612.29589v1",
-      "abs_url": "http://arxiv.org/abs/2612.29589v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.29589v1",
+      "updated": "2026-12-21T19:07:54Z",
+      "arxiv_id": "2612.29589v2",
+      "abs_url": "http://arxiv.org/abs/2612.29589v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.29589v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
       ],
-      "comment": "",
+      "comment": "Revised for IEEE RA-L submission; added matched-budget specificity controls, expanded out-of-family recovery spectrum analysis, and updated figures and presentation",
       "code_url": "",
       "has_code": false,
       "labels": [
@@ -910,13 +910,13 @@
         "simulator",
         "world model"
       ],
-      "title_zh": "ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation",
-      "summary_zh": "World-model humanoid trackers can now train on a single GPU, yet their dynamics models rely on privileged simulator states and cannot be used onboard to diagnose latency, hardware wear, or unmodeled payloads. We present ShadowMimic, which pairs a proprioceptive whole-body motion tracker with a single frozen proprioceptive dynamics predictor reused across two timescales: online delay compensation and blind actuator identification from short onboard logs without motion capture, torque sensors, or simulator rollouts. Using the identified actuator profile for offline policy adaptation, we study which dynamics errors matter for closed-loop control. On two contrasting simulated plants, structured physical surrogates yield higher closed-loop completion than learned residual MLPs despite higher one-step prediction error. Across six out-of-family plants, adaptation recovers most of the oracle completion gap under actuator and inertial mismatch (with limited stance-slip recovery), but shows no detectable recovery under low ground friction. Conditioning the training-time world model alone on one cohort bit recovers most of the benefit of joint world-model and critic conditioning without adding actor inputs. On a physical Unitree G1 carrying an unmodeled chest payload, blind identification from unrelated dance logs enables one adapted policy to complete loaded kicks without safety stops while retaining unloaded execution, and lowers joint tracking error across alternating paired trials under severe leg-gain degradation.",
+      "title_zh": "ShadowMimic: Structured Adaptation of Humanoid Motion Trackers via a Frozen Proprioceptive Predictor",
+      "summary_zh": "World-model humanoid trackers can now train on a single GPU, yet their training transition models rely on privileged simulator states and cannot be applied directly to onboard IMU and encoder logs. We present ShadowMimic, which decouples the privileged training world model from an independently calibrated, frozen proprioceptive predictor reused across two timescales: lightweight online delay compensation and rollout-free fitting of a control-effective actuator surrogate from short onboard logs without motion capture or torque sensors. Using the fitted surrogate for offline policy fine-tuning in simulation, we study which dynamics errors matter for closed-loop control. On two contrasting simulated plants, structured physical surrogates yield higher closed-loop completion than learned residual MLPs despite higher one-step prediction error. Across six out-of-family plants, adaptation recovers the majority of the oracle completion gap in five actuator and inertial cases, with recovery strongest for actuator degradation and absent under low ground friction. Conditioning the training-time world model alone on one binary domain label approaches the benefit of joint world-model and critic conditioning without adding actor inputs. On a physical Unitree G1, blind fitting from unrelated dance logs enables one adapted policy to complete kicks under an unmodeled chest payload without safety stops while retaining unloaded execution. In separate alternating paired trials under severe leg-gain degradation, blind adaptation also lowers joint tracking error across all four pairs.",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-21T02:54:37.785579+00:00"
+        "generated_at": "2026-12-23T03:54:02.739508+00:00"
       }
     },
     {
@@ -1264,10 +1264,10 @@
       ],
       "summary": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the action-relevant information needed to determine an appropriate action. Our key idea is to test whether an auxiliary observation provides information about the demonstration action beyond what is contained in the policy observation. We instantiate this idea using conditional mutual information between the auxiliary observation and actions given policy observations. We use the resulting observability scores to rank demonstrations, filter those with low observability, and train imitation learning policies on the retained data. Empirically, our scores generally rank demonstrations in agreement with human observability judgments across two simulated and four real-robot manipulation tasks. Across six manipulation tasks, FOCUS improves closed-loop policy success by an average of 20.5 percentage points over training on the full dataset while retaining only 60% of the demonstrations.",
       "published": "2026-12-17T18:56:28Z",
-      "updated": "2026-12-17T18:56:28Z",
-      "arxiv_id": "2612.29411v1",
-      "abs_url": "http://arxiv.org/abs/2612.29411v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.29411v1",
+      "updated": "2026-12-22T04:09:58Z",
+      "arxiv_id": "2612.29411v2",
+      "abs_url": "http://arxiv.org/abs/2612.29411v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.29411v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO",
@@ -1302,7 +1302,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-19T02:57:18.082357+00:00"
+        "generated_at": "2026-12-23T03:54:02.739508+00:00"
       }
     },
     {
@@ -2228,10 +2228,10 @@
       ],
       "summary": "Humanoid motion trackers trained in simulation can lose accuracy on real hardware due to dynamics mismatches. We present URA (Universal Real-World Adaptation), which improves existing trackers from minutes of real experience without repeated simulator tuning. Our key idea is to retain dynamics knowledge acquired across humanoid embodiments as a reusable adaptation prior. URA builds on a privilege-free World-Action-Value (WAV) transformer pretrained across 61 humanoids to infer dynamics from proprioceptive history and robot physical descriptors. Limited real rollouts calibrate its world model, and differentiable imagined rollouts improve both its own actor and independently trained trackers, including GEAR-SONIC and ScaleBFM. On a healthy and an aged Unitree-G1, 5-10 minutes of rollouts reduce global tracking error on held-out motions by 5-21% across all 12 settings. Even calibration on a single walk improves other motions, demonstrating that physical experience can benefit a broader motion repertoire. A challenging dance specialist also benefits: four minutes of rollouts reduce global tracking error by 69%, addressing a remaining deployment gap without returning to a physics simulator. In simulation, URA recovers failing aerial skills, adapts to unseen humanoids, and outperforms a single-robot world model. Together, these results demonstrate data-efficient real-world improvement of both generalist and specialist humanoid trackers.",
       "published": "2026-12-17T16:18:22Z",
-      "updated": "2026-12-17T16:18:22Z",
-      "arxiv_id": "2612.29055v1",
-      "abs_url": "http://arxiv.org/abs/2612.29055v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.29055v1",
+      "updated": "2026-12-21T09:13:29Z",
+      "arxiv_id": "2612.29055v2",
+      "abs_url": "http://arxiv.org/abs/2612.29055v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.29055v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -2263,7 +2263,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-19T02:57:18.082357+00:00"
+        "generated_at": "2026-12-23T03:54:02.739508+00:00"
       }
     },
     {
@@ -2442,23 +2442,23 @@
         "Tengteng Zhu",
         "Can Liu",
         "Feng Liang",
-        "Wen Xiaolin",
+        "Xiaolin Wen",
         "Kai Yin",
         "Hao Wang",
         "Yong Wang"
       ],
       "summary": "Federated vision-language navigation (VLN) trains agents from private environments, but averaging native models requires matching parameter shapes. We introduce FedHVLN, which shares compatible language-side modules while retaining each client's navigator. Four stages train a human-instruction encoder and transformation, a federated Speaker that turns local route context into pseudo-instructions, a feature generator aligned with human features, and pseudo-instruction navigation. Clients upload only the shared modules designated at each stage; inference uses the human-instruction path. On the Room-to-Room (R2R) validation split (1,021 held-out instructions from 56 previously seen environments), the mixed federation reaches a 64.45% success rate (SR) and a 61.69% success weighted by path length (SPL). At the end of the matched training runs, cross-width sharing outperforms within-width sharing by 3.134 percentage points in pooled SR and 3.225 points in pooled SPL. Both evaluated subsets have positive point differences on all five navigation metrics, although exploratory scene-resampling intervals for the compact-model subset include zero. Across 2,349 human instructions in 11 previously unseen environments, the mixed federation also achieved higher SR and SPL than both FedVLN baselines, before and after pre-exploration on local routes.",
       "published": "2026-12-17T15:49:36Z",
-      "updated": "2026-12-17T15:49:36Z",
-      "arxiv_id": "2612.28974v1",
-      "abs_url": "http://arxiv.org/abs/2612.28974v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.28974v1",
+      "updated": "2026-12-20T16:03:20Z",
+      "arxiv_id": "2612.28974v2",
+      "abs_url": "http://arxiv.org/abs/2612.28974v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.28974v2",
       "primary_category": "cs.CV",
       "categories": [
         "cs.CV",
         "cs.LG"
       ],
-      "comment": "Accepted by ICLR 2027, see https://openreview.net/forum?id=oImZFKHFgl",
+      "comment": "Accepted by ICLR 2027, see https://openreview.net/forum?id=oImZFKHFgl v2: Corrected the given and family name order for Xiaolin Wen and added funding acknowledgments. Results are unchanged",
       "code_url": "",
       "has_code": false,
       "labels": [
@@ -2479,7 +2479,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-19T02:57:18.082357+00:00"
+        "generated_at": "2026-12-23T03:54:02.739508+00:00"
       }
     },
     {
@@ -3945,15 +3945,16 @@
         "Zhouyang Yu",
         "Xiangteng Zhang",
         "Haimingyue Zhang",
+        "Yao Lyu",
         "Yang Guan",
         "Shengbo Eben Li"
       ],
       "summary": "World models learn predictive representations of environmental dynamics, but unconstrained latent transitions can distort state distributions and accumulate errors over long horizons. We propose Nambu World Model (NWM), which explicitly incorporates multiple invariants to better constrain the learning of physical dynamics. The learned Nambu dynamics preserve latent volume, providing a structural constraint against latent volume collapse in long-horizon world-model rollouts. To retain this property under discretization, we adopt a volume-preserving Strang splitting scheme that exactly preserves latent volume at each prediction step. Experiments on an image-only planar-binary task across three seeds show that NWM combines improved long-horizon prediction accuracy, stable latent volume evolution, and robustness to moderate step-size changes.",
       "published": "2026-12-17T10:09:06Z",
-      "updated": "2026-12-17T10:09:06Z",
-      "arxiv_id": "2612.28314v1",
-      "abs_url": "http://arxiv.org/abs/2612.28314v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.28314v1",
+      "updated": "2026-12-21T09:35:29Z",
+      "arxiv_id": "2612.28314v2",
+      "abs_url": "http://arxiv.org/abs/2612.28314v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.28314v2",
       "primary_category": "cs.LG",
       "categories": [
         "cs.LG",
@@ -3979,7 +3980,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-19T02:57:18.082357+00:00"
+        "generated_at": "2026-12-23T03:54:02.739508+00:00"
       }
     },
     {
@@ -4095,48 +4096,47 @@
         "Jiahua Dong",
         "Jianfei Yang"
       ],
-      "summary": "A foundation model such as Skydive (System 2) can plan robot actions from visual feedback without a separately trained visuomotor policy (System 1). What the model sees next depends on how accurately the low-level controller (System 0) executes its plan. Here we introduce SuperServo, which combines smooth trajectory planning with precise control to execute the decisions of a foundation model. The model plans a sequence of three-dimensional waypoints and can revise them as the scene changes. Between decisions, the controller tracks the trajectory and compensates for disturbances at 500 Hz. In simulation, SuperServo enables fast transfers, precision insertion, long-horizon manipulation, and disturbance rejection, as well as conveyor picking and dynamic obstacle avoidance. In socket placement, Skydive completes the task with one plan and takes 75% less time than with directional control. Under a 10 N lateral push, SuperServo reduces RMS tracking error on the same trajectory by 94% relative to computed torque control. These results suggest that precise execution can help foundation models carry out longer sequences of actions between decisions.",
+      "summary": "A foundation model such as Skydive (System 2) can plan robot actions from visual feedback without a separately trained visuomotor policy (System 1). Between decisions, the robot relies on the low-level controller (System 0), and how accurately System 0 executes the plan determines what the model sees next. Here we introduce SuperServo, which combines smooth trajectory planning with precise control to execute the decisions of a foundation model. The model plans a sequence of three-dimensional waypoints and can revise them as the scene changes. The controller then tracks the trajectory and compensates for disturbances. We test SuperServo on moving targets, tight insertions, and long sequences of grasps. In simulated cube placement, Skydive needs one plan and takes 75% less time than with directional control. Under a 10 N lateral push, the SuperServo controller reduces RMS tracking error on the same trajectory by 94% relative to computed torque control. With Skydive in the loop, it also shortens block transfer by 32% relative to proportional-derivative control. Six hardware demonstrations include transferring a flower, turning a magic cube, and finding a hidden ball. These results suggest that precise execution lets foundation models plan longer motions, stop less often and finish tasks faster.",
       "published": "2026-12-17T09:45:24Z",
-      "updated": "2026-12-17T09:45:24Z",
-      "arxiv_id": "2612.28275v1",
-      "abs_url": "http://arxiv.org/abs/2612.28275v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.28275v1",
+      "updated": "2026-12-21T06:42:42Z",
+      "arxiv_id": "2612.28275v2",
+      "abs_url": "http://arxiv.org/abs/2612.28275v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.28275v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
       ],
-      "comment": "6 pages, 8 figures",
+      "comment": "12 pages, 11 figures",
       "code_url": "",
       "has_code": false,
       "labels": [
         "机器人操作",
         "VLA/多模态策略",
-        "世界模型与仿真",
         "其他机器人"
       ],
       "topic": "机器人操作",
       "score": 12,
       "anchor_terms": [
-        "manipulation",
+        "grasp",
         "robot",
         "robotic",
         "robotics"
       ],
       "matched_terms": [
         "foundation model",
-        "manipulation",
+        "grasp",
         "robot",
         "robotic",
         "robotics",
         "visuomotor"
       ],
       "title_zh": "SuperServo: How Can Precise System 0 Empower System 2 for Robotics?",
-      "summary_zh": "A foundation model such as Skydive (System 2) can plan robot actions from visual feedback without a separately trained visuomotor policy (System 1). What the model sees next depends on how accurately the low-level controller (System 0) executes its plan. Here we introduce SuperServo, which combines smooth trajectory planning with precise control to execute the decisions of a foundation model. The model plans a sequence of three-dimensional waypoints and can revise them as the scene changes. Between decisions, the controller tracks the trajectory and compensates for disturbances at 500 Hz. In simulation, SuperServo enables fast transfers, precision insertion, long-horizon manipulation, and disturbance rejection, as well as conveyor picking and dynamic obstacle avoidance. In socket placement, Skydive completes the task with one plan and takes 75% less time than with directional control. Under a 10 N lateral push, SuperServo reduces RMS tracking error on the same trajectory by 94% relative to computed torque control. These results suggest that precise execution can help foundation models carry out longer sequences of actions between decisions.",
+      "summary_zh": "A foundation model such as Skydive (System 2) can plan robot actions from visual feedback without a separately trained visuomotor policy (System 1). Between decisions, the robot relies on the low-level controller (System 0), and how accurately System 0 executes the plan determines what the model sees next. Here we introduce SuperServo, which combines smooth trajectory planning with precise control to execute the decisions of a foundation model. The model plans a sequence of three-dimensional waypoints and can revise them as the scene changes. The controller then tracks the trajectory and compensates for disturbances. We test SuperServo on moving targets, tight insertions, and long sequences of grasps. In simulated cube placement, Skydive needs one plan and takes 75% less time than with directional control. Under a 10 N lateral push, the SuperServo controller reduces RMS tracking error on the same trajectory by 94% relative to computed torque control. With Skydive in the loop, it also shortens block transfer by 32% relative to proportional-derivative control. Six hardware demonstrations include transferring a flower, turning a magic cube, and finding a hidden ball. These results suggest that precise execution lets foundation models plan longer motions, stop less often and finish tasks faster.",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-19T02:57:18.082357+00:00"
+        "generated_at": "2026-12-23T03:54:02.739508+00:00"
       }
     },
     {

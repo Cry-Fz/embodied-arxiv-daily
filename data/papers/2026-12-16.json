@@ -1,12 +1,12 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-22T04:38:13.782213+00:00",
+  "generated_at": "2026-12-23T03:50:52.518872+00:00",
   "timezone": "Asia/Shanghai",
   "source": "arXiv",
   "source_url": "https://arxiv.org/",
   "query": "(cat:cs.RO OR cat:cs.AI OR cat:cs.CV OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.HC OR cat:stat.ML OR cat:eess.SY OR cat:eess.IV) AND submittedDate:[202612160000 TO 202612162359]",
-  "total_fetched": 660,
-  "total_matched": 97,
+  "total_fetched": 663,
+  "total_matched": 96,
   "papers": [
     {
       "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
@@ -697,10 +697,10 @@
       ],
       "summary": "Robot-use agents (RUAs) control robots by building and refining programmatic tools and distilling skills from experience, offering a path to continual self-improvement without retraining. In the real world, however, self-evolution faces four bottlenecks: manual scene resets, a single agent overloaded with planning and execution, inference latency that stalls the robot, and synchronous reflection that pauses execution while relying on the acting agent's limited memory. We present COHERE, where an Executor and a Resetter, each with a dedicated planner as System 2, issue anonymized subgoals to a shared System 1 agent on a pipelined, low-latency runtime. Operating through the same System 1, the Resetter arranges scenes, removing human resets while turning restoration into practice. Additionally, COHERE separates reflection from manipulation through an asynchronous Writer-Reviewer loop in the background. By analyzing full episode traces beyond what any acting agent retains in memory, these dedicated agents systematically identify recurring failure modes and inefficiencies to produce targeted, validated skills and composite tools. By separating manipulation strategies from embodiment-specific control, COHERE allows robots with different arm designs to share and build on one another's experience. COHERE operated five robots for over 200 robot-hours and 311 episodes with zero human intervention. Agents on other embodiments consulted 44 of the 51 evolved skills and executed 29 of the 33 evolved tools. With the evolved library, fresh agents completed demanding tasks approaching the hardware limits of bimanual parallel-jaw grippers. Demonstrations are availale at https://hydrofoooil.github.io/COHERE/",
       "published": "2026-12-16T19:53:04Z",
-      "updated": "2026-12-16T19:53:04Z",
-      "arxiv_id": "2612.27471v1",
-      "abs_url": "http://arxiv.org/abs/2612.27471v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27471v1",
+      "updated": "2026-12-21T12:41:24Z",
+      "arxiv_id": "2612.27471v2",
+      "abs_url": "http://arxiv.org/abs/2612.27471v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.27471v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -729,7 +729,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-18T02:59:01.183363+00:00"
+        "generated_at": "2026-12-23T03:53:49.979287+00:00"
       }
     },
     {
@@ -1206,10 +1206,10 @@
       ],
       "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot turn to an alternative when its current route fails. We introduce ThinkMorph-MiHa (Mind and Hand), a single model that learns both, alongside direct answering and text reasoning. To make this possible, every route is demonstrated on the same questions, so that the choice of route is not tied to the dataset a question comes from. A small share of training trajectories also switch to the other visual route when the first one fails. Learned this way, the routes strengthen each other, and each route usually matches or beats the same route trained alone. When the first visual step fails on a navigation benchmark, training with the switching trajectories raises the accuracy from 44.7% to 65.2%. With supervised fine-tuning alone, our model achieves the highest five-benchmark average among the published models we compare with. Reinforcement learning with only a final-answer reward then shifts its route use toward the visual routes and strengthens the routes it favors, raising this average further. A visual reasoner need not choose between mind and hand.",
       "published": "2026-12-16T18:20:35Z",
-      "updated": "2026-12-17T07:37:51Z",
-      "arxiv_id": "2612.27115v2",
-      "abs_url": "http://arxiv.org/abs/2612.27115v2",
-      "pdf_url": "https://arxiv.org/pdf/2612.27115v2",
+      "updated": "2026-12-20T17:24:37Z",
+      "arxiv_id": "2612.27115v3",
+      "abs_url": "http://arxiv.org/abs/2612.27115v3",
+      "pdf_url": "https://arxiv.org/pdf/2612.27115v3",
       "primary_category": "cs.CV",
       "categories": [
         "cs.CV",
@@ -1239,7 +1239,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-19T02:54:12.094345+00:00"
+        "generated_at": "2026-12-23T03:53:49.979287+00:00"
       }
     },
     {
@@ -1765,21 +1765,14 @@
     {
       "title": "StreamRUA: Full-Duplex Streaming Robot-Use Agents",
       "authors": [
-        "Lin Yao",
-        "Jian Ma",
-        "Junbiao Zhang",
-        "Yuanzhe Lan",
-        "Nuo Sun",
-        "Rui Wang",
-        "Xiaohan Yi",
-        "Shizhao Sun"
+        "Lin Yao"
       ],
-      "summary": "Robot-Use Agents (RUAs) generalize zero-shot across manipulation tasks but idle while generating full plans. Porting sub-second desktop command streaming to 3D robotics fails under time-scale inversion: token streaming finishes in about 0.2 s whereas Line 1 executes for 1.5-3.5 s, leaving queued commands stale whenever objects move, grasps slip, or humans redirect the goal. We present StreamRUA, a line-streaming dual-lane RUA runtime over unmodified OSC_POSE control without privileged state or policy retraining. Built on FlashRUA's perception, reflexes, and frozen pi0.5 interface, StreamRUA validates every buffered line at commit time against live 3D object tracks and proprioception: small drifts trigger silent pose re-binding, larger shifts or overrides close the SSE stream (aclose()) and replan, and a release gate blocks unsupported drops. StreamRUA reaches 290.9 ms post-scan Time-to-First-Motion without thinking, eliminates paced 20 Hz drift invalidations (22 to 0), cuts paced override latency from 8.09 s to 0.41 s, and achieves 63.8% on LIBERO-PRO (80 tasks, 25.7 s), 62.5% on standard LIBERO (40), and 92.0% on RoboSuite 1.5 (25).",
+      "summary": "Robot-Use Agents (RUAs) allow general-purpose Vision-Language Models (VLMs) to control robots directly, yet existing designs struggle to balance efficiency and responsiveness: querying the model after every action incurs high latency, whereas multi-step plans struggle to handle scene changes during execution. Streaming actions as they are generated overlaps inference with motion, but text generation is still much faster than robotic execution, leaving later queued actions grounded in outdated observations. Executing buffered actions blindly causes errors, while flushing the queue on every scene update loses the efficiency of multi-step planning. We present StreamRUA, a training-free, full-duplex streaming runtime over standard robot controllers that requires no privileged simulator state, extra verifier models, or policy retraining. StreamRUA streams self-contained single-line action primitives and begins execution upon newline arrival to overlap generation with motion. Right before each queued command executes, lightweight local rules validate it against live state: small 3D drifts are corrected in place, proprioceptive faults, large shifts, or human overrides immediately abort the active stream and clear stale commands, and gripper releases are checked against support clearance to prevent mid-air drops. Structured execution receipts and adaptive thinking further support rapid closed-loop replanning. Across 187 zero-shot tasks in three simulators, StreamRUA achieves higher or comparable accuracy at substantially lower wall-clock time than external RUA baselines, while under real-time 20 Hz dynamic perturbations it eliminates drift-induced queue flushes and cuts live human-override latency by over an order of magnitude.",
       "published": "2026-12-16T16:29:44Z",
-      "updated": "2026-12-16T16:29:44Z",
-      "arxiv_id": "2612.26902v1",
-      "abs_url": "http://arxiv.org/abs/2612.26902v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26902v1",
+      "updated": "2026-12-21T17:44:42Z",
+      "arxiv_id": "2612.26902v2",
+      "abs_url": "http://arxiv.org/abs/2612.26902v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.26902v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -1788,38 +1781,28 @@
       "code_url": "",
       "has_code": false,
       "labels": [
-        "机器人操作",
-        "VLA/多模态策略",
-        "数据集/评测",
+        "世界模型与仿真",
         "感知与3D理解",
         "其他机器人"
       ],
-      "topic": "机器人操作",
-      "score": 13,
+      "topic": "世界模型与仿真",
+      "score": 7,
       "anchor_terms": [
-        "grasp",
-        "manipulation",
-        "proprioception",
         "robot",
-        "robotic",
-        "robotics"
+        "robotic"
       ],
       "matched_terms": [
-        "grasp",
-        "libero",
-        "manipulation",
-        "proprioception",
         "robot",
         "robotic",
-        "robotics"
+        "simulator"
       ],
       "title_zh": "StreamRUA: Full-Duplex Streaming Robot-Use Agents",
-      "summary_zh": "Robot-Use Agents (RUAs) generalize zero-shot across manipulation tasks but idle while generating full plans. Porting sub-second desktop command streaming to 3D robotics fails under time-scale inversion: token streaming finishes in about 0.2 s whereas Line 1 executes for 1.5-3.5 s, leaving queued commands stale whenever objects move, grasps slip, or humans redirect the goal. We present StreamRUA, a line-streaming dual-lane RUA runtime over unmodified OSC_POSE control without privileged state or policy retraining. Built on FlashRUA's perception, reflexes, and frozen pi0.5 interface, StreamRUA validates every buffered line at commit time against live 3D object tracks and proprioception: small drifts trigger silent pose re-binding, larger shifts or overrides close the SSE stream (aclose()) and replan, and a release gate blocks unsupported drops. StreamRUA reaches 290.9 ms post-scan Time-to-First-Motion without thinking, eliminates paced 20 Hz drift invalidations (22 to 0), cuts paced override latency from 8.09 s to 0.41 s, and achieves 63.8% on LIBERO-PRO (80 tasks, 25.7 s), 62.5% on standard LIBERO (40), and 92.0% on RoboSuite 1.5 (25).",
+      "summary_zh": "Robot-Use Agents (RUAs) allow general-purpose Vision-Language Models (VLMs) to control robots directly, yet existing designs struggle to balance efficiency and responsiveness: querying the model after every action incurs high latency, whereas multi-step plans struggle to handle scene changes during execution. Streaming actions as they are generated overlaps inference with motion, but text generation is still much faster than robotic execution, leaving later queued actions grounded in outdated observations. Executing buffered actions blindly causes errors, while flushing the queue on every scene update loses the efficiency of multi-step planning. We present StreamRUA, a training-free, full-duplex streaming runtime over standard robot controllers that requires no privileged simulator state, extra verifier models, or policy retraining. StreamRUA streams self-contained single-line action primitives and begins execution upon newline arrival to overlap generation with motion. Right before each queued command executes, lightweight local rules validate it against live state: small 3D drifts are corrected in place, proprioceptive faults, large shifts, or human overrides immediately abort the active stream and clear stale commands, and gripper releases are checked against support clearance to prevent mid-air drops. Structured execution receipts and adaptive thinking further support rapid closed-loop replanning. Across 187 zero-shot tasks in three simulators, StreamRUA achieves higher or comparable accuracy at substantially lower wall-clock time than external RUA baselines, while under real-time 20 Hz dynamic perturbations it eliminates drift-induced queue flushes and cuts live human-override latency by over an order of magnitude.",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-18T02:59:01.183363+00:00"
+        "generated_at": "2026-12-23T03:53:49.979287+00:00"
       }
     },
     {
@@ -3762,15 +3745,15 @@
         "Xiaotong Zhang",
         "Fei Xiong",
         "Benyou Wang",
-        "Zhengyang Tang",
+        "David Tang",
         "Xierui Song"
       ],
       "summary": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embodiments, leaving basic action abilities largely undiagnosed. Grounded in early-childhood play, we separate Information Use -- recognizing visible properties (L1: Perception) and executing precise movements (L2: Control) -- from Information Acquisition -- uncovering hidden states (L3: Exploration) and inferring reusable rules from feedback (L4: Induction). We operationalize this taxonomy in Toy Challenge, 107 interactive tasks derived from real children's toys under pure visual feedback with zero textual state or reward hints. Evaluating 10 frontier models across 22 reasoning configurations initially looks strong on static cues, yet collapses once active discovery is required: even GPT-6.2 Astra drops from 100.0% on L1 to 60.5% on L4, while six of ten models score below 15% on L4. Moreover, scaling test-time reasoning improves Information Use far more than Information Acquisition, and solved L4 tasks remain fragile across identical repeats. Together, these results pinpoint closing the perception-action loop as the central bottleneck -- frontier agents reason strongly over given scenes, yet still struggle to seek missing evidence, verify physical outcomes, and adapt reliably from feedback.",
       "published": "2026-12-16T07:46:41Z",
-      "updated": "2026-12-16T07:46:41Z",
-      "arxiv_id": "2612.26079v1",
-      "abs_url": "http://arxiv.org/abs/2612.26079v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26079v1",
+      "updated": "2026-12-21T09:37:02Z",
+      "arxiv_id": "2612.26079v2",
+      "abs_url": "http://arxiv.org/abs/2612.26079v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.26079v2",
       "primary_category": "cs.AI",
       "categories": [
         "cs.AI",
@@ -3801,7 +3784,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-17T03:45:14.058377+00:00"
+        "generated_at": "2026-12-23T03:53:49.979287+00:00"
       }
     },
     {
@@ -4452,21 +4435,22 @@
         "Yu Deng",
         "Kristian Kersting"
       ],
-      "summary": "If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? Across five recurrent, Transformer, and diffusion paradigms, we pair an exact Bayesian laboratory with blind scientists. We show that a world model's engineering choices silently become the laws of physics inside its simulated universe. First, finite memory sets a sharp precision floor, while stateless sliding windows carry evicted history through generated pixels---decoupling what is retained from what is usefully forecast. More subtly, imbalanced losses and unscaled diffusion breed silent calibration illusions that hold inside yet shatter in reality; balancing objectives or scaling the sampler rescues transfer whenever uncertainty is learned, whereas deterministic bias resists repair. Most fundamentally, global mixing leaks early signals outside the physical propagation cone that persist across $64\\times$ more training data under matched compute. Sparse factorized conduits learn physical wave speed straight from pixels, suppress instantaneous shortcuts, and---under frozen gate swaps---causally rewrite the speed of light discovered by blind scientists.",
+      "summary": "If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? We embed blind LLM scientists inside frozen recurrent, Transformer, and diffusion world models, pairing an exact physical laboratory with pretrained Atari benchmarks. We show that a world model's engineering choices silently become the laws of physics inside its simulated universe---governing memory, uncertainty, and locality. First, finite memory imposes a sharp precision floor, whereas stateless sliding windows carry evicted history through generated pixels with a phase lag. Second, imbalanced losses and unscaled diffusion samplers create silent calibration illusions that appear accurate inside yet collapse in reality; balancing training losses, or rescaling the sampler without retraining, rescues scientific transfer whenever uncertainty is learned. Third, global mixing breaks locality by leaking faster-than-cone signals that persist under scaling, whereas sparse factorized conduits suppress early leakage, learn physical wave speed from pixels, and let frozen gate swaps causally rewrite the speed of light. Visual realism is not enough: trustworthy world models must be audited for the physics they invent.",
       "published": "2026-12-16T02:58:32Z",
-      "updated": "2026-12-16T02:58:32Z",
-      "arxiv_id": "2612.25794v1",
-      "abs_url": "http://arxiv.org/abs/2612.25794v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25794v1",
+      "updated": "2026-12-21T06:18:36Z",
+      "arxiv_id": "2612.25794v2",
+      "abs_url": "http://arxiv.org/abs/2612.25794v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.25794v2",
       "primary_category": "cs.LG",
       "categories": [
         "cs.LG"
       ],
-      "comment": "26 pages, 5 figures. Teng Cao and Yu Deng contributed equally",
+      "comment": "39 pages, 11 figures (6 in the main text and 5 in the appendix). Teng Cao and Yu Deng contributed equally",
       "code_url": "",
       "has_code": false,
       "labels": [
-        "世界模型与仿真"
+        "世界模型与仿真",
+        "数据集/评测"
       ],
       "topic": "世界模型与仿真",
       "score": 3,
@@ -4478,12 +4462,12 @@
         "world model"
       ],
       "title_zh": "Emergent Effective Physics Inside Frozen Neural World Models",
-      "summary_zh": "If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? Across five recurrent, Transformer, and diffusion paradigms, we pair an exact Bayesian laboratory with blind scientists. We show that a world model's engineering choices silently become the laws of physics inside its simulated universe. First, finite memory sets a sharp precision floor, while stateless sliding windows carry evicted history through generated pixels---decoupling what is retained from what is usefully forecast. More subtly, imbalanced losses and unscaled diffusion breed silent calibration illusions that hold inside yet shatter in reality; balancing objectives or scaling the sampler rescues transfer whenever uncertainty is learned, whereas deterministic bias resists repair. Most fundamentally, global mixing leaks early signals outside the physical propagation cone that persist across $64\\times$ more training data under matched compute. Sparse factorized conduits learn physical wave speed straight from pixels, suppress instantaneous shortcuts, and---under frozen gate swaps---causally rewrite the speed of light discovered by blind scientists.",
+      "summary_zh": "If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? We embed blind LLM scientists inside frozen recurrent, Transformer, and diffusion world models, pairing an exact physical laboratory with pretrained Atari benchmarks. We show that a world model's engineering choices silently become the laws of physics inside its simulated universe---governing memory, uncertainty, and locality. First, finite memory imposes a sharp precision floor, whereas stateless sliding windows carry evicted history through generated pixels with a phase lag. Second, imbalanced losses and unscaled diffusion samplers create silent calibration illusions that appear accurate inside yet collapse in reality; balancing training losses, or rescaling the sampler without retraining, rescues scientific transfer whenever uncertainty is learned. Third, global mixing breaks locality by leaking faster-than-cone signals that persist under scaling, whereas sparse factorized conduits suppress early leakage, learn physical wave speed from pixels, and let frozen gate swaps causally rewrite the speed of light. Visual realism is not enough: trustworthy world models must be audited for the physics they invent.",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-17T03:45:14.058377+00:00"
+        "generated_at": "2026-12-23T03:53:49.979287+00:00"
       }
     },
     {
@@ -4871,24 +4855,24 @@
       }
     },
     {
-      "title": "Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact",
+      "title": "Separating Benign Micro-Slip from Grasp Failure with Tactile-Wrist Fusion",
       "authors": [
         "Manu Pareek",
         "Atul Purohit",
         "Arya Shah"
       ],
-      "summary": "Fingertip tactile sensors can detect local slip before a grasp fails, but local slip can also occur during successful grasps. We study this distinction in 2,800 simulated MuJoCo episodes across five grippers and seven manipulation tasks. A heuristic tactile shear-lag detector reaches 0.978 AUROC against zero-slip holds and 0.640 when all held grasps are included. On held-out Stribeck test episodes at a 5% target false-positive rate, tactile-wrist concatenation catches 53.4% of failures with 58.0 ms median warning, while FiLM fusion catches 51.7% with 75.0 ms median warning. Warning times describe each method's caught failures. A bounded proportional reflex rescues 41.3% of feasible slips without crushing, versus 38.7% for cost-aware PPO. PPO reduces slip crush from 26.7% to 24.0% and excess grip impulse from 0.82 to 0.69 N s. A separate 60-episode 3D simulation shows a similar evaluation gap and illustrates bounded reflex control without establishing transfer of the trained 1-DoF PPO policy. All experiments are in simulation.",
+      "summary": "Fingertip tactile sensors can detect local slip before a grasp fails, but local slip also occurs during successful grasps. Across an exploratory 2,800-episode MuJoCo suite and a de-collinearized 1,120-episode multi-seed benchmark spanning five grippers and seven tasks, a heuristic tactile shear-lag detector drops from 0.978-1.000 zero-slip AUROC to 0.563-0.640 operational AUROC when safe holds with benign micro-slip are treated as negatives. On the de-collinearized 15-feature Stribeck test split (231 slips, 189 holds), tactile-wrist concatenation and Feature-wise Linear Modulation (FiLM TacWrist-Fuse) achieve nearly identical operational AUROC (0.9079 vs. 0.9112), yet FiLM detects substantially more failures at 5% target false-positive rate (64.07% at 9.52% realized FPR vs. 45.45% at 11.11% realized FPR; exact McNemar p=1.03e-7) and at 1% target FPR (46.75% vs. 17.75%). Across 320 slips and 173 holds per seed, a bounded proportional reflex rescues 46.56% uncrushed (11.88% slip crush), whereas three-seed cost-aware Proximal Policy Optimization (PPO) rescues 43.13 +/- 1.55% while cutting slip crush to 6.36 +/- 0.39% and excess impulse to 0.552 N s. On an 80-episode 3D zero-shot transfer test, FiLM reaches 0.9824 operational AUROC and both proportional and zero-shot 1-DoF PPO rescue 43/43 (100.0%) slips with 0.0% crush, though PPO exhibits an 83.78% held false-boost rate (vs. 35.14%).",
       "published": "2026-12-16T01:03:25Z",
-      "updated": "2026-12-16T01:03:25Z",
-      "arxiv_id": "2612.25707v1",
-      "abs_url": "http://arxiv.org/abs/2612.25707v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25707v1",
+      "updated": "2026-12-21T21:26:25Z",
+      "arxiv_id": "2612.25707v2",
+      "abs_url": "http://arxiv.org/abs/2612.25707v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.25707v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO",
         "cs.LG"
       ],
-      "comment": "9 pages, 4 figures, 7 tables",
+      "comment": "14 pages, 10 figures, 8 tables. v2: simplified title, added de-collinearized 15-feature multi-seed benchmark, conformal realized-FPR analysis, McNemar paired detection test, 3-seed PPO, and 80-episode 3D zero-shot transfer",
       "code_url": "",
       "has_code": false,
       "labels": [
@@ -4898,25 +4882,23 @@
         "感知与3D理解"
       ],
       "topic": "机器人操作",
-      "score": 8,
+      "score": 7,
       "anchor_terms": [
         "grasp",
-        "manipulation",
         "tactile"
       ],
       "matched_terms": [
         "grasp",
-        "manipulation",
         "mujoco",
         "tactile"
       ],
-      "title_zh": "Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact",
-      "summary_zh": "Fingertip tactile sensors can detect local slip before a grasp fails, but local slip can also occur during successful grasps. We study this distinction in 2,800 simulated MuJoCo episodes across five grippers and seven manipulation tasks. A heuristic tactile shear-lag detector reaches 0.978 AUROC against zero-slip holds and 0.640 when all held grasps are included. On held-out Stribeck test episodes at a 5% target false-positive rate, tactile-wrist concatenation catches 53.4% of failures with 58.0 ms median warning, while FiLM fusion catches 51.7% with 75.0 ms median warning. Warning times describe each method's caught failures. A bounded proportional reflex rescues 41.3% of feasible slips without crushing, versus 38.7% for cost-aware PPO. PPO reduces slip crush from 26.7% to 24.0% and excess grip impulse from 0.82 to 0.69 N s. A separate 60-episode 3D simulation shows a similar evaluation gap and illustrates bounded reflex control without establishing transfer of the trained 1-DoF PPO policy. All experiments are in simulation.",
+      "title_zh": "Separating Benign Micro-Slip from Grasp Failure with Tactile-Wrist Fusion",
+      "summary_zh": "Fingertip tactile sensors can detect local slip before a grasp fails, but local slip also occurs during successful grasps. Across an exploratory 2,800-episode MuJoCo suite and a de-collinearized 1,120-episode multi-seed benchmark spanning five grippers and seven tasks, a heuristic tactile shear-lag detector drops from 0.978-1.000 zero-slip AUROC to 0.563-0.640 operational AUROC when safe holds with benign micro-slip are treated as negatives. On the de-collinearized 15-feature Stribeck test split (231 slips, 189 holds), tactile-wrist concatenation and Feature-wise Linear Modulation (FiLM TacWrist-Fuse) achieve nearly identical operational AUROC (0.9079 vs. 0.9112), yet FiLM detects substantially more failures at 5% target false-positive rate (64.07% at 9.52% realized FPR vs. 45.45% at 11.11% realized FPR; exact McNemar p=1.03e-7) and at 1% target FPR (46.75% vs. 17.75%). Across 320 slips and 173 holds per seed, a bounded proportional reflex rescues 46.56% uncrushed (11.88% slip crush), whereas three-seed cost-aware Proximal Policy Optimization (PPO) rescues 43.13 +/- 1.55% while cutting slip crush to 6.36 +/- 0.39% and excess impulse to 0.552 N s. On an 80-episode 3D zero-shot transfer test, FiLM reaches 0.9824 operational AUROC and both proportional and zero-shot 1-DoF PPO rescue 43/43 (100.0%) slips with 0.0% crush, though PPO exhibits an 83.78% held false-boost rate (vs. 35.14%).",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-17T03:45:14.058377+00:00"
+        "generated_at": "2026-12-23T03:53:49.979287+00:00"
       }
     },
     {
@@ -5032,55 +5014,6 @@
       ],
       "title_zh": "World-Model-Based System Identification and Adaptive Humanoid Control",
       "summary_zh": "Efficient and reliable system identification is essential for bridging the sim-to-real gap and adapting robot policies to changing physical conditions. We present WMsysID, which leverages differentiable world models for system identification in both model-based and model-free reinforcement learning. By optimizing dynamics parameter inputs to minimize multi-step prediction errors on hardware rollouts, WMsysID enables gradient-based identification without requiring simulator evaluations. WMsysID generalizes across diverse robot morphologies, including humanoids, quadrupeds, and robotic manipulators, achieving accurate identification within seconds in simulation. WMsysID scales from 5 to 94 domain randomization (DR) parameters with only a modest increase in computation time, achieving a normalized identification error of 0.073 when jointly estimating 65 humanoid dynamics parameters. Through an extensive identifiability analysis, we demonstrate that calibrated loss curvature provides a meaningful measure of identification uncertainty and enables the detection of unreliable parameter estimates. On humanoid hardware, uncertainty-aware DR refinement facilitates real-to-sim iteration, reducing unwanted stepping from 24.9\\% to 5.9\\%. The computational efficiency of WMsysID further enables online payload identification and provides updated dynamics parameter estimates as privileged observations to a dynamics-conditioned policy, reducing post-stop stepping from 32.2\\% to 19.0\\% when carrying a payload.",
-      "translation": {
-        "language": "zh-CN",
-        "provider": "google",
-        "model": "deep-translator/google",
-        "generated_at": "2026-12-17T03:45:14.058377+00:00"
-      }
-    },
-    {
-      "title": "Surviving the Delay Cliff in Continuous Control RL: When Smooth Open-Loop Smith Prediction Beats Recurrent Policies and Neural Filtering",
-      "authors": [
-        "Manu Pareek",
-        "Arya Shah",
-        "Atul Purohit"
-      ],
-      "summary": "Continuous-control reinforcement learning policies trained without latency can lose most of their return when actions are delayed. Across five MuJoCo locomotion benchmarks, vanilla PPO loses 91% of its return under out-of-distribution delays of three to five steps. Recurrent and action-buffer baselines either generalize poorly to longer delays or sacrifice nominal return. Lightly regularized neural Smith prediction performs well under clean delays but is sensitive to observation noise. We compare open-loop prediction with learned innovation filtering using same-checkpoint and matched-regularization ablations across PPO, TD3, and zero-shot simulator transfer. At a four-step delay and Gaussian observation noise with standard deviation 0.05, matched-regularization open-loop prediction reaches a PPO-normalized interquartile mean return of 0.750, versus 0.380 for lightly regularized open loop. Regularizing policy actions along predictor residuals improves performance under a 25% gravity increase and under delay jitter, with a trade-off in nominal return. Learned filtering shows a narrower benefit: at noise standard deviation 0.10, it raises interquartile mean return from 0.719 to 0.724 on the same residual-coupled checkpoints (one-sided paired Wilcoxon p = 0.040). We derive a directional error-gain bound on action discrepancy and report a negative within-environment association between a rollout-based error-gain proxy and return. The results characterize when regularized open-loop prediction is sufficient and where filtering may help.",
-      "published": "2026-12-16T00:38:42Z",
-      "updated": "2026-12-16T00:38:42Z",
-      "arxiv_id": "2612.25689v1",
-      "abs_url": "http://arxiv.org/abs/2612.25689v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25689v1",
-      "primary_category": "cs.LG",
-      "categories": [
-        "cs.LG",
-        "cs.RO",
-        "eess.SY"
-      ],
-      "comment": "12 pages, 4 figures, 4 tables",
-      "code_url": "",
-      "has_code": false,
-      "labels": [
-        "导航与移动",
-        "世界模型与仿真",
-        "强化/模仿学习",
-        "数据集/评测"
-      ],
-      "topic": "导航与移动",
-      "score": 6,
-      "anchor_terms": [
-        "locomotion",
-        "reinforcement learning"
-      ],
-      "matched_terms": [
-        "locomotion",
-        "mujoco",
-        "reinforcement learning",
-        "simulator"
-      ],
-      "title_zh": "Surviving the Delay Cliff in Continuous Control RL: When Smooth Open-Loop Smith Prediction Beats Recurrent Policies and Neural Filtering",
-      "summary_zh": "Continuous-control reinforcement learning policies trained without latency can lose most of their return when actions are delayed. Across five MuJoCo locomotion benchmarks, vanilla PPO loses 91% of its return under out-of-distribution delays of three to five steps. Recurrent and action-buffer baselines either generalize poorly to longer delays or sacrifice nominal return. Lightly regularized neural Smith prediction performs well under clean delays but is sensitive to observation noise. We compare open-loop prediction with learned innovation filtering using same-checkpoint and matched-regularization ablations across PPO, TD3, and zero-shot simulator transfer. At a four-step delay and Gaussian observation noise with standard deviation 0.05, matched-regularization open-loop prediction reaches a PPO-normalized interquartile mean return of 0.750, versus 0.380 for lightly regularized open loop. Regularizing policy actions along predictor residuals improves performance under a 25% gravity increase and under delay jitter, with a trade-off in nominal return. Learned filtering shows a narrower benefit: at noise standard deviation 0.10, it raises interquartile mean return from 0.719 to 0.724 on the same residual-coupled checkpoints (one-sided paired Wilcoxon p = 0.040). We derive a directional error-gain bound on action discrepancy and report a negative within-environment association between a rollout-based error-gain proxy and return. The results characterize when regularized open-loop prediction is sufficient and where filtering may help.",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
