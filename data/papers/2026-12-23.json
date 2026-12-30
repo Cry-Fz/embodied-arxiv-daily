@@ -1,11 +1,11 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-29T05:06:20.375716+00:00",
+  "generated_at": "2026-12-30T03:55:56.782774+00:00",
   "timezone": "Asia/Shanghai",
   "source": "arXiv",
   "source_url": "https://arxiv.org/",
   "query": "(cat:cs.RO OR cat:cs.AI OR cat:cs.CV OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.HC OR cat:stat.ML OR cat:eess.SY OR cat:eess.IV) AND submittedDate:[202612230000 TO 202612232359]",
-  "total_fetched": 684,
+  "total_fetched": 688,
   "total_matched": 95,
   "papers": [
     {
@@ -538,10 +538,10 @@
       ],
       "summary": "The computational and memory demands of billion-parameter vision-language-action (VLA) foundation models create a growing efficiency gap for real-time autonomous driving. We investigate how architectural specialization and shared computation can improve planning performance without scaling model size. We propose MoEAD, an efficient heterogeneous mixture-of-experts framework for end-to-end diffusion driving. With only 12.56M trainable parameters atop a frozen ResNet-34 backbone, MoEAD combines a shared diffusion base with four behavior-specific experts through per-trajectory Top-2 routing, generating diverse trajectory candidates in a single two-step denoising pass. To address gradient imbalance and directional conflicts during multi-branch training, we introduce AnchorGrad, an asymmetric gradient coordinator that imposes relative norm bounds and a primary-centered trust region. We establish a theoretical lower bound on primary-gradient alignment before optimizer preconditioning, with no additional inference cost. On 12,146 NAVSIM navtest scenes, MoEAD achieves a mean Predictive Driver Model Score of 89.98 across three inference-noise seeds, reaching a peak of 90.04 without online reinforcement learning. On an NVIDIA RTX PRO 6000 at batch size one, MoEAD achieves 39.2 FPS in eager FP32 with 322 MB of peak GPU memory and 110.4 FPS with FP32 CUDA Graph replay. Expanding the candidate pool from 20 to 100 adds only 1.0 ms for MoEAD versus 23.0 ms for repeated DiffusionDrive sampling with the same ranker in eager FP32. Compared with WAM-Diff at its default reduced precision on the same GPU, MoEAD in eager FP32 achieves a 167-fold inference speedup and uses 82 times less peak GPU memory. These results demonstrate the potential of architectural specialization and computation sharing for efficient autonomous driving. Code and model weights will be available at https://github.com/COOWAI/MoEAD.",
       "published": "2026-12-23T06:10:06Z",
-      "updated": "2026-12-23T06:10:06Z",
-      "arxiv_id": "2612.43201v1",
-      "abs_url": "http://arxiv.org/abs/2612.43201v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.43201v1",
+      "updated": "2026-12-29T05:41:18Z",
+      "arxiv_id": "2612.43201v2",
+      "abs_url": "http://arxiv.org/abs/2612.43201v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.43201v2",
       "primary_category": "cs.CV",
       "categories": [
         "cs.CV"
@@ -572,7 +572,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-29T05:06:51.952495+00:00"
+        "generated_at": "2026-12-30T03:56:37.972255+00:00"
       }
     },
     {
@@ -942,10 +942,10 @@
       ],
       "summary": "Wildlife footage offers diverse examples of natural quadruped movement that can serve as reference for character animation. However, recovering 3D quadruped motion in a gravity-aligned world frame from monocular video remains challenging and underconstrained. Unlike human motion capture, limited public 3D quadruped mocap exists mostly for dogs and horses. In our experiments, a model trained on these datasets alone struggles to reconstruct some poses in the wild. We introduce PhysFauna, a two-phase framework for recovering world-space 3D quadruped motion from monocular video. In the first phase, an offline optimizer estimates camera motion and bone lengths per clip, solves for rigid-body balance and contacts, and refines limb poses with inverse kinematics. A shared skeleton and simplified dynamics model yield 20,906 quality-scored trajectories across 23 species. In the second phase, we combine these trajectories with motion capture to train a Temporal Transformer, weighting supervision by reconstruction quality and augmenting camera estimates with noise. Without species labels, the network estimates bone lengths separately for each clip and holds them fixed across frames. On 584 paired wildlife clips we characterize paw motion without assuming known contacts. On moving-camera renders of one held-out horse, our sequence model recovers relative foot configuration more accurately than the single-image methods AniMer and 3D-Fauna and reduces pose error relative to the kinematic stage of PhysPony. We demonstrate two uses of the reconstructed motions in character animation: retargeting them to skinned meshes and using them as tracking targets for physics-based control. Project page: https://yuhan-wu.xyz/PhysFauna/.",
       "published": "2026-12-23T21:09:42Z",
-      "updated": "2026-12-23T21:09:42Z",
-      "arxiv_id": "2612.39975v1",
-      "abs_url": "http://arxiv.org/abs/2612.39975v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.39975v1",
+      "updated": "2026-12-29T11:56:17Z",
+      "arxiv_id": "2612.39975v2",
+      "abs_url": "http://arxiv.org/abs/2612.39975v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.39975v2",
       "primary_category": "cs.CV",
       "categories": [
         "cs.CV",
@@ -974,7 +974,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-25T03:42:19.249782+00:00"
+        "generated_at": "2026-12-30T03:56:37.972255+00:00"
       }
     },
     {
@@ -4388,10 +4388,10 @@
       ],
       "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and present WorldRUA, which rehearses every program in this model and runs on the robot only the steps that the rehearsal certifies as safe. Growing the model raises three questions. How much to model: only enough to decide the next step, a criterion we call plan sufficiency, which yields a foveated model, coarse everywhere and precise where the next contact depends on it. When to look: only when a step cannot be certified; the model then names what is in doubt, and the agent actively moves a camera to find out. What to keep: the model itself, which is persistent and stays with the scene, so later tasks start from what is already known. On RoboTwin 2.0, WorldRUA succeeds in 90.6% of episodes, against 85.0% for the strongest robot-use agent with the same agent model, and takes 37% less time per episode. The gain holds with a weaker open-weights agent model, with which WorldRUA takes 58% fewer environment steps than the same baseline on LIBERO-PRO. Relative to the stronger model, the weaker one doubles the model calls but adds only a tenth more environment steps: its extra trial and error stays in the world model, off the robot. On a real dual-arm robot, the same system completes 8 of 12 trials across three multi-stage tasks without human intervention, against 5 for the best prior robot-use agent, and scene memory makes later tasks in a familiar scene 1.7x faster.",
       "published": "2026-12-23T04:36:09Z",
-      "updated": "2026-12-23T04:36:09Z",
-      "arxiv_id": "2612.38306v1",
-      "abs_url": "http://arxiv.org/abs/2612.38306v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.38306v1",
+      "updated": "2026-12-28T16:57:41Z",
+      "arxiv_id": "2612.38306v2",
+      "abs_url": "http://arxiv.org/abs/2612.38306v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.38306v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO",
@@ -4422,7 +4422,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-24T03:58:48.659934+00:00"
+        "generated_at": "2026-12-30T03:56:37.972255+00:00"
       }
     },
     {
@@ -4727,10 +4727,10 @@
       ],
       "summary": "Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, checked, and improved. Simulators for embodied AI have gone through three generations (hand-crafted physics engines, GPU-parallel and photorealistic platforms, and data-grounded or generative simulation), and we argue a fourth has begun. In an agentic simulator, coding agents build the world, add physics, calibrate it against measurements, and develop policies, with every step recorded so it can be checked by people and on hardware. The physics a task needs is set by the scale at which the robot interacts and the frequency at which it must decide: crossing a city spans kilometers at a few decisions per second, while peeling a fruit involves sub-millimeter contact and millisecond reactions. Litchi is built along these two axes. Litchi-Pangea provides open indoor-outdoor worlds for long-horizon spatial reasoning, navigation, and memory; Litchi-Agora provides interactive environments for mobile manipulation in places such as shopping malls; Litchi-Forge provides workcells for tool use and complex materials and shapes. They loosely mirror the System 2/1/0 hierarchy and run on LitchiCore, a task-oriented engine and harness built with Warp, in which human experts supply the physical sensing that agents lack and coding agents turn it into reusable solver components. Every component passes human verification at the decision level; real-world tests, the stricter control-level standard, so far cover a first set of tasks. Over 75 tasks, the share requiring a new solver fell from 68% to 24%, and sim-trained policies succeeded in 30/30, 19/20, and 8/10 held-out real-world trials. Agentic simulators will grow with every human interaction, mastering richer materials and tasks and closing the Real2Sim2Real loop at a fraction of today's real-world cost.",
       "published": "2026-12-23T02:03:42Z",
-      "updated": "2026-12-23T02:03:42Z",
-      "arxiv_id": "2612.38163v1",
-      "abs_url": "http://arxiv.org/abs/2612.38163v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.38163v1",
+      "updated": "2026-12-28T16:27:53Z",
+      "arxiv_id": "2612.38163v2",
+      "abs_url": "http://arxiv.org/abs/2612.38163v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.38163v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO"
@@ -4770,7 +4770,7 @@
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-24T03:58:48.659934+00:00"
+        "generated_at": "2026-12-30T03:56:37.972255+00:00"
       }
     },
     {
