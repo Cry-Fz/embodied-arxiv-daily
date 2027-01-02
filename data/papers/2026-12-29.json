@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2027-01-01T04:21:08.025315+00:00",
+  "generated_at": "2027-01-02T03:52:59.543422+00:00",
   "timezone": "Asia/Shanghai",
   "source": "arXiv",
   "source_url": "https://arxiv.org/",
@@ -1505,48 +1505,54 @@
         "Zhe Wu",
         "Shiyuan Dong",
         "Jianrong Cai",
-        "Yirun Sun",
+        "Yirui Sun",
         "Xintao Chao",
         "Peibo Sun",
         "Yunkai Gao",
         "Fang Chen",
         "Yan Wang"
       ],
-      "summary": "Recent robot agents react quickly once a person has spoken, but when the person speaks, and whether they speak at all, is taken as given. We let the robot change both with one sentence, because people can only object to a step that they know about. DuoRUA is a full-duplex robot-use agent that says its next step as soon as it is known, hears the answer while it talks and moves, and changes only the step that the answer refers to. Its mouth, ear and hand share one clock and one agenda of steps written by a vision-language model, in which every step has its own version and point of no return. We test it in simulation, with synthetic voices, simulated people and, in most tests, known object positions. After a wrong first choice, the sentence raises on-time success from 44.0% to 67.8%, about as much as a perfect ear does, because people speak up more often and earlier. Using the answer takes full duplex: when people talk over the robot, closing its microphone while it speaks costs 46.1 points, and a robot that listens only between steps never takes back a choice that it is already carrying out. The same layer makes Fast-RUA, an agent that drives the arm with its own code, interruptible: 44 of 120 changed requests end on time instead of 1. The announcement itself adds nothing there, because this agent stands still for over half of the time and people can object anyway. The early sentence pays when time is short, and faster agents will leave less of it.",
+      "summary": "Robot-use agents (RUAs), in which a vision-language model directly controls a robot, are quickly gaining attention. The latest full-duplex RUAs can listen while they move and respond to a new instruction right away. Yet the communication mostly runs one way: the person speaks, and the robot listens. The robot does not say what it is about to do, so the person often notices a mistake only when it is too late to correct it. What if the robot spoke up first? We explore this idea with DuoRUA, a full-duplex RUA that communicates proactively. DuoRUA turns a request into a list of steps and announces each step before carrying it out. Speaking, listening and moving run at the same time and share this list, so the person can cut in at any time. DuoRUA interprets a reply in the context of what it has just said, and updates only the step the person means while the rest of the task continues. Each step stays open to change until the robot grasps or releases an object. We evaluate DuoRUA with simulated people in the LIBERO and RoboTwin simulators. When the robot's first choice is wrong, announcing the next step raises on-time success from 67.8% to 85.8%. When the person changes the step in progress, announcements raise it from 37.5% to 86.0%.",
       "published": "2026-12-29T15:32:43Z",
-      "updated": "2026-12-29T15:32:43Z",
-      "arxiv_id": "2612.46803v1",
-      "abs_url": "http://arxiv.org/abs/2612.46803v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.46803v1",
+      "updated": "2026-12-31T17:57:06Z",
+      "arxiv_id": "2612.46803v2",
+      "abs_url": "http://arxiv.org/abs/2612.46803v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.46803v2",
       "primary_category": "cs.RO",
       "categories": [
         "cs.RO",
         "cs.AI",
         "cs.HC"
       ],
-      "comment": "12 pages, 8 figures, 7 tables",
+      "comment": "Added new experiments and real-robot examples. Project page: https://wire-byte.github.io/DuoRUA/",
       "code_url": "",
       "has_code": false,
       "labels": [
+        "机器人操作",
         "世界模型与仿真",
+        "数据集/评测",
         "其他机器人"
       ],
-      "topic": "世界模型与仿真",
-      "score": 7,
+      "topic": "机器人操作",
+      "score": 12,
       "anchor_terms": [
+        "grasp",
         "robot"
       ],
       "matched_terms": [
+        "grasp",
         "human-robot interaction",
-        "robot"
+        "libero",
+        "robot",
+        "simulator"
       ],
       "title_zh": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
-      "summary_zh": "Recent robot agents react quickly once a person has spoken, but when the person speaks, and whether they speak at all, is taken as given. We let the robot change both with one sentence, because people can only object to a step that they know about. DuoRUA is a full-duplex robot-use agent that says its next step as soon as it is known, hears the answer while it talks and moves, and changes only the step that the answer refers to. Its mouth, ear and hand share one clock and one agenda of steps written by a vision-language model, in which every step has its own version and point of no return. We test it in simulation, with synthetic voices, simulated people and, in most tests, known object positions. After a wrong first choice, the sentence raises on-time success from 44.0% to 67.8%, about as much as a perfect ear does, because people speak up more often and earlier. Using the answer takes full duplex: when people talk over the robot, closing its microphone while it speaks costs 46.1 points, and a robot that listens only between steps never takes back a choice that it is already carrying out. The same layer makes Fast-RUA, an agent that drives the arm with its own code, interruptible: 44 of 120 changed requests end on time instead of 1. The announcement itself adds nothing there, because this agent stands still for over half of the time and people can object anyway. The early sentence pays when time is short, and faster agents will leave less of it.",
+      "summary_zh": "Robot-use agents (RUAs), in which a vision-language model directly controls a robot, are quickly gaining attention. The latest full-duplex RUAs can listen while they move and respond to a new instruction right away. Yet the communication mostly runs one way: the person speaks, and the robot listens. The robot does not say what it is about to do, so the person often notices a mistake only when it is too late to correct it. What if the robot spoke up first? We explore this idea with DuoRUA, a full-duplex RUA that communicates proactively. DuoRUA turns a request into a list of steps and announces each step before carrying it out. Speaking, listening and moving run at the same time and share this list, so the person can cut in at any time. DuoRUA interprets a reply in the context of what it has just said, and updates only the step the person means while the rest of the task continues. Each step stays open to change until the robot grasps or releases an object. We evaluate DuoRUA with simulated people in the LIBERO and RoboTwin simulators. When the robot's first choice is wrong, announcing the next step raises on-time success from 67.8% to 85.8%. When the person changes the step in progress, announcements raise it from 37.5% to 86.0%.",
       "translation": {
         "language": "zh-CN",
         "provider": "google",
         "model": "deep-translator/google",
-        "generated_at": "2026-12-31T04:04:57.893837+00:00"
+        "generated_at": "2027-01-02T03:53:27.644250+00:00"
       }
     },
     {
